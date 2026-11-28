@@ -68,7 +68,7 @@
     "OZB": {
       "name": "OzBargain – community deal posts",
       "url": "https://www.ozbargain.com.au/deals",
-      "date": "2026-11-28"
+      "date": "2026-11-29"
     },
     "STV_SW2": {
       "name": "Stevivor – every Switch 2 price in Australia (RRP $839.95 bundle)",
@@ -229,11 +229,11 @@
       "TVs & Home Theatre",
       "The Good Guys",
       4995,
-      2495,
+      2378,
       "none",
       "",
-      "Price Beat takes it to $2,481",
-      "TG_TGG"
+      "",
+      "OZB"
     ],
     [
       "sony-65-bravia7ii",
@@ -5780,6 +5780,12 @@
       "url": "https://www.ozbargain.com.au/node/984499",
       "posted": "2026-11-22",
       "checked": "2026-11-28"
+    },
+    "hisense-100-q7sau|The Good Guys": {
+      "votes": 46,
+      "url": "https://www.ozbargain.com.au/node/986222",
+      "posted": "2026-11-28",
+      "checked": "2026-11-29"
     }
   }
 }
