@@ -1,4 +1,6 @@
-// Stores sign-ups, check requests and price watches from the site's forms in Workers KV (binding SIGNUPS).
+// Stores sign-ups, check requests and price watches from the site's forms in Workers KV (binding SIGNUPS),
+// and emails a notification for each one (see ../notify.js).
+import { notify } from '../notify.js';
 const EMAIL = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
 const LIST_FORMS = new Set(['verified-list', 'signup']);
 
@@ -6,7 +8,8 @@ const json = (body, status = 200) =>
   new Response(JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' } });
 const str = (d, k, n) => String(d.get(k) || '').trim().slice(0, n);
 
-export async function onRequestPost({ request, env }) {
+export async function onRequestPost({ request, env, ctx }) {
+  const later = (p) => (ctx && ctx.waitUntil ? ctx.waitUntil(p.catch(() => {})) : p.catch(() => {}));
   if (!env.SIGNUPS) return json({ ok: false, error: 'storage not configured' }, 500);
   let data;
   try { data = await request.formData(); } catch { return json({ ok: false, error: 'bad request' }, 400); }
@@ -21,6 +24,7 @@ export async function onRequestPost({ request, env }) {
     if (!EMAIL.test(email)) return json({ ok: false, error: 'invalid' }, 400);
     const rec = { form, email, ts, type: str(data, 'type', 60), name: str(data, 'name', 120), company: str(data, 'company', 120), country };
     await env.SIGNUPS.put(`${form}:${ts}:${id}`, JSON.stringify(rec));
+    later(notify(env, rec));
     return json({ ok: true });
   }
 
@@ -31,6 +35,7 @@ export async function onRequestPost({ request, env }) {
     const price = Number(str(data, 'price', 20).replace(/[^0-9.]/g, '')) || '';
     const rec = { form, email, ts, query, price, country };
     await env.SIGNUPS.put(`${form}:${ts}:${id}`, JSON.stringify(rec));
+    later(notify(env, rec));
     return json({ ok: true });
   }
 
@@ -43,6 +48,7 @@ export async function onRequestPost({ request, env }) {
     const token = crypto.randomUUID().replace(/-/g, '');
     const meta = { e: email, p: product, d: deal, w: price, ts, t: token };
     await env.SIGNUPS.put(`watch:${product}:${id}`, '', { metadata: meta });
+    later(notify(env, { form, email, product, deal, price, ts, country }));
     return json({ ok: true });
   }
 

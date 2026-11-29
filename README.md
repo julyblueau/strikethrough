@@ -82,3 +82,7 @@ A scheduled refresh runs twice a day and commits new data here. By hand: edit `r
 - `build_pages.py` writes, from `data/deals.json`: a page per category (`/deals/<category>/`), a price-check page per product (`/price/<product_key>/`, comparing every store we track, with Product + AggregateOffer and BreadcrumbList structured data), static category and popular-product links into the homepage footer (between `<!--SEO-LINKS-->` markers), `sitemap.xml` and `robots.txt`. It runs in every refresh, so pages stay current and pages for products no longer tracked are removed.
 - Homepage has WebSite and Organization structured data. `404.html` is served for unknown URLs (`not_found_handling` in `wrangler.jsonc`).
 - When the site switches to year-round mode after Cyber Monday, update the homepage `<title>`, description and og tags, and the "Black Friday" wording in `build_pages.py` category titles.
+
+## Form notifications
+
+Every form submission (verified list, Pro enquiry, check request, price alert) is stored in KV and also emailed to `NOTIFY_TO` through Resend (`worker/notify.js`). Replying to the email replies to the person who submitted it. Needs Worker secrets `RESEND_API_KEY` and `NOTIFY_TO`. Test with `/api/test-email?key=<EXPORT_KEY>`.
