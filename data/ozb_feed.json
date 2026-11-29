@@ -1,15 +1,486 @@
 {
- "fetched": "2026-11-29T13:35:18Z",
+ "fetched": "2026-11-29T22:44:52Z",
  "source": "OzBargain deals RSS",
  "items": [
+  {
+   "node": "986509",
+   "title": "Weber Family Q3100N+ LPG BBQ $655 + Delivery ($0 C&C/ in-Store) @ The Good Guys",
+   "link": "https://www.ozbargain.com.au/node/986509",
+   "url": "https://www.thegoodguys.com.au/weber-family-q-3100n-plus-lpg-midnight-black-1502485",
+   "votes": 5,
+   "votes_neg": 0,
+   "comments": 0,
+   "expiry": "",
+   "categories": [
+    "Home & Garden",
+    "Barbeque",
+    "Black Friday",
+    "Weber",
+    "Weber Q3100N+"
+   ],
+   "posted": "2026-11-29T22:19:55Z"
+  },
+  {
+   "node": "986508",
+   "title": "30% off All Travel eSIMs: Japan & Bali 3GB/14d $11.89, USA & Europe 3GB/14d $6.99 (186+ Countries) @ Destination Sim",
+   "link": "https://www.ozbargain.com.au/node/986508",
+   "url": "https://destinationsim.com/cyber-monday/",
+   "votes": 0,
+   "votes_neg": 0,
+   "comments": 0,
+   "expiry": "2026-12-01T23:59:00+11:00",
+   "categories": [
+    "Travel",
+    "Asia",
+    "Bali",
+    "Black Friday",
+    "eSIM"
+   ],
+   "posted": "2026-11-29T22:18:55Z"
+  },
+  {
+   "node": "986507",
+   "title": "Extra 25% off Sale Items + $9.99 Delivery ($1.95 QLD C&C) @ Hallensteins",
+   "link": "https://www.ozbargain.com.au/node/986507",
+   "url": "https://www.hallensteins.com/au/c/sale?p=1&s%5Brelevance%5D=desc",
+   "votes": 0,
+   "votes_neg": 0,
+   "comments": 0,
+   "expiry": "2026-12-02T00:00:00+11:00",
+   "categories": [
+    "Fashion & Apparel",
+    "Black Friday",
+    "Clothing",
+    "Men's Apparel",
+    "Menswear"
+   ],
+   "posted": "2026-11-29T22:16:50Z"
+  },
+  {
+   "node": "986506",
+   "title": "5% off Digital Gift Cards @ Total Tools (Online Only)",
+   "link": "https://www.ozbargain.com.au/node/986506",
+   "url": "https://www.totaltools.com.au/gift-cards",
+   "votes": 2,
+   "votes_neg": 0,
+   "comments": 1,
+   "expiry": "2026-12-01T00:00:00+11:00",
+   "categories": [
+    "Home & Garden",
+    "Black Friday",
+    "Gift Card"
+   ],
+   "posted": "2026-11-29T22:14:54Z"
+  },
+  {
+   "node": "986504",
+   "title": "DJI Flip Fly More Combo (DJI RC 2) $676 @ The Good Guys",
+   "link": "https://www.ozbargain.com.au/node/986504",
+   "url": "https://www.thegoodguys.com.au/dji-flip-fly-more-combo-dji-rc-2-6386904?srsltid=AY6E962bobR1epmcdP4uv7sfzZVF4vVuQEqNEwAVxWBZmiWTTMqLhR8a",
+   "votes": 8,
+   "votes_neg": 0,
+   "comments": 0,
+   "expiry": "2026-12-01T00:00:00+11:00",
+   "categories": [
+    "Electrical & Electronics",
+    "Black Friday",
+    "DJI",
+    "DJI Flip",
+    "DJI Flip Fly More Combo"
+   ],
+   "posted": "2026-11-29T22:05:39Z"
+  },
+  {
+   "node": "986503",
+   "title": "Hisense 50\" Q6SAU 4K Hi-QLED Smart TV $508 (price beat ($568) + $60 off $400 spend) + Delivery ($0 C&C/in-store) @ The Good Guys",
+   "link": "https://www.ozbargain.com.au/node/986503",
+   "url": "https://www.thegoodguys.com.au/hisense-50-inches-q6sau-4k-hi-qled-smart-tv-2026-50q6sau",
+   "votes": 9,
+   "votes_neg": 0,
+   "comments": 1,
+   "expiry": "2026-12-01T00:00:00+11:00",
+   "categories": [
+    "Electrical & Electronics",
+    "Black Friday",
+    "Hisense 50q6sau"
+   ],
+   "posted": "2026-11-29T22:03:23Z"
+  },
+  {
+   "node": "986502",
+   "title": "Diablo: Horadric Vault - The Complete Collection $112.09 (RRP $190) Delivered @ Amazon AU",
+   "link": "https://www.ozbargain.com.au/node/986502",
+   "url": "https://www.amazon.com.au/dp/1803367911",
+   "votes": 6,
+   "votes_neg": 0,
+   "comments": 0,
+   "expiry": "",
+   "categories": [
+    "Gaming",
+    "Black Friday"
+   ],
+   "posted": "2026-11-29T21:53:07Z"
+  },
+  {
+   "node": "986501",
+   "title": "Bambu Lab P2S Combo 3D Printer (Enclosed) $939 + Delivery @ The Good Guys",
+   "link": "https://www.ozbargain.com.au/node/986501",
+   "url": "https://www.thegoodguys.com.au/bambu-lab-p2s-combo-3d-printer-enclosed-pf004-u-plussa007-au1",
+   "votes": 6,
+   "votes_neg": 0,
+   "comments": 0,
+   "expiry": "2026-12-01T00:00:00+11:00",
+   "categories": [
+    "Electrical & Electronics",
+    "3D Printer",
+    "Bambu Lab",
+    "Bambu Lab P2S",
+    "Black Friday"
+   ],
+   "posted": "2026-11-29T21:51:44Z"
+  },
+  {
+   "node": "986500",
+   "title": "Fisher & Paykel 10kg Series 7 Contemporary Front Load Washer $816 (price beat + code) @ The Good Guys",
+   "link": "https://www.ozbargain.com.au/node/986500",
+   "url": "https://www.thegoodguys.com.au/fisher-and-paykel-10kg-series-7-contemporary-front-load-washer-wh1060dg5",
+   "votes": 5,
+   "votes_neg": 0,
+   "comments": 3,
+   "expiry": "2026-12-01T00:00:00+11:00",
+   "categories": [
+    "Home & Garden",
+    "Black Friday"
+   ],
+   "posted": "2026-11-29T21:42:44Z"
+  },
+  {
+   "node": "986498",
+   "title": "Johnnie Walker Black Ruby Whisky 700ml $47.60 + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
+   "link": "https://www.ozbargain.com.au/node/986498",
+   "url": "https://www.amazon.com.au/dp/B0D55RFHP2",
+   "votes": 3,
+   "votes_neg": 0,
+   "comments": 0,
+   "expiry": "",
+   "categories": [
+    "Alcohol",
+    "Black Friday"
+   ],
+   "posted": "2026-11-29T21:37:13Z"
+  },
+  {
+   "node": "986497",
+   "title": "Gigabyte Radeon RX 7600 Gaming OC 8GB Video Card $389 + Delivery at Mwave",
+   "link": "https://www.ozbargain.com.au/node/986497",
+   "url": "https://www.mwave.com.au/products/gigabyte-radeon-rx-7600-gaming-oc-8gb-video-card",
+   "votes": 7,
+   "votes_neg": 0,
+   "comments": 11,
+   "expiry": "2026-11-30T08:44:00+11:00",
+   "categories": [
+    "Computing",
+    "AMD",
+    "Black Friday",
+    "Computer Component",
+    "Video Card"
+   ],
+   "posted": "2026-11-29T21:20:40Z"
+  },
+  {
+   "node": "986495",
+   "title": "TERRAMASTER D4-320 External Hard Drive Enclosure - 4bay USB 3.2 … $263.99 (RRP $329.99) Delivered @ Amazon AU",
+   "link": "https://www.ozbargain.com.au/node/986495",
+   "url": "https://www.amazon.com.au/dp/B0CTTL9R7Z",
+   "votes": 11,
+   "votes_neg": 0,
+   "comments": 7,
+   "expiry": "2026-12-01T00:00:00+11:00",
+   "categories": [
+    "Electrical & Electronics",
+    "Black Friday"
+   ],
+   "posted": "2026-11-29T20:46:06Z"
+  },
+  {
+   "node": "986494",
+   "title": "Valvoline Restore & Protect 5W-30 Engine Oil 6 Litre $59.99 (RRP $79.99) Delivered @ Amazon AU",
+   "link": "https://www.ozbargain.com.au/node/986494",
+   "url": "https://www.amazon.com.au/dp/B0GSF5S7YP",
+   "votes": 4,
+   "votes_neg": 0,
+   "comments": 1,
+   "expiry": "",
+   "categories": [
+    "Automotive",
+    "5W-30",
+    "Engine Oil",
+    "Valvoline",
+    "Valvoline Restore & Protect"
+   ],
+   "posted": "2026-11-29T20:35:11Z"
+  },
+  {
+   "node": "986493",
+   "title": "eufy E18 Robot Lawn Mower $1679.95 ($1669.95 with Free Membership) Delivered @ Anker eufy",
+   "link": "https://www.ozbargain.com.au/node/986493",
+   "url": "https://www.eufy.com/au/products/eufy-robot-lawn-mower-e18",
+   "votes": 4,
+   "votes_neg": 0,
+   "comments": 16,
+   "expiry": "",
+   "categories": [
+    "Electrical & Electronics",
+    "Black Friday",
+    "eufy",
+    "eufy E18 Robot Lawn Mower",
+    "Robotic Mower"
+   ],
+   "posted": "2026-11-29T20:26:36Z"
+  },
+  {
+   "node": "986492",
+   "title": "Join Optus NBN & Stay Connected for 90 Days, Get $300 Cashback (New Optus Customers) @ ShopBack AU",
+   "link": "https://www.ozbargain.com.au/node/986492",
+   "url": "https://www.shopback.com.au/optus",
+   "votes": 28,
+   "votes_neg": 0,
+   "comments": 22,
+   "expiry": "2026-12-01T00:00:00+11:00",
+   "categories": [
+    "Internet",
+    "Black Friday",
+    "Broadband",
+    "nbn",
+    "Optus"
+   ],
+   "posted": "2026-11-29T20:00:34Z"
+  },
+  {
+   "node": "986491",
+   "title": "Samsung Galaxy Tab A11+ 128GB/6GB Wi-Fi $239 via Price Check Button + Delivery ($0 C&C) @ The Good Guys",
+   "link": "https://www.ozbargain.com.au/node/986491",
+   "url": "https://www.thegoodguys.com.au/samsung-galaxy-tab-a11-plus-wi-fi-6gb-128gb-grey-sm-x230nzaaxsa",
+   "votes": 39,
+   "votes_neg": 0,
+   "comments": 20,
+   "expiry": "2026-12-01T00:00:00+11:00",
+   "categories": [
+    "Computing",
+    "Black Friday",
+    "Samsung",
+    "Samsung Galaxy Tab A11 Plus",
+    "Tablet"
+   ],
+   "posted": "2026-11-29T19:54:20Z"
+  },
+  {
+   "node": "986489",
+   "title": "Hisense 2.5kW Reverse Cycle Split System $569, Hisense 58\" 4K Hi-QLED TV $552 (Using Price Check + Code) @ The Good Guys",
+   "link": "https://www.ozbargain.com.au/node/986489",
+   "url": "https://www.thegoodguys.com.au/hisense-25kw-air-q-series-reverse-cycle-split-system-hawu9kr",
+   "votes": 33,
+   "votes_neg": 0,
+   "comments": 3,
+   "expiry": "2026-12-01T00:00:00+11:00",
+   "categories": [
+    "Electrical & Electronics",
+    "Black Friday"
+   ],
+   "posted": "2026-11-29T19:38:19Z"
+  },
+  {
+   "node": "986488",
+   "title": "Deebot T90 Omni Robot Vacuum and Mop + Accessories Kit + 1L Cleaning Solution $669 Delivered @ Ecovacs",
+   "link": "https://www.ozbargain.com.au/node/986488",
+   "url": "https://www.ecovacs.com/au/shop/deebot-robotic-vacuum-cleaner/deebot-t90-omni",
+   "votes": 6,
+   "votes_neg": 0,
+   "comments": 2,
+   "expiry": "",
+   "categories": [
+    "Home & Garden",
+    "Black Friday"
+   ],
+   "posted": "2026-11-29T19:14:02Z"
+  },
+  {
+   "node": "986487",
+   "title": "Lenovo Legion Pro 27Q-10 27\" QHD OLED Gaming Monitor $429 + Delivery ($0 C&C/In-Store) @ The Good Guys",
+   "link": "https://www.ozbargain.com.au/node/986487",
+   "url": "https://www.thegoodguys.com.au/lenovo-legion-pro-27q-10-27-inches-qhd-oled-gaming-monitor-68cfgacbau",
+   "votes": 18,
+   "votes_neg": 0,
+   "comments": 2,
+   "expiry": "2026-12-01T00:00:00+11:00",
+   "categories": [
+    "Computing",
+    "Black Friday",
+    "Computer Peripheral",
+    "OLED Monitor"
+   ],
+   "posted": "2026-11-29T19:08:14Z"
+  },
+  {
+   "node": "986486",
+   "title": "Quilton 3-Ply Toilet Tissue 48 Rolls $22.65 ($20.38 Subscribe & Save) + Delivery ($0 with Prime/ $59 Spend) @ Amazon AU",
+   "link": "https://www.ozbargain.com.au/node/986486",
+   "url": "https://www.amazon.com.au/dp/B09T1F745V",
+   "votes": 57,
+   "votes_neg": 0,
+   "comments": 11,
+   "expiry": "",
+   "categories": [
+    "Home & Garden",
+    "Black Friday",
+    "Quilton",
+    "Quilton Toilet Tissues",
+    "Toilet Paper"
+   ],
+   "posted": "2026-11-29T19:00:51Z"
+  },
+  {
+   "node": "986484",
+   "title": "Haier 7kg Heat Pump Dryer $561 + Delivery ($0 C&C/In-Store) @ The Good Guys",
+   "link": "https://www.ozbargain.com.au/node/986484",
+   "url": "https://www.thegoodguys.com.au/haier-7kg-heat-pump-dryer-hdhps70lw1?utm_pmaxpaidsearch&gad_campaignid=20283669524&gad_source=1&gbraid=0AAAAACuCjWXolqx9j0wthp9bc7hT77_sA&gclid=CjwKCAiAt6_YBhA7EiwAeGntHDYFBM9Pl9Wg7tJyO4tx0617lesZgYMarC6vP8TvkDdi&gclsrc=aw.ds",
+   "votes": 11,
+   "votes_neg": 0,
+   "comments": 3,
+   "expiry": "2026-12-01T00:00:00+11:00",
+   "categories": [
+    "Electrical & Electronics",
+    "Black Friday",
+    "Haier HDHPS70LW1"
+   ],
+   "posted": "2026-11-29T15:59:25Z"
+  },
+  {
+   "node": "986483",
+   "title": "Meta Quest 3 512GB $964.95 Delivered @ The Pavilion via Woolworths Everyday Market",
+   "link": "https://www.ozbargain.com.au/node/986483",
+   "url": "https://www.woolworths.com.au/shop/productdetails/1130415333/meta-quest-3-512gb",
+   "votes": 9,
+   "votes_neg": 0,
+   "comments": 7,
+   "expiry": "2026-11-30T06:48:26+11:00",
+   "categories": [
+    "Gaming",
+    "Black Friday",
+    "Meta",
+    "Meta Quest 3",
+    "Virtual Reality Headset"
+   ],
+   "posted": "2026-11-29T15:35:02Z"
+  },
+  {
+   "node": "986482",
+   "title": "Inkbird INT-12E-BW Wireless Meat Thermometer $76.99 (Was $109.99) Delivered @ Inkbird eBay",
+   "link": "https://www.ozbargain.com.au/node/986482",
+   "url": "https://www.ebay.com.au/itm/227076687469",
+   "votes": 10,
+   "votes_neg": 0,
+   "comments": 1,
+   "expiry": "2026-11-30T09:10:27+11:00",
+   "categories": [
+    "Electrical & Electronics",
+    "Black Friday",
+    "Inkbird",
+    "INT-12E-BW",
+    "Wireless Meat Thermometer"
+   ],
+   "posted": "2026-11-29T15:10:30Z"
+  },
+  {
+   "node": "986479",
+   "title": "Roborock Qrevo Edge 2 Set Robot Vacuum and Mop $899 + Free Floor Cleaning Solution Delivered @ Roborock AU via Amazon AU",
+   "link": "https://www.ozbargain.com.au/node/986479",
+   "url": "https://www.amazon.com.au/dp/B0HCBQMQ8S",
+   "votes": 5,
+   "votes_neg": 0,
+   "comments": 3,
+   "expiry": "2026-12-01T00:00:00+11:00",
+   "categories": [
+    "Electrical & Electronics",
+    "Black Friday",
+    "Cyber Monday",
+    "Roborock",
+    "Robotic Mop"
+   ],
+   "posted": "2026-11-29T14:32:07Z"
+  },
+  {
+   "node": "986478",
+   "title": "Optus 350GB 365 Day Prepaid SIM $225 (Was $395) + $90 ShopBack Cashback @ Optus",
+   "link": "https://www.ozbargain.com.au/node/986478",
+   "url": "https://www.optus.com.au/prepaid/sim-plans/395",
+   "votes": 20,
+   "votes_neg": 0,
+   "comments": 16,
+   "expiry": "",
+   "categories": [
+    "Mobile",
+    "Black Friday",
+    "Optus 350GB 365 Day Prepaid SIM"
+   ],
+   "posted": "2026-11-29T14:23:53Z"
+  },
+  {
+   "node": "986476",
+   "title": "Spend $200 & Save $50 off Online Order @ Supercheap Auto",
+   "link": "https://www.ozbargain.com.au/node/986476",
+   "url": "https://www.supercheapauto.com.au/",
+   "votes": 11,
+   "votes_neg": 0,
+   "comments": 3,
+   "expiry": "2026-11-30T23:59:00+11:00",
+   "categories": [
+    "Automotive",
+    "Black Friday"
+   ],
+   "posted": "2026-11-29T14:09:10Z"
+  },
+  {
+   "node": "986475",
+   "title": "Dreame Bladeless Fan MF10 $199.99 @ Costco Wholesale (membership required)",
+   "link": "https://www.ozbargain.com.au/node/986475",
+   "url": "https://www.costco.com.au/Home-Kitchen/Heating-Cooling/Fans/Dreame-Bladeless-Fan-MF10/p/275699",
+   "votes": 16,
+   "votes_neg": 0,
+   "comments": 2,
+   "expiry": "2026-12-01T00:00:00+11:00",
+   "categories": [
+    "Electrical & Electronics",
+    "Black Friday",
+    "Dreame",
+    "Dreame MF10",
+    "Fan"
+   ],
+   "posted": "2026-11-29T14:07:29Z"
+  },
+  {
+   "node": "986474",
+   "title": "Nintendo Switch 2 + Mario Kart World + 3mth Nintendo Online Bundle $786.95 + Delivery @ The Gamesmen via Everyday Market",
+   "link": "https://www.ozbargain.com.au/node/986474",
+   "url": "https://www.woolworths.com.au/shop/productdetails/1134120463/nintendo-switch-2-console-with-mario-kart-world-and-3-months-online-membership-bundle",
+   "votes": 25,
+   "votes_neg": 0,
+   "comments": 24,
+   "expiry": "2026-12-02T00:00:00+11:00",
+   "categories": [
+    "Gaming",
+    "Black Friday"
+   ],
+   "posted": "2026-11-29T13:40:18Z"
+  },
   {
    "node": "986473",
    "title": "Breville The Dual Boiler Espresso Machine BES920BSS $875 (via Price Check Button) + Delivery ($0 C&C) @ The Good Guys",
    "link": "https://www.ozbargain.com.au/node/986473",
    "url": "https://www.thegoodguys.com.au/breville-the-dual-boiler-stainless-steel-bes920bss",
-   "votes": 4,
+   "votes": 77,
    "votes_neg": 0,
-   "comments": 3,
+   "comments": 36,
    "expiry": "2026-12-01T00:00:00+11:00",
    "categories": [
     "Electrical & Electronics",
@@ -25,9 +496,9 @@
    "title": "$40 off $250-$399 Spend, $60 off $400+ Spend (e.g. Breville Barista Express $458) + Delivery ($0 C&C) @ The Good Guys",
    "link": "https://www.ozbargain.com.au/node/986471",
    "url": "https://www.thegoodguys.com.au/breville-the-barista-express-salted-liquorice-bes870slq",
-   "votes": 9,
+   "votes": 39,
    "votes_neg": 0,
-   "comments": 0,
+   "comments": 7,
    "expiry": "2026-12-01T00:00:00+11:00",
    "categories": [
     "Electrical & Electronics",
@@ -40,12 +511,12 @@
   },
   {
    "node": "986469",
-   "title": "Everyday Market from Woolworths: 30% Cashback on $300-$1000 Spend (Excludes Coupons) @ ShopBack",
+   "title": "Everyday Market from Woolworths: 30% Cashback on $300.01-$1000 Spend (Excludes Coupons) @ ShopBack",
    "link": "https://www.ozbargain.com.au/node/986469",
    "url": "https://www.shopback.com.au/everyday-market",
-   "votes": 32,
-   "votes_neg": 0,
-   "comments": 14,
+   "votes": 125,
+   "votes_neg": 12,
+   "comments": 161,
    "expiry": "2026-11-30T23:59:00+11:00",
    "categories": [
     "Other",
@@ -163,9 +634,9 @@
    "title": "Impact Whey Protein 1kg (Strawberry or Choc Orange) $33.49 + $9.99 Shipping @ MyProtein",
    "link": "https://www.ozbargain.com.au/node/986459",
    "url": "https://au.myprotein.com/p/sports-nutrition/impact-whey-protein/12313105/",
-   "votes": 51,
+   "votes": 81,
    "votes_neg": 0,
-   "comments": 31,
+   "comments": 41,
    "expiry": "",
    "categories": [
     "Groceries",
@@ -275,9 +746,9 @@
    "title": "dreame G10 Wet Dry Vacuum Cleaner $169.99 (RRP $549) Delivered @ Dreame via Amazon AU",
    "link": "https://www.ozbargain.com.au/node/986446",
    "url": "https://www.amazon.com.au/dp/B0F5G36FVK",
-   "votes": 49,
+   "votes": 60,
    "votes_neg": 0,
-   "comments": 18,
+   "comments": 33,
    "expiry": "2026-11-30T23:59:00+11:00",
    "categories": [
     "Electrical & Electronics",
@@ -376,9 +847,9 @@
    "title": "Mountain Designs 1L Titanium Drink Bottle 2 for $50 (RRP $139.99 each) + Delivery ($0 C&C/In-Store) @ Anaconda",
    "link": "https://www.ozbargain.com.au/node/986433",
    "url": "https://www.anacondastores.com/en-au/p/mountain-designs-1l-titanium-water-bottle/BP90251852-titanium",
-   "votes": 158,
+   "votes": 200,
    "votes_neg": 0,
-   "comments": 59,
+   "comments": 74,
    "expiry": "",
    "categories": [
     "Sports & Outdoors",
@@ -407,7 +878,7 @@
    "title": "[PC, Steam] Free: Legacy - Reawakening @ Steam",
    "link": "https://www.ozbargain.com.au/node/986431",
    "url": "https://store.steampowered.com/app/3668990/Legacy_Reawakening/",
-   "votes": 82,
+   "votes": 115,
    "votes_neg": 0,
    "comments": 3,
    "expiry": "",
@@ -476,9 +947,9 @@
    "title": "Team T-Force Delta RGB 16GB (2x8GB) 5200MHz CL40 DDR5 RAM $269 Delivered / C&C / in-Store @ Scorptec",
    "link": "https://www.ozbargain.com.au/node/986425",
    "url": "https://www.scorptec.com.au/product/memory/ddr5-desktop-memory/130586-ff3d516g5200hc40cdc01",
-   "votes": 43,
+   "votes": 50,
    "votes_neg": 0,
-   "comments": 8,
+   "comments": 9,
    "expiry": "2027-01-03T00:00:00+11:00",
    "categories": [
     "Computing",
@@ -512,9 +983,9 @@
    "title": "TP-Link Tapo T310 Temperature and Humidity Sensor, App $19 (RRP $34) + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
    "link": "https://www.ozbargain.com.au/node/986420",
    "url": "https://www.amazon.com.au/dp/B0BLRQ5HTT",
-   "votes": 46,
+   "votes": 53,
    "votes_neg": 0,
-   "comments": 34,
+   "comments": 37,
    "expiry": "2026-12-01T00:00:00+11:00",
    "categories": [
     "Electrical & Electronics",
@@ -544,9 +1015,9 @@
    "title": "Gerni 3100 2030PSI 1800W High Pressure Washer $99 C&C/Delivered @ Bunnings",
    "link": "https://www.ozbargain.com.au/node/986415",
    "url": "https://www.bunnings.com.au/gerni-3100-2030psi-1800w-high-pressure-washer_p0676432",
-   "votes": 84,
+   "votes": 95,
    "votes_neg": 0,
-   "comments": 57,
+   "comments": 63,
    "expiry": "",
    "categories": [
     "Home & Garden",
@@ -562,9 +1033,9 @@
    "title": "Bambu PLA Filament from $13.19, PETG from $12.09 When Buying 10 or More + 1 Free Gift + Delivery ($0 with $77 Order) @ Bambu Lab",
    "link": "https://www.ozbargain.com.au/node/986411",
    "url": "https://au.store.bambulab.com/pages/filament-sale",
-   "votes": 54,
+   "votes": 66,
    "votes_neg": 0,
-   "comments": 17,
+   "comments": 19,
    "expiry": "2026-12-03T00:00:00+11:00",
    "categories": [
     "Electrical & Electronics",
@@ -579,7 +1050,7 @@
    "title": "Infinity X1 2500 Lumen Rechargeable Work Light 3 Piece Set $24.98 Delivered @ Costco Wholesale",
    "link": "https://www.ozbargain.com.au/node/986407",
    "url": "https://www.costco.com.au/c/Infinity-X1-2500-Lumen-Rechargeable-Work-Light-3-Piece-Set/p/1937956",
-   "votes": 62,
+   "votes": 71,
    "votes_neg": 0,
    "comments": 29,
    "expiry": "2026-12-01T00:00:00+11:00",
@@ -597,9 +1068,9 @@
    "title": "General (Formerly Fujitsu) 7.1kw/8.0kw Lifestyle Next Inverter Split System $1598 (RRP $2288) + Delivery ($0 C&C) @ Retravision",
    "link": "https://www.ozbargain.com.au/node/986404",
    "url": "https://www.retravision.com.au/general-formerly-fujitsu-71kw-80kw-lifestyle-next-inverter-split-system-setasth24kmtenxt-set-asth24kmte-n?srsltid=AY6E962hbY5D_HRnCEsSJ-0kK0to-UzMnRSEpafaB4p6JIFEHyEVUdMJ",
-   "votes": 61,
+   "votes": 69,
    "votes_neg": 0,
-   "comments": 41,
+   "comments": 47,
    "expiry": "",
    "categories": [
     "Electrical & Electronics",
@@ -612,9 +1083,9 @@
    "title": "nbn 25/10 $8/Month for 2 Months ($59/Month Ongoing) @ 8 Networks",
    "link": "https://www.ozbargain.com.au/node/986402",
    "url": "https://8networks.com.au/plans/nbn",
-   "votes": 45,
+   "votes": 50,
    "votes_neg": 0,
-   "comments": 22,
+   "comments": 26,
    "expiry": "2026-12-13T00:00:00+11:00",
    "categories": [
     "Internet",
@@ -629,13 +1100,14 @@
    "title": "Free Shipping with No Min Spend @ Booktopia",
    "link": "https://www.ozbargain.com.au/node/986385",
    "url": "https://www.booktopia.com.au/",
-   "votes": 69,
+   "votes": 75,
    "votes_neg": 0,
    "comments": 5,
    "expiry": "2026-12-01T00:00:00+11:00",
    "categories": [
     "Books & Magazines",
-    "Black Friday"
+    "Black Friday",
+    "Instagrampost"
    ],
    "posted": "2026-11-29T02:36:47Z"
   },
@@ -644,7 +1116,7 @@
    "title": "MiLESEEY TR10 Thermal Imaging Camera US$94.52 (~A$142) Delivered @ MiLESEEY Official Store AliExpress",
    "link": "https://www.ozbargain.com.au/node/986380",
    "url": "https://www.aliexpress.com/item/1005004282324329.html",
-   "votes": 46,
+   "votes": 47,
    "votes_neg": 0,
    "comments": 38,
    "expiry": "",
@@ -662,9 +1134,9 @@
    "title": "Belkin 6-Outlet Surge Protection Strip $26, 8-Outlet with 2.4A USB Charging $38 + Delivery ($0 Prime/ $59 Spend) @ Amazon AU",
    "link": "https://www.ozbargain.com.au/node/986376",
    "url": "https://www.amazon.com.au/dp/B07484QM9T",
-   "votes": 96,
+   "votes": 106,
    "votes_neg": 0,
-   "comments": 42,
+   "comments": 44,
    "expiry": "",
    "categories": [
     "Electrical & Electronics",
