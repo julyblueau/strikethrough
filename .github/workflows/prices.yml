@@ -19,7 +19,9 @@ jobs:
       - uses: actions/checkout@v4
       - name: Probe URLs
         if: ${{ github.event.inputs.probe != '' }}
-        run: python3 scripts/track_prices.py --probe ${{ github.event.inputs.probe }}
+        env:
+          PROBE: ${{ github.event.inputs.probe }}
+        run: python3 scripts/track_prices.py --probe $PROBE
       - name: Track prices
         if: ${{ github.event.inputs.probe == '' }}
         run: python3 scripts/track_prices.py
