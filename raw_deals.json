@@ -144,6 +144,11 @@
       "name": "Retailer product pages (Strikethrough price tracker, 30 Nov)",
       "url": "https://strikethrough.com.au/method/",
       "date": "2026-11-30"
+    },
+    "CROCS_CM": {
+      "name": "Crocs AU Cyber Sale (product pages, checked 30 Nov)",
+      "url": "https://www.crocs.com.au/c/bfcm-sale",
+      "date": "2026-11-30"
     }
   },
   "house_brands": {
@@ -4462,8 +4467,8 @@
       44.99,
       "none",
       "",
-      "",
-      "TG_AU1"
+      "$44.99 in selected colours; black, white and navy $54.99",
+      "CROCS_CM"
     ],
     [
       "mova-master-10",
@@ -5582,6 +5587,71 @@
       "",
       "",
       "OZB"
+    ],
+    [
+      "crocs-baya-clog",
+      "Crocs Baya Clog",
+      "Crocs",
+      "Fashion & Footwear",
+      "Crocs AU",
+      79.99,
+      39.99,
+      "none",
+      "",
+      "",
+      "CROCS_CM"
+    ],
+    [
+      "crocs-kids-classic-clog",
+      "Crocs Kids' Classic Clog",
+      "Crocs",
+      "Fashion & Footwear",
+      "Crocs AU",
+      64.99,
+      39.99,
+      "none",
+      "",
+      "$39.99 in selected colours; most colours $44.99",
+      "CROCS_CM"
+    ],
+    [
+      "crocs-classic-lined-clog",
+      "Crocs Classic Lined Clog",
+      "Crocs",
+      "Fashion & Footwear",
+      "Crocs AU",
+      94.99,
+      29.99,
+      "none",
+      "",
+      "$29.99 in Lavender and Bone/Multi; black $39.99",
+      "CROCS_CM"
+    ],
+    [
+      "crocs-classic-platform-clog",
+      "Crocs Women's Classic Platform Clog",
+      "Crocs",
+      "Fashion & Footwear",
+      "Crocs AU",
+      99.99,
+      59.99,
+      "none",
+      "",
+      "",
+      "CROCS_CM"
+    ],
+    [
+      "crocs-crocband-flip",
+      "Crocs Crocband Flip",
+      "Crocs",
+      "Fashion & Footwear",
+      "Crocs AU",
+      54.99,
+      34.99,
+      "none",
+      "",
+      "",
+      "CROCS_CM"
     ]
   ],
   "community": {
