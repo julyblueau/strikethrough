@@ -202,6 +202,7 @@ def discover(row):
     for p in prods:
         if same_product(row["product"], p.get("title")):
             return urllib.parse.urljoin(base, p["url"].split("?")[0])
+    discover.seen = [p.get("title") for p in prods][:3] or ["(no results) " + body[:80]]
     return None
 
 
@@ -265,7 +266,8 @@ def main():
             except Exception as e:
                 url = None
                 status[rid] = {"ts": ts, "ok": False, "error": f"discover: {e}"[:200]}
-            entry = {"url": url, "auto": True} if url else {"tried": ts[:10]}
+            entry = {"url": url, "auto": True} if url else {"tried": ts[:10], "seen": getattr(discover, "seen", None)}
+            discover.seen = None
             track[rid] = entry
             if not url:
                 continue
