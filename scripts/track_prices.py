@@ -232,6 +232,14 @@ def probe(urls):
 
 
 def main():
+    if "--raw" in sys.argv:  # debug: print the start of any URL's response
+        for u in [a for a in sys.argv if a.startswith("http")]:
+            try:
+                body, final = get(u)
+                print("RAW", u, "->", final, len(body)); print(body[:1500])
+            except Exception as e:
+                print("RAW ERR", u, e)
+        return
     if "--probe" in sys.argv:
         return probe([a for a in sys.argv[sys.argv.index("--probe") + 1:] if a.startswith("http")])
     rows = load(DEALS, {}).get("rows", [])

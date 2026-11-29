@@ -21,7 +21,7 @@ jobs:
         if: ${{ github.event.inputs.probe != '' }}
         env:
           PROBE: ${{ github.event.inputs.probe }}
-        run: python3 scripts/track_prices.py --probe $PROBE --debug
+        run: python3 scripts/track_prices.py $PROBE --debug
       - name: Track prices
         if: ${{ github.event.inputs.probe == '' }}
         run: python3 scripts/track_prices.py
