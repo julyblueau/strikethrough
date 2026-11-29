@@ -193,6 +193,7 @@ def discover(row):
 # ---------- main ----------
 
 def probe(urls):
+    r = None
     """Test extraction on sample URLs: python3 scripts/track_prices.py --probe URL..."""
     for u in urls:
         try:
@@ -201,11 +202,23 @@ def probe(urls):
             print(("OK  " if r else "FAIL"), u, "robots=" + str(ok), json.dumps(r) if r else "")
         except Exception as e:
             print("ERR ", u, str(e)[:150])
+        if "--debug" in sys.argv and not r:
+            try:
+                page, final = get(u)
+                print("  DBG len", len(page), "final", final, "ldjson", page.count("application/ld+json"))
+                for m in list(re.finditer(r'(?i)(price|amount)["\']?\s*[:=]\s*["\']?\$?[\d.,]{2,}', page))[:6]:
+                    print("  DBG", page[max(0, m.start()-60):m.end()+20].replace("\n", " "))
+                for m in list(re.finditer(r'application/ld\+json[^>]*>', page))[:3]:
+                    print("  DBG LD", page[m.end():m.end()+220].replace("\n", " "))
+                if "shopify" in page.lower():
+                    print("  DBG shopify mentioned", page.lower().count("shopify"))
+            except Exception as e:
+                print("  DBG err", e)
 
 
 def main():
     if "--probe" in sys.argv:
-        return probe(sys.argv[sys.argv.index("--probe") + 1:])
+        return probe([a for a in sys.argv[sys.argv.index("--probe") + 1:] if a.startswith("http")])
     rows = load(DEALS, {}).get("rows", [])
     track = load(TRACK, {})
     hist = load(HIST, {})
