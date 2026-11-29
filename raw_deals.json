@@ -139,6 +139,11 @@
       "name": "BlackFridaySales.com.au – deal tables by retailer",
       "url": "https://www.blackfridaysales.com.au/",
       "date": "2026-11-27"
+    },
+    "RTL_PAGE": {
+      "name": "Retailer product pages (Strikethrough price tracker, 29 Nov)",
+      "url": "https://strikethrough.com.au/method/",
+      "date": "2026-11-29"
     }
   },
   "house_brands": {
@@ -229,11 +234,11 @@
       "TVs & Home Theatre",
       "The Good Guys",
       4995,
+      2495.0,
+      "higher_before",
       2378,
-      "none",
-      "",
-      "",
-      "OZB"
+      "Was $2,378 on 28 Nov",
+      "RTL_PAGE"
     ],
     [
       "sony-65-bravia7ii",
@@ -255,11 +260,11 @@
       "TVs & Home Theatre",
       "The Good Guys",
       2495,
-      1944,
+      1694.0,
       "none",
       "",
       "Was $2,274 earlier this month — price has kept falling",
-      "TG_TGG"
+      "RTL_PAGE"
     ],
     [
       "samsung-85-frame-pro",
@@ -268,11 +273,11 @@
       "TVs & Home Theatre",
       "JB Hi-Fi",
       4995,
+      3766.0,
+      "higher_before",
       3412,
-      "none",
-      "",
-      "",
-      "CN"
+      "Was $3,412 on 27 Nov",
+      "RTL_PAGE"
     ],
     [
       "kogan-75-miniled",
@@ -1074,11 +1079,11 @@
       "Coffee Machines",
       "The Good Guys",
       1399,
-      898,
+      848.0,
       "none",
       "",
       "Price Beat takes it to $888",
-      "TG_TGG"
+      "RTL_PAGE"
     ],
     [
       "breville-oracle",
@@ -1386,11 +1391,11 @@
       "Vacuums & Floorcare",
       "The Good Guys",
       1349,
-      898,
+      845.0,
       "none",
       "",
       "Dropped from $949 earlier in the sale; Price Beat may lower it further",
-      "TR_LIVE"
+      "RTL_PAGE"
     ],
     [
       "dyson-v16-piston",
@@ -1425,11 +1430,11 @@
       "Vacuums & Floorcare",
       "The Good Guys",
       649,
-      375,
+      268.0,
       "none",
       "",
       "",
-      "TG_TGG"
+      "RTL_PAGE"
     ],
     [
       "dyson-v10",
@@ -1581,11 +1586,11 @@
       "Vacuums & Floorcare",
       "JB Hi-Fi",
       1499,
-      749,
+      644.0,
       "none",
       "",
       "",
-      "CN"
+      "RTL_PAGE"
     ],
     [
       "ecovacs-t30s-pro",
@@ -1750,11 +1755,11 @@
       "Hair & Beauty Tools",
       "The Good Guys",
       599,
-      488,
+      465.0,
       "none",
       "",
       "Price Beat takes it to $463",
-      "TG_TGG"
+      "RTL_PAGE"
     ],
     [
       "shark-glossi",
@@ -2238,19 +2243,6 @@
       "TR_PHONE"
     ],
     [
-      "nothing-phone-3a-pro",
-      "Nothing Phone (3a) Pro (256GB)",
-      "Nothing",
-      "Phones & Wearables",
-      "JB Hi-Fi",
-      849,
-      619,
-      "none",
-      "",
-      "",
-      "TR_PHONE"
-    ],
-    [
       "nothing-phone-3",
       "Nothing Phone 3 (256GB)",
       "Nothing",
@@ -2355,19 +2347,6 @@
       "TR_TV"
     ],
     [
-      "lg-42-c6",
-      "LG 42\" C6 OLED",
-      "LG",
-      "TVs & Home Theatre",
-      "The Good Guys",
-      1995,
-      1464,
-      "none",
-      "",
-      "",
-      "TR_TV"
-    ],
-    [
       "lg-48-b6",
       "LG 48\" B6 OLED",
       "LG",
@@ -2378,19 +2357,6 @@
       "none",
       "",
       "",
-      "TR_TV"
-    ],
-    [
-      "lg-65-b6",
-      "LG 65\" B6 OLED",
-      "LG",
-      "TVs & Home Theatre",
-      "The Good Guys",
-      3295,
-      2388,
-      "higher_before",
-      "1995",
-      "Was $1,995 at JB Hi-Fi on 10 September (TechRadar)",
       "TR_TV"
     ],
     [
@@ -2647,11 +2613,11 @@
       "TVs & Home Theatre",
       "JB Hi-Fi",
       2995,
-      1884,
+      1865.0,
       "none",
       "",
       "",
-      "BFS_AU"
+      "RTL_PAGE"
     ],
     [
       "lg-65-g6",
@@ -2660,11 +2626,11 @@
       "TVs & Home Theatre",
       "JB Hi-Fi",
       4995,
-      3485,
+      3294.0,
       "none",
       "",
       "",
-      "JB_CAT"
+      "RTL_PAGE"
     ],
     [
       "lg-48-b6",
@@ -2699,11 +2665,11 @@
       "TVs & Home Theatre",
       "JB Hi-Fi",
       1895,
-      1575,
+      1345.0,
       "none",
       "",
       "",
-      "JB_CAT"
+      "RTL_PAGE"
     ],
     [
       "tcl-75-c7l",
@@ -2712,11 +2678,11 @@
       "TVs & Home Theatre",
       "JB Hi-Fi",
       2495,
-      1984,
+      1695.0,
       "none",
       "",
       "",
-      "JB_CAT"
+      "RTL_PAGE"
     ],
     [
       "tcl-75-c8l",
@@ -2803,11 +2769,11 @@
       "TVs & Home Theatre",
       "JB Hi-Fi",
       1795,
-      1188,
+      994.0,
       "none",
       "",
       "",
-      "JB_CAT"
+      "RTL_PAGE"
     ],
     [
       "samsung-65-qn80h",
@@ -2816,11 +2782,11 @@
       "TVs & Home Theatre",
       "JB Hi-Fi",
       2195,
-      1485,
+      1445.0,
       "none",
       "",
       "",
-      "JB_CAT"
+      "RTL_PAGE"
     ],
     [
       "samsung-75-qn80h",
@@ -2829,11 +2795,11 @@
       "TVs & Home Theatre",
       "JB Hi-Fi",
       2995,
-      1966,
+      1845.0,
       "none",
       "",
       "",
-      "JB_CAT"
+      "RTL_PAGE"
     ],
     [
       "samsung-55-s90h",
@@ -2959,11 +2925,11 @@
       "Phones & Wearables",
       "JB Hi-Fi",
       599,
-      447,
+      429.0,
       "none",
       "",
       "",
-      "JB_CAT"
+      "RTL_PAGE"
     ],
     [
       "iphone-air-256",
@@ -3154,11 +3120,11 @@
       "TVs & Home Theatre",
       "The Good Guys",
       4995,
-      2995,
+      2888.0,
       "none",
       "",
       "Dropped from $3,685 earlier in the sale",
-      "TG_TGG"
+      "RTL_PAGE"
     ],
     [
       "samsung-55-qn80h",

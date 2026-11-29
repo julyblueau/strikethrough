@@ -59,9 +59,11 @@
   "url": "https://www.thegoodguys.com.au/bose-tv-speaker-soundbar-838309-5110"
  },
  "breville-barista-express@The Good Guys": {
-  "auto": true,
-  "checked": "2026-11-29",
-  "url": "https://www.thegoodguys.com.au/breville-the-barista-express-bes870btr4ian1"
+  "rejected": "https://www.thegoodguys.com.au/breville-the-barista-express-bes870btr4ian1",
+  "seen": [
+   "different variant/product (manual review 29 Nov)"
+  ],
+  "tried": "manual"
  },
  "breville-barista-pro@The Good Guys": {
   "auto": true,
@@ -300,9 +302,11 @@
   "tried": "2026-11-29"
  },
  "galaxy-tab-a11-plus@JB Hi-Fi": {
-  "auto": true,
-  "checked": "2026-11-29",
-  "url": "https://www.jbhifi.com.au/products/samsung-galaxy-tab-a11-11-5g-128gb-grey"
+  "rejected": "https://www.jbhifi.com.au/products/samsung-galaxy-tab-a11-11-5g-128gb-grey",
+  "seen": [
+   "different variant/product (manual review 29 Nov)"
+  ],
+  "tried": "manual"
  },
  "galaxy-tab-a11-plus@Samsung AU": {
   "seen": null,
@@ -548,9 +552,11 @@
   "tried": "2026-11-29"
  },
  "lenovo-legion-5i@The Good Guys": {
-  "auto": true,
-  "checked": "2026-11-29",
-  "url": "https://www.thegoodguys.com.au/lenovo-legion-5i-16-inches-i9-16gb-1tb-rtx4060-8gb-gaming-laptop-83dg007rau"
+  "rejected": "https://www.thegoodguys.com.au/lenovo-legion-5i-16-inches-i9-16gb-1tb-rtx4060-8gb-gaming-laptop-83dg007rau",
+  "seen": [
+   "different variant/product (manual review 29 Nov)"
+  ],
+  "tried": "manual"
  },
  "lenovo-loq-24@The Good Guys": {
   "auto": true,
@@ -670,9 +676,11 @@
   "url": "https://www.jbhifi.com.au/products/breville-nespresso-vertuo-next-capsule-coffee-machine-bundle-light-grey"
  },
  "nespresso-vertuo-pop@The Good Guys": {
-  "auto": true,
-  "checked": "2026-11-29",
-  "url": "https://www.thegoodguys.com.au/nespresso-vertuo-pop-capsule-coffee-machine-bundle-white-bnv150wht4jan1"
+  "rejected": "https://www.thegoodguys.com.au/nespresso-vertuo-pop-capsule-coffee-machine-bundle-white-bnv150wht4jan1",
+  "seen": [
+   "different variant/product (manual review 29 Nov)"
+  ],
+  "tried": "manual"
  },
  "ninja-slushi@JB Hi-Fi": {
   "auto": true,
@@ -730,9 +738,11 @@
   "tried": "2026-11-29"
  },
  "philips-2000-airfryer@JB Hi-Fi": {
-  "auto": true,
-  "checked": "2026-11-29",
-  "url": "https://www.jbhifi.com.au/products/philips-2000-series-6-2l-air-fryer-xl-black"
+  "rejected": "https://www.jbhifi.com.au/products/philips-2000-series-6-2l-air-fryer-xl-black",
+  "seen": [
+   "different variant/product (manual review 29 Nov)"
+  ],
+  "tried": "manual"
  },
  "philips-3000-xxl@The Good Guys": {
   "seen": [
@@ -896,9 +906,11 @@
   "tried": "2026-11-29"
  },
  "sennheiser-accentum@JB Hi-Fi": {
-  "auto": true,
-  "checked": "2026-11-29",
-  "url": "https://www.jbhifi.com.au/products/sennheiser-accentum-true-wireless-anc-in-ear-headphones-black"
+  "rejected": "https://www.jbhifi.com.au/products/sennheiser-accentum-true-wireless-anc-in-ear-headphones-black",
+  "seen": [
+   "different variant/product (manual review 29 Nov)"
+  ],
+  "tried": "manual"
  },
  "shark-flexstyle@The Good Guys": {
   "auto": true,
