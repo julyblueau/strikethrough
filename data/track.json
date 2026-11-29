@@ -149,9 +149,11 @@
   "tried": "2026-11-29"
  },
  "dyson-airwrap-id@The Good Guys": {
-  "auto": true,
-  "checked": "2026-11-29",
-  "url": "https://www.thegoodguys.com.au/dyson-airwrap-co-anda-2x-ceramic-pink-492472-01"
+  "rejected": "https://www.thegoodguys.com.au/dyson-airwrap-co-anda-2x-ceramic-pink-492472-01",
+  "seen": [
+   "wrong product (manual review)"
+  ],
+  "tried": "manual"
  },
  "dyson-hp2@Kogan": {
   "seen": null,
@@ -715,9 +717,11 @@
   "url": "https://www.thegoodguys.com.au/nutribullet-turbo-ultimate-pack-black-nbt07400-1009ak"
  },
  "oura-ring-5@JB Hi-Fi": {
-  "auto": true,
-  "checked": "2026-11-29",
-  "url": "https://www.jbhifi.com.au/products/oura-ring-4-size-5-gold"
+  "rejected": "https://www.jbhifi.com.au/products/oura-ring-4-size-5-gold",
+  "seen": [
+   "wrong product (manual review)"
+  ],
+  "tried": "manual"
  },
  "oura-ring-5@Myer": {
   "seen": [

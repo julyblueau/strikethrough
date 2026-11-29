@@ -44,6 +44,16 @@ RUN = datetime.datetime.now(ZoneInfo("Australia/Sydney"))
 RUN_TS = RUN.strftime("%Y-%m-%dT%H:%M")
 HIST_PATH = HERE / "data" / "history.json"
 HISTORY = json.loads(HIST_PATH.read_text()) if HIST_PATH.exists() else {}
+# merge prices read straight from retailer pages by scripts/track_prices.py (daily GitHub Action)
+_SCRAPED = HERE / "data" / "scraped_history.json"
+STALE = []
+SCRAPED = json.loads(_SCRAPED.read_text()) if _SCRAPED.exists() else {}
+if SCRAPED:
+    for _id, _pts in SCRAPED.items():
+        _have = HISTORY.setdefault(_id, [])
+        _seen = {pt[0] for pt in _have}
+        _have.extend(pt for pt in _pts if pt[0] not in _seen)
+        _have.sort(key=lambda pt: pt[0])
 
 def slugify(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
@@ -84,6 +94,12 @@ for d in deals:
     h = d["history"]
     # our own tracked history can override "no history" from the sources
     past = [pt for pt in HISTORY.get(did, []) if pt[0] != RUN_TS]
+    live_now = (SCRAPED.get(did) or [[None, None]])[-1][1]
+    if live_now and live_now < now * 0.99:
+        # the retailer's page is already cheaper than our row: our row is stale, not "cheaper before"
+        scraped_ts = {pt[0] for pt in SCRAPED[did]}
+        past = [pt for pt in past if pt[0] not in scraped_ts]
+        STALE.append((did, now, live_now))
     if past:
         lowest = min(past, key=lambda pt: pt[1])
         days = {pt[0][:10] for pt in past}
@@ -229,5 +245,9 @@ out = sys.argv[1] if len(sys.argv) > 1 else HERE / "deals.json"
 pathlib.Path(out).write_text(json.dumps({"rows": rows, "meta": meta}, ensure_ascii=False))
 from collections import Counter
 print(len(rows), "rows")
+if STALE:
+    print(f"{len(STALE)} rows priced higher than the retailer's page today (update in raw_deals.json):")
+    for _id, _n, _l in STALE:
+        print(f"  {_id}: listed {_n} -> retailer {_l}")
 print(Counter(r["verdict"] for r in rows))
 print(Counter(r["was_check"].split(" (")[0] for r in rows))

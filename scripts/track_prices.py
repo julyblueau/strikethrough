@@ -206,6 +206,11 @@ def same_product(name, title):
         return False  # accessory / refurbished / other listing
     if not all(t in raw_have for t in raw_want if t.isdigit()):
         return False  # every number in the name (size, generation) must appear
+    wseq = re.findall(r"[a-z0-9]+", (name or "").lower())
+    hseq = " " + " ".join(re.findall(r"[a-z0-9]+", (title or "").lower())) + " "
+    for a, b in zip(wseq, wseq[1:]):
+        if b.isdigit() and not a.isdigit() and a not in STOP and f" {a} {b} " not in hseq:
+            return False  # "ring 5" must not match "ring 4 size 5"
     models = [t for t in want if re.search(r"\d", t) and re.search(r"[a-z]", t)]
     if models and not all(m in have for m in models):
         return False  # model numbers must agree

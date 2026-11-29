@@ -86,3 +86,13 @@ A scheduled refresh runs twice a day and commits new data here. By hand: edit `r
 ## Form notifications
 
 Every form submission (verified list, Pro enquiry, check request, price alert) is stored in KV and also emailed to `NOTIFY_TO` through Resend (`worker/notify.js`). Replying to the email replies to the person who submitted it. Needs Worker secrets `RESEND_API_KEY` and `NOTIFY_TO`. Test with `/api/test-email?key=<EXPORT_KEY>`.
+
+## Price tracker (daily)
+
+`.github/workflows/prices.yml` runs `scripts/track_prices.py` every morning (~5:40am Sydney) and on demand (Actions → Price tracker → Run workflow).
+
+- **Finding product pages:** product URLs are matched from each retailer's published sitemap (JB Hi-Fi, The Good Guys, Target, Myer, Officeworks, Big W, Bing Lee). A match has to cover the product name, keep model numbers and sizes, and skip accessories and refurbished listings, and its first price has to be close to the deal's price. Saved in `data/track.json` (`"auto": true` means matched automatically; add `"url"` by hand for anything else).
+- **Reading prices:** Shopify product `.js`, then schema.org JSON-LD, then price meta tags, then embedded state (Officeworks). robots.txt is respected, requests are 2.5s apart, and the bot identifies itself with a contact address.
+- **Output:** `data/scraped_history.json` (price points) and `data/scraped_status.json` (latest price and status per deal). build.py merges the history and lists rows where the retailer is now cheaper than the listing.
+- **Not covered:** Amazon (blocks automated access; use Keepa or the Product Advertising API), Kogan, EB Games and Harvey Norman (block bots), and Bing Lee (sitemap blocked).
+- **Test URLs:** run the workflow with the probe input set to product URLs to see which extraction method works.
