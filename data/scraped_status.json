@@ -44,15 +44,6 @@
   "ts": "2026-11-29T18:48",
   "url": "https://www.thegoodguys.com.au/bose-tv-speaker-soundbar-838309-5110"
  },
- "breville-barista-express@The Good Guys": {
-  "available": true,
-  "method": "jsonld",
-  "ok": true,
-  "price": 648.0,
-  "title": "Breville the Barista Express Black Truffle",
-  "ts": "2026-11-29T18:48",
-  "url": "https://www.thegoodguys.com.au/breville-the-barista-express-bes870btr4ian1"
- },
  "breville-barista-pro@The Good Guys": {
   "available": true,
   "method": "jsonld",
@@ -115,15 +106,6 @@
   "title": "Dyson Airstrait Straightener Bright Nickel / Copper",
   "ts": "2026-11-29T18:48",
   "url": "https://www.thegoodguys.com.au/dyson-airstrait-straightener-bright-nickel-copper-408204-01"
- },
- "dyson-airwrap-id@The Good Guys": {
-  "available": true,
-  "method": "jsonld",
-  "ok": true,
-  "price": 898.0,
-  "title": "Dyson Airwrap Co-anda 2x Ceramic Pink",
-  "ts": "2026-11-29T18:48",
-  "url": "https://www.thegoodguys.com.au/dyson-airwrap-co-anda-2x-ceramic-pink-492472-01"
  },
  "dyson-v16-piston@The Good Guys": {
   "available": true,
@@ -215,15 +197,6 @@
   "ts": "2026-11-29T18:48",
   "url": "https://www.thegoodguys.com.au/samsung-galaxy-s26-fe-256gb-graphite-11901377304"
  },
- "galaxy-tab-a11-plus@JB Hi-Fi": {
-  "available": true,
-  "method": "shopify",
-  "ok": true,
-  "price": 369.0,
-  "title": "Samsung Galaxy Tab A11+ 11\" 5G 128GB (Grey)",
-  "ts": "2026-11-29T18:48",
-  "url": "https://www.jbhifi.com.au/products/samsung-galaxy-tab-a11-11-5g-128gb-grey"
- },
  "galaxy-watch8-40@JB Hi-Fi": {
   "available": true,
   "method": "shopify",
@@ -296,15 +269,6 @@
   "ts": "2026-11-29T18:48",
   "url": "https://www.thegoodguys.com.au/honor-600-5g-256gb-black-h600-bk"
  },
- "honor-magic-8-pro@JB Hi-Fi": {
-  "available": true,
-  "method": "shopify",
-  "ok": true,
-  "price": 1499.0,
-  "title": "Apple iPad mini 8.3-inch Wi-Fi 512GB (Purple)[A17 Pro Chip]",
-  "ts": "2026-11-29T18:48",
-  "url": "https://www.jbhifi.com.au/products/apple-ipad-mini-8-3-inch-wi-fi-512gb-purplea17-pro-chip"
- },
  "honor-x9d@JB Hi-Fi": {
   "available": true,
   "method": "shopify",
@@ -358,15 +322,6 @@
   "title": "Lenovo Legion 34W-2C 34\" WQHD 240Hz Curved Gaming Monitor",
   "ts": "2026-11-29T18:48",
   "url": "https://www.jbhifi.com.au/products/lenovo-legion-34w-2c-34-wqhd-240hz-curved-gaming-monitor"
- },
- "lenovo-legion-5i@The Good Guys": {
-  "available": true,
-  "method": "jsonld",
-  "ok": true,
-  "price": 2999.0,
-  "title": "Lenovo Legion 5i 16\" i9 16GB 1TB RTX4060 8GB Gaming Laptop",
-  "ts": "2026-11-29T18:48",
-  "url": "https://www.thegoodguys.com.au/lenovo-legion-5i-16-inches-i9-16gb-1tb-rtx4060-8gb-gaming-laptop-83dg007rau"
  },
  "lenovo-loq-24@The Good Guys": {
   "available": true,
@@ -521,15 +476,6 @@
   "ts": "2026-11-29T18:48",
   "url": "https://www.jbhifi.com.au/products/breville-nespresso-vertuo-next-capsule-coffee-machine-bundle-light-grey"
  },
- "nespresso-vertuo-pop@The Good Guys": {
-  "available": true,
-  "method": "jsonld",
-  "ok": true,
-  "price": 188.0,
-  "title": "Nespresso Vertuo Pop Capsule Coffee Machine Bundle White",
-  "ts": "2026-11-29T18:48",
-  "url": "https://www.thegoodguys.com.au/nespresso-vertuo-pop-capsule-coffee-machine-bundle-white-bnv150wht4jan1"
- },
  "ninja-slushi@JB Hi-Fi": {
   "available": false,
   "method": "shopify",
@@ -583,24 +529,6 @@
   "title": "NUTRIBULLET Turbo Ultimate Pack Black",
   "ts": "2026-11-29T18:48",
   "url": "https://www.thegoodguys.com.au/nutribullet-turbo-ultimate-pack-black-nbt07400-1009ak"
- },
- "oura-ring-5@JB Hi-Fi": {
-  "available": true,
-  "method": "shopify",
-  "ok": true,
-  "price": 649.0,
-  "title": "Oura Ring 5 [Size 10] (Gold)",
-  "ts": "2026-11-29T18:48",
-  "url": "https://www.jbhifi.com.au/products/oura-ring-5-size-10-gold"
- },
- "philips-2000-airfryer@JB Hi-Fi": {
-  "available": true,
-  "method": "shopify",
-  "ok": true,
-  "price": 98.0,
-  "title": "Philips 2000 Series 6.2L Air Fryer XL (Black)",
-  "ts": "2026-11-29T18:48",
-  "url": "https://www.jbhifi.com.au/products/philips-2000-series-6-2l-air-fryer-xl-black"
  },
  "pixel-10a@JB Hi-Fi": {
   "available": true,
@@ -754,15 +682,6 @@
   "title": "Samsung 85\" QN70H NEO QLED 4K Mini LED Smart AI TV [2026]",
   "ts": "2026-11-29T18:48",
   "url": "https://www.jbhifi.com.au/products/samsung-85-qn70h-neo-qled-4k-mini-led-smart-ai-tv-2026"
- },
- "sennheiser-accentum@JB Hi-Fi": {
-  "available": true,
-  "method": "shopify",
-  "ok": true,
-  "price": 349.0,
-  "title": "Sennheiser ACCENTUM True Wireless ANC In-Ear Headphones (Black)",
-  "ts": "2026-11-29T18:48",
-  "url": "https://www.jbhifi.com.au/products/sennheiser-accentum-true-wireless-anc-in-ear-headphones-black"
  },
  "shark-flexstyle@The Good Guys": {
   "available": true,

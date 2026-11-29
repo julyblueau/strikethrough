@@ -202,6 +202,8 @@ def same_product(name, title):
     raw_want = set(re.findall(r"[a-z0-9]+", (name or "").lower()))
     if not want:
         return False
+    if want[0] not in have:
+        return False  # brand (first word) must appear
     if (raw_have & NOT_PRODUCT) - raw_want:
         return False  # accessory / refurbished / other listing
     if not all(t in raw_have for t in raw_want if t.isdigit()):
@@ -334,6 +336,8 @@ def main():
         if isinstance(entry, str):
             entry = {"url": entry}
         if not entry or not entry.get("url"):
+            if (entry or {}).get("rejected") or (entry or {}).get("tried") == "manual":
+                continue  # a person rejected the match: never rediscover automatically
             if (entry or {}).get("tried") == ts[:10]:
                 continue  # one discovery attempt per day
             try:

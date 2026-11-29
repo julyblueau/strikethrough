@@ -141,9 +141,9 @@
       "date": "2026-11-27"
     },
     "RTL_PAGE": {
-      "name": "Retailer product pages (Strikethrough price tracker, 29 Nov)",
+      "name": "Retailer product pages (Strikethrough price tracker, 30 Nov)",
       "url": "https://strikethrough.com.au/method/",
-      "date": "2026-11-29"
+      "date": "2026-11-30"
     }
   },
   "house_brands": {
@@ -1430,10 +1430,10 @@
       "Vacuums & Floorcare",
       "The Good Guys",
       649,
+      375.0,
+      "higher_before",
       268.0,
-      "none",
-      "",
-      "",
+      "Was $268 on 29 Nov",
       "RTL_PAGE"
     ],
     [
