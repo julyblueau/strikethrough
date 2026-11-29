@@ -31,10 +31,20 @@ SKIP = {"Amazon AU"} # blocks automated access; needs an official data source in
 # Retailers on Shopify (product discovery via /search/suggest.json)
 SHOPIFY = {
     "JB Hi-Fi": "https://www.jbhifi.com.au",
-    "The Good Guys": "https://www.thegoodguys.com.au",
 }
 
-_robots, _last = {}, {}
+# Retailers whose product URLs are discovered from their published sitemaps
+SITEMAPS = {
+    "JB Hi-Fi": "https://www.jbhifi.com.au/sitemap.xml",
+    "The Good Guys": "https://www.thegoodguys.com.au/sitemap.xml",
+    "Target": "https://www.target.com.au/sitemap.xml",
+    "Myer": "https://www.myer.com.au/sitemap.xml",
+    "Officeworks": "https://www.officeworks.com.au/sitemap.xml",
+    "Big W": "https://www.bigw.com.au/sitemap.xml",
+    "Bing Lee": "https://www.binglee.com.au/sitemap.xml",
+}
+
+_robots, _last, _maps = {}, {}, {}
 
 
 def load(p, default):
@@ -189,13 +199,61 @@ def same_product(name, title):
     return sum(t in have for t in want) / len(want) >= 0.6
 
 
+def sitemap_urls(index_url, depth=0):
+    """All product URLs listed in a sitemap (index), cached per run."""
+    if index_url in _maps:
+        return _maps[index_url]
+    out = []
+    try:
+        if allowed(index_url):
+            body, _ = get(index_url, "application/xml,text/xml")
+            locs = re.findall(r"<loc>\s*(.*?)\s*</loc>", body)
+            if "<sitemapindex" in body and depth < 2:
+                for loc in locs:
+                    if re.search(r"product", loc, re.I) or not any(re.search(r"product", l, re.I) for l in locs):
+                        out += sitemap_urls(html.unescape(loc), depth + 1)
+            else:
+                out = [html.unescape(l) for l in locs]
+    except Exception as e:
+        print("sitemap error", index_url, e)
+    _maps[index_url] = out
+    if depth == 0:
+        print("sitemap", index_url, len(out), "urls")
+    return out
+
+
+def slug_text(url):
+    path = urllib.parse.urlsplit(url).path
+    return re.sub(r"[-_/]+", " ", urllib.parse.unquote(path))
+
+
+def discover_sitemap(row):
+    urls = sitemap_urls(SITEMAPS[row["retailer"]])
+    want = tokens(row["product"])
+    best, best_score = None, 0
+    for u in urls:
+        st = slug_text(u)
+        if not same_product(row["product"], st):
+            continue
+        have = set(tokens(st))
+        score = sum(t in have for t in want) / len(want) - 0.002 * len(have)  # prefer tighter slugs
+        if score > best_score:
+            best, best_score = u, score
+    if not best:
+        discover.seen = ["(no sitemap match in %d urls)" % len(urls)]
+    return best
+
+
 def discover(row):
+    if row["retailer"] in SITEMAPS:
+        return discover_sitemap(row)
     base = SHOPIFY.get(row["retailer"])
     if not base:
         return None
     q = urllib.parse.quote(row["product"])
     url = f"{base}/search/suggest.json?q={q}&resources[type]=product&resources[limit]=5"
     if not allowed(url):
+        discover.seen = ["(search disallowed by robots.txt)"]
         return None
     body, _ = get(url, "application/json")
     prods = (((json.loads(body).get("resources") or {}).get("results") or {}).get("products")) or []
