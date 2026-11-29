@@ -144,6 +144,16 @@ def from_meta(page):
     return None
 
 
+def from_embedded(page):
+    """Retailer state blobs (e.g. Officeworks "edlpPrice":"685.00")."""
+    m = re.search(r'"edlpPrice"\s*:\s*"?([\d.]+)', page)
+    if m and _num(m.group(1)):
+        t = re.search(r'<title>(.*?)</title>', page, re.S | re.I)
+        return {"price": _num(m.group(1)), "title": html.unescape(t.group(1).strip()) if t else None,
+                "available": True, "method": "embedded"}
+    return None
+
+
 def price_of(url):
     try:
         r = from_shopify(url)
@@ -151,8 +161,13 @@ def price_of(url):
             return r
     except Exception:
         pass
-    page, _ = get(url)
-    return from_jsonld(page) or from_meta(page)
+    page, final = get(url)
+    r = from_jsonld(page) or from_meta(page) or from_embedded(page)
+    if not r and len(page) < 5000:
+        raise RuntimeError("blocked (bot check page)")
+    if not r and urllib.parse.urlsplit(final).path.rstrip("/") != urllib.parse.urlsplit(url).path.rstrip("/"):
+        raise RuntimeError("redirected - product page gone: " + final)
+    return r
 
 
 # ---------- discovery ----------
