@@ -189,10 +189,23 @@ def tokens(s):
     return [t for t in re.findall(r"[a-z0-9]+", (s or "").lower()) if t not in STOP]
 
 
+# Words that mark an accessory, part or second-hand listing rather than the product
+NOT_PRODUCT = {"kit", "strap", "straps", "case", "cover", "cable", "charger", "protector", "refurbished",
+               "renewed", "screen", "mount", "bracket", "replacement", "filter", "filters", "skin",
+               "band", "bands", "dock", "stand", "sleeve", "pouch", "adapter", "polisher", "prismshield",
+               "compatible", "for", "game", "edition", "voucher"}
+
+
 def same_product(name, title):
     want, have = tokens(name), set(tokens(title))
+    raw_have = set(re.findall(r"[a-z0-9]+", (title or "").lower()))
+    raw_want = set(re.findall(r"[a-z0-9]+", (name or "").lower()))
     if not want:
         return False
+    if (raw_have & NOT_PRODUCT) - raw_want:
+        return False  # accessory / refurbished / other listing
+    if not all(t in raw_have for t in raw_want if t.isdigit()):
+        return False  # every number in the name (size, generation) must appear
     models = [t for t in want if re.search(r"\d", t) and re.search(r"[a-z]", t)]
     if models and not all(m in have for m in models):
         return False  # model numbers must agree
@@ -343,6 +356,13 @@ def main():
         if not r:
             status[rid] = {"ts": ts, "ok": False, "error": "no price on page", "url": url}
             continue
+        if entry.get("auto") and not entry.get("checked"):
+            lo, hi = 0.6 * float(row.get("now") or 0), 1.3 * float(row.get("was") or row.get("now") or 0)
+            if lo and not (lo <= r["price"] <= hi):
+                track[rid] = {"tried": ts[:10], "rejected": url, "seen": [f"price {r['price']} outside {lo:.0f}-{hi:.0f}"]}
+                status[rid] = {"ts": ts, "ok": False, "error": "auto match rejected on price", "url": url}
+                continue
+            entry["checked"] = ts[:10]
         priced += 1
         series = hist.setdefault(rid, [])
         if not series or series[-1][1] != r["price"] or series[-1][0][:10] != ts[:10]:
