@@ -1,0 +1,301 @@
+{
+ "bose-tv-speaker@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "breville-barista-express@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "breville-barista-pro@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "breville-fresh-furious@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "breville-pizzaiolo@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "dreame-aqua10-roller@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "dyson-airstrait@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "dyson-airwrap-id@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "dyson-v16-piston@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "dyson-v8-cyclone@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "ecovacs-n20-pro-plus@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "eufy-c30-doorbell@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "galaxy-s26-fe@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "galaxy-z-flip8@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "garmin-venu-3@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "garmin-vivoactive-5@JB Hi-Fi": {
+  "available": true,
+  "method": "shopify",
+  "ok": true,
+  "price": 248.0,
+  "title": "Garmin VivoActive 5 Smart Watch (Ivory/Cream Gold)",
+  "ts": "2026-11-29T00:59",
+  "url": "https://www.jbhifi.com.au/products/garmin-vivoactive-5-smart-watch-ivory-cream-gold"
+ },
+ "garmin-vivoactive-6@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "hisense-100-q7sau@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "hisense-75-q6sau@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "honor-600@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "lenovo-legion-34w@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "lenovo-legion-5i@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "lenovo-loq-24@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "lenovo-loq-27@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "lg-42-c6@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "lg-635l-instaview@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "lg-65-b6@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "lg-65-c6@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "lg-65-g6@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "lg-65-qned70b@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "marley-revolution@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "nespresso-vertuo-pop@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "nothing-phone-3@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "nutribullet-mega-1000@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "nutribullet-portable@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "nutribullet-turbo-ultimate@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "philips-3000-xxl@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "philips-4000-doublestack@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "reolink-e1-zoom@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "samsung-100-m90h@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "samsung-55-qn80h@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "samsung-77-s90h@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "shark-flexstyle@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "shark-glam@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "shark-glossi@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "shark-powerdetect-ce@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "shark-powerpro@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "shark-steam-scrub@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "skullcandy-hesh-anc@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "sony-65-bravia5@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "sony-65-bravia7ii@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "sony-65-bravia8ii@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "sony-85-bravia7ii@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "tcl-65-c7l@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "tcl-75-c7l@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "tcl-75-c8l@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "tcl-98-p8ls@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "ue-everboom@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ },
+ "vs-sassoon-cool-curl@The Good Guys": {
+  "error": "discover: HTTP Error 404: Not Found",
+  "ok": false,
+  "ts": "2026-11-29T00:59"
+ }
+}
