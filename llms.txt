@@ -4,12 +4,14 @@
 
 ## Key pages
 - [Home: today's checked deals](https://strikethrough.com.au/): all tracked deals with verdicts, Today's best 3, a discount map by retailer and category, watch-outs and sale dates.
+- [Black Friday 2026 report](https://strikethrough.com.au/report/black-friday-2026/): which Australian discounts held up across 421 deals and 19 retailers, with a retailer scorecard.
 - [Method](https://strikethrough.com.au/method/): where prices come from, how verdicts are decided, and their limits.
 - [Category pages](https://strikethrough.com.au/sitemap.xml): one page per category at /deals/<category>/ listing checked deals.
 - [Price-check pages](https://strikethrough.com.au/sitemap.xml): one page per product at /price/<product>/ comparing every store we track, with price history notes.
 - [Contact and corrections](https://strikethrough.com.au/contact/): hello@strikethrough.com.au
 
 ## Data
+- [Black Friday 2026 data (CSV)](https://strikethrough.com.au/data/season-2026/deals.csv): all 421 season deals with prices and verdicts, CC BY 4.0.
 - [Current deals as JSON](https://strikethrough.com.au/data/deals.json): every tracked deal with retailer, price, was-price, real discount, verdict, score, reason, source and date checked.
 
 ## Notes for citing

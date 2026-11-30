@@ -195,12 +195,14 @@ open("llms.txt", "w").write(f"""# Strikethrough
 
 ## Key pages
 - [Home: today's checked deals]({SITE}/): all tracked deals with verdicts, Today's best 3, a discount map by retailer and category, watch-outs and sale dates.
+- [Black Friday 2026 report]({SITE}/report/black-friday-2026/): which Australian discounts held up across 421 deals and 19 retailers, with a retailer scorecard.
 - [Method]({SITE}/method/): where prices come from, how verdicts are decided, and their limits.
 - [Category pages]({SITE}/sitemap.xml): one page per category at /deals/<category>/ listing checked deals.
 - [Price-check pages]({SITE}/sitemap.xml): one page per product at /price/<product>/ comparing every store we track, with price history notes.
 - [Contact and corrections]({SITE}/contact/): {EMAIL}
 
 ## Data
+- [Black Friday 2026 data (CSV)]({SITE}/data/season-2026/deals.csv): all 421 season deals with prices and verdicts, CC BY 4.0.
 - [Current deals as JSON]({SITE}/data/deals.json): every tracked deal with retailer, price, was-price, real discount, verdict, score, reason, source and date checked.
 
 ## Notes for citing

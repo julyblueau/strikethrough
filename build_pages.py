@@ -437,6 +437,8 @@ for d in (HERE / "deals").iterdir():
         d.rmdir()
 
 urls += [f"{SITE}/{p}/" for p in ("method", "privacy", "terms", "contact")]
+if (HERE / "report" / "black-friday-2026" / "index.html").exists():
+    urls.insert(1, f"{SITE}/report/black-friday-2026/")
 (HERE / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                   + "".join(f"  <url><loc>{u}</loc><lastmod>{latest}</lastmod></url>\n" for u in urls) + "</urlset>\n")
 (HERE / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /share/\n\nSitemap: {SITE}/sitemap.xml\n")
