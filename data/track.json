@@ -1,15 +1,15 @@
 {
  "acer-aspire-go-spin-14@Harvey Norman": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "advwin-pedestal-fan@Kogan": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "airpods-max-2@Harvey Norman": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "airpods-max-2@JB Hi-Fi": {
   "auto": true,
@@ -18,25 +18,25 @@
  },
  "airpods-max-2@Kogan": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "airpods-pro-3@Big W": {
   "seen": [
    "(no sitemap match in 0 urls)"
   ],
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "apple-watch-s12-42@JB Hi-Fi": {
   "seen": [
-   "(no sitemap match in 108830 urls)"
+   "(no sitemap match in 108056 urls)"
   ],
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "apple-watch-se3-40@JB Hi-Fi": {
   "seen": [
-   "(no sitemap match in 108830 urls)"
+   "(no sitemap match in 108056 urls)"
   ],
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "beats-solo-4@JB Hi-Fi": {
   "auto": true,
@@ -74,13 +74,13 @@
   "seen": [
    "(no sitemap match in 0 urls)"
   ],
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "breville-eye-q-4@Myer": {
   "seen": [
    "(no sitemap match in 0 urls)"
   ],
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "breville-fresh-furious@The Good Guys": {
   "auto": true,
@@ -99,27 +99,47 @@
  },
  "canon-r100-1845@Harvey Norman": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "chiq-58-u58qg7l@Bing Lee": {
   "seen": [
    "(no sitemap match in 0 urls)"
   ],
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "chiq-75-u75qm10@Bing Lee": {
   "seen": [
    "(no sitemap match in 0 urls)"
   ],
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
+ },
+ "crocs-baya-clog@Crocs AU": {
+  "seen": null,
+  "tried": "2026-11-30"
  },
  "crocs-classic-clog@Crocs AU": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
+ },
+ "crocs-classic-lined-clog@Crocs AU": {
+  "seen": null,
+  "tried": "2026-11-30"
+ },
+ "crocs-classic-platform-clog@Crocs AU": {
+  "seen": null,
+  "tried": "2026-11-30"
+ },
+ "crocs-crocband-flip@Crocs AU": {
+  "seen": null,
+  "tried": "2026-11-30"
+ },
+ "crocs-kids-classic-clog@Crocs AU": {
+  "seen": null,
+  "tried": "2026-11-30"
  },
  "delonghi-rivelia@Kogan": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "dreame-aero-straight-pro@JB Hi-Fi": {
   "auto": true,
@@ -135,7 +155,7 @@
   "seen": [
    "(no sitemap match in 0 urls)"
   ],
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "dyson-airstrait@The Good Guys": {
   "auto": true,
@@ -144,11 +164,11 @@
  },
  "dyson-airwrap-id@Dyson AU": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "dyson-airwrap-id@Harvey Norman": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "dyson-airwrap-id@The Good Guys": {
   "rejected": "https://www.thegoodguys.com.au/dyson-airwrap-co-anda-2x-ceramic-pink-492472-01",
@@ -159,35 +179,35 @@
  },
  "dyson-hp2@Kogan": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "dyson-hushjet@Dyson AU": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "dyson-pencilwash@Dyson AU": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "dyson-r2-nurovi@Dyson AU": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "dyson-spot-scrub@Dyson AU": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "dyson-supersonic-nural@Dyson AU": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "dyson-v15-detect-abs-dok@Dyson AU": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "dyson-v16-piston@Dyson AU": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "dyson-v16-piston@The Good Guys": {
   "auto": true,
@@ -198,11 +218,11 @@
   "seen": [
    "(no sitemap match in 0 urls)"
   ],
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "dyson-v8-cyclone@Dyson AU": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "dyson-v8-cyclone@The Good Guys": {
   "auto": true,
@@ -211,7 +231,7 @@
  },
  "dyson-washg1@Harvey Norman": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "ecovacs-n20-pro-plus@The Good Guys": {
   "auto": true,
@@ -225,15 +245,15 @@
  },
  "ecovacs-t90-pro-omni@Kogan": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "ergolux-elite-bamboo-queen@Kogan": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "ergolux-elite-bamboo-single@Kogan": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "eufy-c30-doorbell@The Good Guys": {
   "auto": true,
@@ -247,7 +267,7 @@
  },
  "ezviz-cb5@Harvey Norman": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "fire-tv-stick-4k-max@JB Hi-Fi": {
   "auto": true,
@@ -256,7 +276,7 @@
  },
  "fujifilm-xt30iii@Ted's Cameras": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "galaxy-a37@JB Hi-Fi": {
   "auto": true,
@@ -265,11 +285,11 @@
  },
  "galaxy-s25-fe-128@Harvey Norman": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "galaxy-s25-ultra@Harvey Norman": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "galaxy-s26-fe-128@JB Hi-Fi": {
   "auto": true,
@@ -278,7 +298,7 @@
  },
  "galaxy-s26-fe@Samsung AU": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "galaxy-s26-fe@The Good Guys": {
   "auto": true,
@@ -287,19 +307,19 @@
  },
  "galaxy-s26-ultra@Samsung AU": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "galaxy-smarttag2-4@JB Hi-Fi": {
   "seen": [
-   "(no sitemap match in 108830 urls)"
+   "(no sitemap match in 108056 urls)"
   ],
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "galaxy-tab-a11-plus@Big W": {
   "seen": [
    "(no sitemap match in 0 urls)"
   ],
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "galaxy-tab-a11-plus@JB Hi-Fi": {
   "rejected": "https://www.jbhifi.com.au/products/samsung-galaxy-tab-a11-11-5g-128gb-grey",
@@ -310,7 +330,7 @@
  },
  "galaxy-tab-a11-plus@Samsung AU": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "galaxy-watch8-40@JB Hi-Fi": {
   "auto": true,
@@ -319,21 +339,21 @@
  },
  "galaxy-z-flip8@JB Hi-Fi": {
   "seen": [
-   "(no sitemap match in 108830 urls)"
+   "(no sitemap match in 108056 urls)"
   ],
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "galaxy-z-flip8@The Good Guys": {
   "seen": [
    "(no sitemap match in 9141 urls)"
   ],
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "garmin-forerunner-265@JB Hi-Fi": {
   "seen": [
-   "(no sitemap match in 108830 urls)"
+   "(no sitemap match in 108056 urls)"
   ],
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "garmin-venu-3@The Good Guys": {
   "auto": true,
@@ -350,7 +370,7 @@
  },
  "hisense-100-q7sau@Harvey Norman": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "hisense-100-q7sau@JB Hi-Fi": {
   "auto": true,
@@ -364,13 +384,13 @@
  },
  "hisense-483l-french@Harvey Norman": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "hisense-65-u7@JB Hi-Fi": {
   "seen": [
-   "(no sitemap match in 108830 urls)"
+   "(no sitemap match in 108056 urls)"
   ],
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "hisense-75-q6sau@The Good Guys": {
   "auto": true,
@@ -379,9 +399,9 @@
  },
  "hisense-75-u7@JB Hi-Fi": {
   "seen": [
-   "(no sitemap match in 108830 urls)"
+   "(no sitemap match in 108056 urls)"
   ],
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "honor-600@The Good Guys": {
   "auto": true,
@@ -402,17 +422,17 @@
  },
  "hot-wheels-10-pack@Target": {
   "seen": [
-   "(no sitemap match in 30410 urls)"
+   "(no sitemap match in 30337 urls)"
   ],
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "hp-omnibook-5-flip@Harvey Norman": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "ipad-11-a16@Kogan": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "ipad-air-13-m4@JB Hi-Fi": {
   "auto": true,
@@ -423,7 +443,7 @@
   "seen": [
    "(no sitemap match in 0 urls)"
   ],
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "ipad-air-m4@JB Hi-Fi": {
   "auto": true,
@@ -432,13 +452,13 @@
  },
  "ipad-pro-m5@Kogan": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "iphone-17e@Big W": {
   "seen": [
    "(no sitemap match in 0 urls)"
   ],
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "iphone-air-256@JB Hi-Fi": {
   "auto": true,
@@ -447,19 +467,19 @@
  },
  "iphone-air-256@Kogan": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "jbl-charge-5@Myer": {
   "seen": [
    "(no sitemap match in 0 urls)"
   ],
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "jbl-cinema-sb550@Big W": {
   "seen": [
    "(no sitemap match in 0 urls)"
   ],
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "jlab-jbuds-lux-anc@JB Hi-Fi": {
   "auto": true,
@@ -468,79 +488,79 @@
  },
  "kingston-fury-renegade-2tb@Scorptec": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "kitchenaid-ksm45@KitchenAid AU": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "koala-mattress-q@Koala": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "koala-paddo-sofabed@Koala": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "koala-se-mattress-q@Koala": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "koala-wanda-sofabed@Koala": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "kogan-230l-fridge@Kogan": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "kogan-49-ultrawide@Kogan": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "kogan-55-led-4k@Kogan": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "kogan-65-qled@Kogan": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "kogan-75-miniled@Kogan": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "kogan-75-qled-144@Kogan": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "kogan-airfryer-oven-30l@Kogan": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "kogan-ice-maker-12kg@Kogan": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "kogan-lux-barista@Kogan": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "kogan-mx15-max@Kogan": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "kogan-salonpro-7in1@Kogan": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "kogan-soundbar-atmos@Kogan": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "kogan-wine-fridge-34@Kogan": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "lenovo-legion-34w@JB Hi-Fi": {
   "auto": true,
@@ -551,7 +571,7 @@
   "seen": [
    "(no sitemap match in 9141 urls)"
   ],
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "lenovo-legion-5i@The Good Guys": {
   "rejected": "https://www.thegoodguys.com.au/lenovo-legion-5i-16-inches-i9-16gb-1tb-rtx4060-8gb-gaming-laptop-83dg007rau",
@@ -589,7 +609,7 @@
   "seen": [
    "(no sitemap match in 9141 urls)"
   ],
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "lg-65-b6@The Good Guys": {
   "auto": true,
@@ -623,13 +643,13 @@
  },
  "lg-65-qned86@JB Hi-Fi": {
   "seen": [
-   "(no sitemap match in 108830 urls)"
+   "(no sitemap match in 108056 urls)"
   ],
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "lg-75-qned86b@Harvey Norman": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "lg-77-c6@JB Hi-Fi": {
   "auto": true,
@@ -648,9 +668,9 @@
  },
  "meta-quest-s3@JB Hi-Fi": {
   "seen": [
-   "(no sitemap match in 108830 urls)"
+   "(no sitemap match in 108056 urls)"
   ],
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "moto-edge-70-fusion-128@JB Hi-Fi": {
   "auto": true,
@@ -661,7 +681,7 @@
   "seen": [
    "(no sitemap match in 0 urls)"
   ],
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "moto-g37-128@JB Hi-Fi": {
   "auto": true,
@@ -670,7 +690,7 @@
  },
  "mova-p50-ultra@Harvey Norman": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "nespresso-vertuo-next-bundle@JB Hi-Fi": {
   "auto": true,
@@ -701,15 +721,15 @@
  },
  "nothing-phone-4a@JB Hi-Fi": {
   "seen": [
-   "(no sitemap match in 108830 urls)"
+   "(no sitemap match in 108056 urls)"
   ],
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "nutribullet-mega-1000@The Good Guys": {
   "seen": [
    "(no sitemap match in 9141 urls)"
   ],
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "nutribullet-portable@JB Hi-Fi": {
   "auto": true,
@@ -737,7 +757,7 @@
   "seen": [
    "(no sitemap match in 0 urls)"
   ],
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "philips-2000-airfryer@JB Hi-Fi": {
   "rejected": "https://www.jbhifi.com.au/products/philips-2000-series-6-2l-air-fryer-xl-black",
@@ -750,13 +770,13 @@
   "seen": [
    "(no sitemap match in 9141 urls)"
   ],
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "philips-4000-doublestack@The Good Guys": {
   "seen": [
    "(no sitemap match in 9141 urls)"
   ],
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "pixel-10a@JB Hi-Fi": {
   "auto": true,
@@ -780,27 +800,27 @@
  },
  "pixel-11@Kogan": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "ps-pulse-explore@Big W": {
   "seen": [
    "(no sitemap match in 0 urls)"
   ],
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "ps5-slim-digital@Harvey Norman": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "psvr2@Big W": {
   "seen": [
    "(no sitemap match in 0 urls)"
   ],
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "razr-60-swarovski@Harvey Norman": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "razr-fold@JB Hi-Fi": {
   "auto": true,
@@ -821,7 +841,7 @@
   "seen": [
    "(no sitemap match in 0 urls)"
   ],
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "samsung-100-m90h@The Good Guys": {
   "auto": true,
@@ -832,13 +852,13 @@
   "seen": [
    "(no sitemap match in 0 urls)"
   ],
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "samsung-50-m70h@Bing Lee": {
   "seen": [
    "(no sitemap match in 0 urls)"
   ],
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "samsung-55-qn80h@JB Hi-Fi": {
   "auto": true,
@@ -869,7 +889,7 @@
   "seen": [
    "(no sitemap match in 0 urls)"
   ],
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "samsung-77-s90h@JB Hi-Fi": {
   "auto": true,
@@ -893,19 +913,19 @@
  },
  "samsung-hw-q990h@JB Hi-Fi": {
   "seen": [
-   "(no sitemap match in 108830 urls)"
+   "(no sitemap match in 108056 urls)"
   ],
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "samsung-q930f@Harvey Norman": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "sennheiser-accentum@Big W": {
   "seen": [
    "(no sitemap match in 0 urls)"
   ],
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "sennheiser-accentum@JB Hi-Fi": {
   "rejected": "https://www.jbhifi.com.au/products/sennheiser-accentum-true-wireless-anc-in-ear-headphones-black",
@@ -956,7 +976,7 @@
  },
  "sonos-arc-ultra@Sonos AU": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "sonos-beam-2@JB Hi-Fi": {
   "auto": true,
@@ -965,7 +985,7 @@
  },
  "sonos-beam-2@Sonos AU": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "sony-65-bravia5@The Good Guys": {
   "auto": true,
@@ -986,7 +1006,7 @@
   "seen": [
    "(no sitemap match in 9141 urls)"
   ],
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "sony-85-bravia7ii@The Good Guys": {
   "auto": true,
@@ -1000,41 +1020,41 @@
  },
  "sony-wh1000xm6@Harvey Norman": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "sony-wh1000xm6@Kogan": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "sony-wh1000xm6@Sony AU": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "sunbeam-compact-barista@Big W": {
   "seen": [
    "(no sitemap match in 0 urls)"
   ],
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "surface-laptop-7@JB Hi-Fi": {
   "seen": [
-   "(no sitemap match in 108830 urls)"
+   "(no sitemap match in 108056 urls)"
   ],
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "surface-laptop-7@Kogan": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "switch-2-camera@Big W": {
   "seen": [
    "(no sitemap match in 0 urls)"
   ],
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "switch-2-mkw-bundle@Kmart": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "switch-2-mkw-bundle@Target": {
   "rejected": "https://www.target.com.au/p/hori-mario-kart-racing-wheel-attachment-mario-nintendo-switch-2/72482537",
@@ -1047,13 +1067,13 @@
   "seen": [
    "(no sitemap match in 0 urls)"
   ],
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "switch-2@Big W": {
   "seen": [
    "(no sitemap match in 0 urls)"
   ],
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "tapo-2k-4pk@JB Hi-Fi": {
   "auto": true,
@@ -1112,18 +1132,18 @@
  },
  "westinghouse-10kg-washer@Harvey Norman": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "westinghouse-425l-fridge@Harvey Norman": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "westinghouse-60-dishwasher@Harvey Norman": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  },
  "westinghouse-600-oven@Harvey Norman": {
   "seen": null,
-  "tried": "2026-11-29"
+  "tried": "2026-11-30"
  }
 }
