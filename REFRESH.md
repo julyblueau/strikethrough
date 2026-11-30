@@ -1,3 +1,5 @@
+> **Year-round mode (from 1 Dec 2026).** The daily GitHub Action (`.github/workflows/prices.yml`) now reads retailer pages, applies the results to raw_deals.json (`scripts/apply_tracker.py`: ended deals removed, price changes applied, unchecked deals retired after 3 days), rebuilds and pushes. Manual refreshes are only needed when adding new deals (e.g. for Boxing Day). Sale dates for the countdown live in `build_calendar.py`: when a TBC sale is announced, set its dates and `fixed=True`. Black Friday 2026 is archived in `data/season-2026/` with its report at /report/black-friday-2026/ (`build_report.py`).
+
 # Twice-daily deal refresh (runbook)
 
 Run from the Strikethrough working session (repo at /home/claude/strikethrough, push access already set up).

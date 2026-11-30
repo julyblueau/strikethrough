@@ -148,7 +148,7 @@ METHOD = f"""
 <li>OzBargain, where Australian shoppers post and vote on deals.</li>
 <li>Meta's Ad Library, to see which retailers are advertising their sales.</li>
 </ul>
-<p>Prices are checked twice a day during major sales, and each deal shows the date it was last checked.</p>
+<p>Deals at retailers whose product pages we can read are re-checked every morning, and each deal shows the date it was last checked. A deal is removed when its price goes back to the was-price or it sells out online.</p>
 
 <h2>The checks</h2>
 <ul>

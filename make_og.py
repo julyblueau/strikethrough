@@ -41,7 +41,7 @@ p{{font-size:25px;line-height:1.35;color:#a1a1a6;max-width:30ch}}
 </style></head><body><div>
 <div class="logo">Strike<s>through</s></div>
 <h1>{html.escape(title)}</h1><p>{html.escape(sub)}</p>
-<div class="url">strikethrough.com.au <b>Black Friday 2026</b></div>
+<div class="url">strikethrough.com.au <b>Deals, checked</b></div>
 </div>{art_html}</body></html>"""
 
 
@@ -51,11 +51,11 @@ async def main():
     cats = sorted({r["category"] for r in rows})
     n_deals = len(rows) // 50 * 50          # rounded down so the card doesn't go stale between refreshes
     n_rets = len({r["retailer"] for r in rows})
-    jobs = [("home", card("Which Black Friday deals are actually real?",
-                          f"{n_deals}+ deals checked against price history and {n_rets} Australian retailers. Free, updated twice a day.", None, "#ff453a"))]
+    jobs = [("home", card("Is that discount actually real?",
+                          f"{n_deals}+ deals checked against price history and {n_rets} Australian retailers. Free, re-checked daily.", None, "#ff453a"))]
     for c in cats:
         s = slugify(c)
-        jobs.append((s, card(f"{c}: Black Friday deals, checked",
+        jobs.append((s, card(f"{c} deals, checked",
                              "See which discounts hold up, and where it's cheaper.", s if (ROOT / "art" / f"{s}.svg").exists() else None, GLOW.get(c, "#5e5ce6"))))
     async with async_playwright() as p:
         exe = "/usr/bin/google-chrome" if os.path.exists("/usr/bin/google-chrome") else None

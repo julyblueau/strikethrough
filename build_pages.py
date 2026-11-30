@@ -100,7 +100,7 @@ for cat in cats:
     good = sum(1 for r in items if LABEL.get(r["verdict"], ("", ""))[1] == "good")
     rets = sorted({r["retailer"] for r in items})
     best = items[0]
-    title = f"Black Friday {cat} Deals, Checked | Strikethrough"
+    title = f"{cat} Deals Australia, Checked | Strikethrough"
     desc = clip(f"{len(items)} {cat} deals from {len(rets)} Australian retailers, checked against price history "
                 f"and other stores. {good} hold up. Best right now: {best['product']}, {money(best['now'])}.")
     body = []
@@ -116,7 +116,7 @@ for cat in cats:
 <p class="m">{e(r['reason'])}</p>
 <p class="l"><a href="/price/{e(r['product_key'])}/">Price check</a><a href="/#d-{e(r['slug'])}">Price story</a>{buy}</p></div>
 <div class="p">{money(r['now'])}<span class="was">{money(r['was'])}</span></div></article>""")
-    ld = {"@context": "https://schema.org", "@type": "ItemList", "name": f"Black Friday {cat} deals, checked",
+    ld = {"@context": "https://schema.org", "@type": "ItemList", "name": f"{cat} deals in Australia, checked",
           "url": f"{SITE}/deals/{slug}/", "numberOfItems": len(items), "itemListElement": []}
     for i, r in enumerate(items, 1):
         prod = {"@type": "Product", "name": r["product"], "brand": {"@type": "Brand", "name": r["brand"]}, "category": cat,
@@ -136,7 +136,7 @@ for cat in cats:
         a = agg.setdefault(r["retailer"], [0, 0]); a[0] += r["real_pct"]; a[1] += 1
     ranked = sorted(((v[0] / v[1], k, v[1]) for k, v in agg.items() if v[1] >= 3), reverse=True)
     best_good = next((r for r in items if LABEL.get(r["verdict"], ("", ""))[1] == "good"), None)
-    qas = [(f"How many Black Friday {cat} deals are genuine?",
+    qas = [(f"How many {cat} deals are genuine right now?",
             f"Of {len(items)} {cat} deals we checked, {good} hold up (a record low or the best price at any store we track) "
             f"and {flag} come with a catch, such as being cheaper at another store or a was-price we couldn't confirm. Checked {latest_h}.")]
     if ranked:
@@ -170,7 +170,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- End Google Tag Manager (noscript) --><div class="w">
 <a class="logo" href="/">Strike<s>through</s></a>
 <nav class="bc" aria-label="Breadcrumb"><a href="/">Home</a> › <span>{e(cat)}</span></nav>
-<h1>Black Friday {e(cat)} deals, checked</h1>
+<h1>{e(cat)} deals, checked</h1>
 <p class="lede">We checked {len(items)} {e(cat)} deal{'s' if len(items) != 1 else ''} from {e(', '.join(rets))} against price history and the same product at other stores. {good} hold up. Prices last checked {e(latest_h)}.</p>
 <a class="cta" href="/#c-{slug}">Filter, compare and see price stories</a>
 {''.join(body)}
@@ -423,7 +423,7 @@ links = ('<details class="fl"><summary>Browse deals by category</summary><p>'
 ng = sum(1 for r in rows if LABEL.get(r["verdict"], ("", ""))[1] == "good")
 nf = sum(1 for r in rows if LABEL.get(r["verdict"], ("", ""))[1] == "flag")
 nret = len({r["retailer"] for r in rows})
-ih = re.sub(r'(<h1 class="disp" id="headline">).*?(</h1>)', lambda m: m.group(1) + f"{len(rows)} Black Friday deals checked. {ng} hold up." + m.group(2), ih, count=1, flags=re.S)
+ih = re.sub(r'(<h1 class="disp" id="headline">).*?(</h1>)', lambda m: m.group(1) + f"{len(rows)} deals checked. {ng} hold up." + m.group(2), ih, count=1, flags=re.S)
 ih = re.sub(r'(<p class="lede" id="sub">).*?(</p>)', lambda m: m.group(1) + f"Every deal from {nret} Australian retailers, checked against price history and other stores. {nf} come with a catch. Prices last checked {latest_h}." + m.group(2), ih, count=1, flags=re.S)
 ih = re.sub(r"<!--SEO-LINKS-->.*?<!--/SEO-LINKS-->", lambda m: "<!--SEO-LINKS-->" + links + "<!--/SEO-LINKS-->", ih, flags=re.S)
 idx.write_text(ih)

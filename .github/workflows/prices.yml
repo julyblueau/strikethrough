@@ -25,13 +25,19 @@ jobs:
       - name: Track prices
         if: ${{ github.event.inputs.probe == '' }}
         run: python3 scripts/track_prices.py
+      - name: Apply results to the site and rebuild
+        if: ${{ github.event.inputs.probe == '' }}
+        run: |
+          python3 scripts/apply_tracker.py
+          python3 build.py > /dev/null
+          python3 build_pages.py
       - name: Commit if changed
         if: ${{ github.event.inputs.probe == '' }}
         run: |
-          if [ -z "$(git status --porcelain -- data/)" ]; then echo "No changes"; exit 0; fi
+          if [ -z "$(git status --porcelain)" ]; then echo "No changes"; exit 0; fi
           git config user.name "strikethrough-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/track.json data/scraped_history.json data/scraped_status.json
-          git commit -m "Price tracker update"
+          git add -A data raw_deals.json deals.json index.html sitemap.xml price deals
+          git commit -m "Daily price check: tracker results applied"
           git pull --rebase origin main
           git push
