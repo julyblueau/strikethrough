@@ -149,6 +149,16 @@
       "name": "Crocs AU Cyber Sale (product pages, checked 30 Nov)",
       "url": "https://www.crocs.com.au/c/bfcm-sale",
       "date": "2026-11-30"
+    },
+    "TR_CM": {
+      "name": "TechRadar AU Cyber Monday live coverage (30 Nov)",
+      "url": "https://www.techradar.com/seasonal-sales/live/amazon-australia-cyber-monday-sales-2026-live",
+      "date": "2026-11-30"
+    },
+    "TR_CM_LAP": {
+      "name": "TechRadar AU Cyber Monday laptop deals (30 Nov)",
+      "url": "https://www.techradar.com/seasonal-sales/live/cyber-monday-australia-laptop-deals-2026-live",
+      "date": "2026-11-30"
     }
   },
   "house_brands": {
@@ -1435,7 +1445,7 @@
       "Vacuums & Floorcare",
       "The Good Guys",
       649,
-      375.0,
+      317.0,
       "higher_before",
       268.0,
       "Was $268 on 29 Nov",
@@ -2644,11 +2654,11 @@
       "TVs & Home Theatre",
       "JB Hi-Fi",
       1995,
-      1325,
+      1288.0,
       "none",
       "",
       "",
-      "JB_CAT"
+      "RTL_PAGE"
     ],
     [
       "lg-65-qned86",
@@ -3371,12 +3381,12 @@
       "Sony",
       "Headphones & Audio",
       "Amazon AU",
-      229.0,
-      128,
+      229.95,
+      122.99,
       "none",
       "",
       "",
-      "TR_LIVE3"
+      "TR_CM"
     ],
     [
       "jbl-charge-5",
@@ -3424,11 +3434,11 @@
       "Coffee Machines",
       "Amazon AU",
       289.0,
-      195.99,
+      190.99,
       "none",
       "",
       "",
-      "TR_LIVE"
+      "TR_CM"
     ],
     [
       "delonghi-magnifica-s",
@@ -5652,6 +5662,58 @@
       "",
       "",
       "CROCS_CM"
+    ],
+    [
+      "logitech-lift",
+      "Logitech Lift vertical mouse",
+      "Logitech",
+      "Computing & Gaming",
+      "Amazon AU",
+      129.95,
+      70.3,
+      "none",
+      "",
+      "",
+      "TR_CM"
+    ],
+    [
+      "deco-x55-2pk",
+      "TP-Link Deco X55 mesh (2-pack)",
+      "TP-Link",
+      "Smart Home",
+      "Amazon AU",
+      349,
+      248,
+      "none",
+      "",
+      "",
+      "TR_CM"
+    ],
+    [
+      "orbi-770-3pk",
+      "Netgear Orbi 770 mesh (3-pack)",
+      "Netgear",
+      "Smart Home",
+      "Amazon AU",
+      1199,
+      697,
+      "none",
+      "",
+      "",
+      "TR_CM"
+    ],
+    [
+      "lenovo-loq-essential-15",
+      "Lenovo LOQ Essential 15 (i5-13450HX, RTX 5060)",
+      "Lenovo",
+      "Computing & Gaming",
+      "The Good Guys",
+      2299,
+      1597,
+      "none",
+      "",
+      "",
+      "TR_CM_LAP"
     ]
   ],
   "community": {
