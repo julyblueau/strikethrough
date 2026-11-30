@@ -37,7 +37,7 @@ jobs:
           if [ -z "$(git status --porcelain)" ]; then echo "No changes"; exit 0; fi
           git config user.name "strikethrough-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add -A data raw_deals.json deals.json index.html sitemap.xml price deals
+          git add -A data raw_deals.json index.html sitemap.xml price deals
           git commit -m "Daily price check: tracker results applied"
           git pull --rebase origin main
           git push
