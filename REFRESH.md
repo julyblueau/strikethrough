@@ -20,3 +20,9 @@ Stop after 1 December 2026 (Australia/Sydney).
 **OzBargain feed:** after `git pull`, `data/ozb_feed.json` holds OzBargain's latest deals (node, title, votes, posted), fetched every 4 hours by the GitHub Action. Use it as the OzBargain source when the site can't be fetched directly: update `community` votes for tracked deals by node, and consider 100+ vote posts with a stated price for new rows (was-price still needs a real source).
 
 **Price tracker:** `data/scraped_status.json` holds each tracked product's price as read from the retailer's own page that morning (daily GitHub Action, `scripts/track_prices.py`; URLs in `data/track.json`). build.py merges `data/scraped_history.json` into the price history automatically. During a refresh, compare `now` in raw_deals.json against scraped_status: where the retailer page now shows a different price, check it and update the row (a sale may have ended). Entries marked `"auto": true` in track.json were matched automatically; if one is the wrong product, replace it with `{"rejected": "<url>", "tried": "manual"}` or set the correct `"url"`.
+
+**Step 2b: retailer sale pages (every refresh).** For each retailer in raw_deals.json, check its own sale page, not just publication roundups:
+1. Open the URL in `data/sale_pages.json`. If a retailer has none, search "<retailer> Black Friday sale" / "<retailer> Cyber Monday sale", find the page on the retailer's own domain, and add it to the file.
+2. Note any new headline offers (sitewide %, new categories, end times).
+3. Sale/listing pages usually show sale prices only. Before adding a deal, open the product page to get the strikethrough was-price. Prioritise well-known products and those already tracked elsewhere (they get cross-retailer verdicts). Use the cheapest colour or variant and say which in the note.
+4. Add at most ~10 new deals per retailer per refresh; skip novelty and kids' variants unless they're popular.
