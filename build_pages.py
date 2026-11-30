@@ -315,6 +315,96 @@ for key, rs in by_key.items():
     made.add(key)
     urls.append(f"{SITE}/price/{key}/")
 
+
+# ---- ended deals: keep their pages (and indexed URLs) alive as a season price record ----
+ARCH = HERE / "data" / "season-2026" / "deals.json"
+arch_rows = json.loads(ARCH.read_text())["rows"] if ARCH.exists() else []
+arch_by_key = {}
+for r in arch_rows:
+    arch_by_key.setdefault(r["product_key"], []).append(r)
+ended_by_cat = {}
+for key, rs in arch_by_key.items():
+    if key in made:
+        continue
+    rs = sorted(rs, key=lambda r: r["now"])
+    best = rs[0]
+    name, cat = best["product"], best["category"]
+    cslug = slugify(cat)
+    ended_by_cat.setdefault(cat, []).append((key, best))
+    seen_h = __import__("datetime").date.fromisoformat(best["seen"]).strftime("%-d %B %Y")
+    title = f"{name}: Black Friday 2026 price | Strikethrough"
+    if len(title) > 65:
+        title = f"{name} price record | Strikethrough"
+    desc = clip(f"{name} sold for {money(best['now'])} at {best['retailer']} in Black Friday 2026 (last checked {seen_h}). "
+                f"The sale has ended; use this as a benchmark for the next sale.")
+    trs = "".join(f'<tr><td>{e(r["retailer"])}</td><td class="n"><b>{money(r["now"])}</b></td><td class="n">{money(r["was"])}</td>'
+                  f'<td><span class="v {LABEL.get(r["verdict"], (r["verdict"], "mid"))[1]}">{e(LABEL.get(r["verdict"], (r["verdict"], "mid"))[0])}</span></td></tr>' for r in rs)
+    live = sorted(keys_by_cat.get(cat, []), key=lambda k: -max(x["score"] for x in by_key[k]))[:6]
+    rel_html = "".join(f'<a href="/price/{e(k)}/">{e(by_key[k][0]["product"])}<b>{money(min(x["now"] for x in by_key[k]))}</b></a>' for k in live)
+    crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Strikethrough", "item": f"{SITE}/"},
+        {"@type": "ListItem", "position": 2, "name": f"{cat} deals", "item": f"{SITE}/deals/{cslug}/"},
+        {"@type": "ListItem", "position": 3, "name": name, "item": f"{SITE}/price/{key}/"}]}
+    qas = [(f"What was the Black Friday 2026 price for {name}?",
+            f"The lowest price we tracked was {money(best['now'])} at {best['retailer']}, last checked {seen_h}. That sale has ended."),
+           (f"Is {name} still on sale?",
+            "We're no longer tracking it as a live deal. Check the retailer for today's price, and compare it with the Black Friday price above before you buy.")]
+    ldjson = json.dumps([crumbs, faq_ld(qas)], ensure_ascii=False).replace("</", "<\\/")
+    page = f"""<!DOCTYPE html>
+<html lang="en-AU"><head><meta charset="utf-8">
+{GTM_HEAD}
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(title)}</title><meta name="description" content="{e(desc)}">{head_common()}
+<link rel="canonical" href="{SITE}/price/{key}/"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:image" content="{SITE}/og/{cslug}.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>{CSS}</style>
+<script type="application/ld+json">{ldjson}</script></head><body>
+{GTM_BODY}<div class="w">
+<a class="logo" href="/">Strike<s>through</s></a>
+<nav class="bc" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/deals/{cslug}/">{e(cat)}</a> › <span>{e(name)}</span></nav>
+<h1>{e(name)}: Black Friday 2026 price</h1>
+<div class="sum"><div class="big">{money(best['now'])}</div><p class="m" style="margin-top:4px">The lowest price we tracked was <b>{money(best['now'])} at {e(best['retailer'])}</b> (last checked {e(seen_h)}). <b>This deal has ended.</b> Use this price as a benchmark for the next sale.</p></div>
+<a class="cta" href="/#deals">See deals still on sale</a>
+<h2 class="s">Black Friday 2026 prices</h2>
+<table><thead><tr><th>Store</th><th>Sale price</th><th>Was</th><th>Our verdict then</th></tr></thead><tbody>{trs}</tbody></table>
+{faq_html(qas)}
+{f'<h2 class="s">{e(cat)} deals still on sale</h2><div class="rel">{rel_html}</div>' if rel_html else ''}
+<p class="fine">Prices are as last checked during the sale and are no longer current. Strikethrough is independent and isn't paid by the retailers listed. <a href="/method/">Method</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/contact/">Contact &amp; corrections</a></p>
+</div></body></html>"""
+    d = price_dir / key
+    d.mkdir(exist_ok=True)
+    (d / "index.html").write_text(page)
+    made.add(key)
+    urls.append(f"{SITE}/price/{key}/")
+
+# categories with no live deals left: a short page listing their Black Friday prices
+for cat, items in ended_by_cat.items():
+    if cat in cats:
+        continue
+    cslug = slugify(cat)
+    lis = "".join(f'<a href="/price/{e(k)}/">{e(b["product"])}<b>{money(b["now"])} at {e(b["retailer"])}</b></a>' for k, b in sorted(items, key=lambda kb: kb[1]["product"]))
+    page = f"""<!DOCTYPE html>
+<html lang="en-AU"><head><meta charset="utf-8">
+{GTM_HEAD}
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(cat)} Black Friday 2026 prices | Strikethrough</title><meta name="description" content="{e(clip(f'Black Friday 2026 prices for {len(items)} {cat} products in Australia. The sale has ended; use these as benchmarks for the next sale.'))}">{head_common()}
+<link rel="canonical" href="{SITE}/deals/{cslug}/">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>{CSS}</style></head><body>
+{GTM_BODY}<div class="w">
+<a class="logo" href="/">Strike<s>through</s></a>
+<h1>{e(cat)}: Black Friday 2026 prices</h1>
+<p class="m">There are no live {e(cat)} deals right now. These are the lowest prices we tracked during Black Friday 2026, to use as benchmarks for the next sale.</p>
+<a class="cta" href="/#deals">See deals still on sale</a>
+<div class="rel">{lis}</div>
+<p class="fine">Prices are as last checked during the sale and are no longer current. <a href="/method/">Method</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/contact/">Contact &amp; corrections</a></p>
+</div></body></html>"""
+    out = HERE / "deals" / cslug
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "index.html").write_text(page)
+    urls.append(f"{SITE}/deals/{cslug}/")
+ended_cats = {slugify(c) for c in ended_by_cat}
+
 # remove product pages that are no longer tracked
 for d in price_dir.iterdir():
     if d.is_dir() and d.name not in made:
@@ -341,7 +431,7 @@ print(len(made), "product pages")
 
 # remove pages for categories that no longer exist
 for d in (HERE / "deals").iterdir():
-    if d.is_dir() and d.name not in {slugify(c) for c in cats}:
+    if d.is_dir() and d.name not in {slugify(c) for c in cats} | ended_cats:
         for f in d.iterdir():
             f.unlink()
         d.rmdir()
