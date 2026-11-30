@@ -311,7 +311,7 @@ dialog::backdrop{background:rgb(0 0 0 / .65);-webkit-backdrop-filter:blur(6px);b
 .pick .pp{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
 .pick .pp em{font:700 24px/1 "Inter Tight",Inter,sans-serif;font-style:normal;letter-spacing:-.02em}
 .pick .pp s{color:var(--mute);font-size:14px;text-decoration-color:var(--red)}
-.pick .pp span{font-size:12px;font-weight:700;color:#fff;background:var(--red);border-radius:999px;padding:2px 8px}
+.pick .pp span{font-size:12px;font-weight:700;color:var(--ink);background:var(--soft);border-radius:999px;padding:2px 8px}
 @media(max-width:900px){.top3{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;margin-inline:calc(-1*max(5vw,16px));padding:0 max(5vw,16px) 6px;scrollbar-width:none}.top3::-webkit-scrollbar{display:none}.pick{flex:0 0 min(84%,360px);scroll-snap-align:start;grid-template-columns:84px minmax(0,1fr)}}
 .totop{width:48px;height:48px;min-height:0;padding:0;display:grid;place-items:center;font-size:20px;bottom:calc(84px + env(safe-area-inset-bottom,0px));box-shadow:0 8px 24px rgba(0,0,0,.4)}
 .totop[hidden]{display:none}
@@ -397,6 +397,42 @@ dialog::backdrop{background:rgb(0 0 0 / .65);-webkit-backdrop-filter:blur(6px);b
   .calrows td[data-l=Status]::before{content:"· "!important;display:inline!important;color:inherit}
 }
 @media(prefers-reduced-motion:no-preference){.t{transition:opacity .25s,transform .15s}html{scroll-behavior:smooth}}
+
+/* product cards (one per product, every store listed) */
+.cards{grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.pc{border:1px solid var(--line);border-radius:18px;padding:16px 16px 12px;display:flex;flex-direction:column;gap:10px;background:var(--card);transition:border-color .2s}
+.pc:hover{border-color:#3a3a40}
+.pc.picked{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.pc-top{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:start}
+.pc-top .ico{width:44px;height:44px;border-radius:12px;background:var(--soft);display:grid;place-items:center;color:var(--mute);overflow:hidden}
+.pc-top .ico svg{width:24px;height:24px}.pc-top .ico img{width:100%;height:100%;object-fit:contain;background:#fff}
+.pc-m{font-size:12.5px;color:var(--mute);margin:0 0 2px;letter-spacing:.01em}
+.pc .pname{font-size:16.5px;line-height:1.3}
+.vb{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;padding:3px 9px;border-radius:999px;width:max-content;max-width:100%}
+.vb::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+.vb.good{background:var(--greensoft);color:var(--green)}.vb.flag{background:var(--redsoft);color:var(--red)}.vb.mid{background:var(--soft);color:var(--mute)}
+.pc-p{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.pc-p .now{font-size:30px}
+.pc-p .was{font-size:16px}
+.pc-p .rp{font-size:13.5px;font-weight:600;color:var(--ink);background:var(--soft);border-radius:999px;padding:2px 9px}
+.pc .why{font-size:13.5px;line-height:1.45}
+.stores{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.stores li{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:12px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.stores li:last-child{border-bottom:0}
+.stores .sn{color:var(--mute);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.stores li.best .sn{color:var(--ink);font-weight:600}
+.stores li.best .sn::after{content:"Lowest";margin-left:8px;font-size:11px;font-weight:600;color:var(--green);letter-spacing:.02em}
+.stores .sp{font-variant-numeric:tabular-nums;font-weight:600}
+.stores a.shop{font-size:13px;font-weight:600;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:4px 11px;white-space:nowrap}
+.stores a.shop:hover{background:var(--soft)}
+.stores span.shop{width:62px}
+.pc-a{display:flex;gap:18px;margin-top:auto;padding-top:2px}
+.pc-a button{border:0;background:none;padding:6px 0;font-size:13.5px;color:var(--mute);cursor:pointer}
+.pc-a button:hover{color:var(--ink)}
+.pc-a button[aria-pressed=true]{color:var(--ink);font-weight:600}
+.cell.few{opacity:.45}
+.emptyrow{color:var(--mute);font-size:14px;padding:16px 10px}
+.dlg-ico .ico{width:48px;height:48px;border-radius:13px;background:var(--soft);display:grid;place-items:center;color:var(--mute);margin-bottom:12px}.dlg-ico svg{width:26px;height:26px}
 </style>
 </head>
 <body>
@@ -421,10 +457,10 @@ dialog::backdrop{background:rgb(0 0 0 / .65);-webkit-backdrop-filter:blur(6px);b
 <header class="band" id="top">
   <div class="wrap">
     <p class="count" id="count-chip" hidden><i aria-hidden="true"></i><span id="count-txt"></span></p>
-    <h1 class="disp" id="headline">94 deals checked. 18 hold up.</h1>
-    <p class="lede" id="sub">Every deal from 2 Australian retailers, checked against price history and other stores. 9 come with a catch. Prices last checked 1 December 2026.</p>
+    <h1 class="disp" id="headline">Is that discount real?</h1>
+    <p class="lede" id="sub">We check Australian deals against price history and other stores, and re-check them every morning. Tracking 94 deals on 83 products right now.</p>
     <section class="chk" id="check" aria-labelledby="chk-h">
-      <h2 id="chk-h">Is your deal real? Paste a product link or type what you're looking at.</h2>
+      <h2 id="chk-h">Paste a product link, or type what you're shopping for.</h2>
       <form id="chk-f" autocomplete="off">
         <input name="q" type="search" placeholder="e.g. jbhifi.com.au/products/… or Dyson V15" aria-label="Product name or link" required>
         <input name="price" inputmode="decimal" placeholder="Price $" aria-label="Price you've been offered, optional">
@@ -474,7 +510,7 @@ dialog::backdrop{background:rgb(0 0 0 / .65);-webkit-backdrop-filter:blur(6px);b
     <p class="lede">Average real discount for each retailer and category we track. Tap one to see those deals.</p>
     <div class="scroll"><div class="heat" id="heat"></div></div>
     <div class="hm" id="hm"><label class="hm-pick"><span>Showing</span><select id="hm-cat" aria-label="Category"></select></label><div id="hm-list" role="list"></div></div>
-    <div class="key"><span>Smaller</span><span class="ramp"></span><span>Bigger real discount</span><span>· number under it = deals tracked</span></div>
+    <div class="key"><span>Smaller</span><span class="ramp"></span><span>Bigger real discount</span><span>· number under it = deals tracked · faded = fewer than 3 deals</span></div>
     <h3 style="margin-top:36px">How each retailer's deals hold up</h3>
     <div class="scores" id="scores"></div>
   </div>
@@ -637,27 +673,41 @@ const icon = (r) => {
   return `<span class="ico" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${d}</svg></span>`;
 };
 
-function card(r) {
-  const [lab, g] = info(r), padded = Math.abs(r.claimed_pct - r.real_pct) >= 1, picked = S.picks.includes(r.id);
-  return `<article class="card${picked ? ' picked' : ''}" data-id="${esc(r.id)}">${art(r)}
-    <div class="meta"><span>${esc(r.retailer)}</span><span>${esc(r.category)}</span></div>
-    <button class="pname" type="button" data-open="${esc(r.id)}">${esc(r.product)}</button>
-    <div class="prices"><span class="now">${money(r.now)}</span><span class="was">${money(r.was)}</span></div>
+function groups(rows) {
+  // one entry per product: its rows (as filtered), cheapest first
+  const m = new Map();
+  rows.forEach((r) => { const g = m.get(r.product_key); g ? g.push(r) : m.set(r.product_key, [r]); });
+  return [...m.values()].map((g) => g.sort((x, y) => x.now - y.now || y.score - x.score));
+}
+function card(g) {
+  const r = g[0], [lab, k] = info(r), padded = Math.abs(r.claimed_pct - r.real_pct) >= 1, picked = S.picks.includes(r.id);
+  const all = (S.byKey[r.product_key] || g).slice().sort((x, y) => x.now - y.now);
+  const lo = all[0].now;
+  // the store list already says who's cheapest, so drop that sentence and keep anything else (history, was-price notes)
+  const why = all.length > 1 ? String(r.reason || '').split(/(?<=\.)\s+(?=[A-Z])/).filter((t) => !/retailers tracked|out of (the )?\d+ retailers|lowest price (of|tracked)/i.test(t)).join(' ').trim() : r.reason;
+  const stores = all.map((x) => {
+    const b = buy(x);
+    return `<li class="${x.now <= lo + 0.5 ? 'best' : ''}"><span class="sn">${esc(x.retailer)}</span><span class="sp">${money(x.now)}</span>${b ? `<a class="shop" href="${esc(b.href)}" target="_blank" rel="${b.rel}" aria-label="Shop ${esc(x.product)} at ${esc(x.retailer)}">Shop ↗</a>` : '<span class="shop"></span>'}</li>`;
+  }).join('');
+  return `<article class="pc${picked ? ' picked' : ''}" data-id="${esc(r.id)}">
+    <div class="pc-top">${icon(r)}<div><p class="pc-m">${esc(r.brand || '')}${r.brand ? ' · ' : ''}${esc(r.category)}</p><button class="pname" type="button" data-open="${esc(r.id)}">${esc(r.product)}</button></div></div>
+    <span class="vb ${k}">${esc(lab)}</span>
+    <div class="pc-p"><span class="now">${money(r.now)}</span><span class="was">${money(r.was)}</span>${r.real_pct >= 1 ? `<span class="rp">${padded ? 'real ' : ''}${Math.round(r.real_pct)}% off</span>` : ''}</div>
     ${commHtml(r)}
-    <div class="pct">${padded ? `Advertised ${Math.round(r.claimed_pct)}% off · <strong>real ${Math.round(r.real_pct)}% off</strong>` : `<strong>${Math.round(r.real_pct)}% off</strong> · save ${money(r.reference - r.now)}`}</div>
-    <p class="why">${esc(r.reason)}</p>
-    ${buyHtml(r)}
-    <div class="acts"><button type="button" data-open="${esc(r.id)}">Price story</button><button type="button" data-pick="${esc(r.id)}" aria-pressed="${picked}">${picked ? 'Added' : '+ Compare'}</button></div></article>`;
+    ${why ? `<p class="why">${esc(why)}</p>` : ''}
+    <ul class="stores" aria-label="Prices at each store">${stores}</ul>
+    <div class="pc-a"><button type="button" data-open="${esc(r.id)}">Price story</button><button type="button" data-pick="${esc(r.id)}" aria-pressed="${picked}">${picked ? 'Added to compare' : '+ Compare'}</button></div></article>`;
 }
 
 function render() {
-  const rows = filtered();
+  const gs = groups(filtered());
   const active = S.group || S.cat || $('#f-ret').value || $('#f-q').value.trim();
-  $('#count').textContent = `Showing ${Math.min(S.shown, rows.length)} of ${rows.length} ${S.group === 'good' ? 'verified good ' : ''}deal${rows.length === 1 ? '' : 's'}.`;
+  const total = new Set(S.deals.map((r) => r.product_key)).size;
+  $('#count').textContent = `Showing ${Math.min(S.shown, gs.length)} of ${gs.length} ${S.group === 'good' ? 'verified good ' : ''}product${gs.length === 1 ? '' : 's'}.`;
   $('#clear').hidden = !active;
-  $('#clear').textContent = S.group === 'good' && !S.cat && !$('#f-ret').value && !$('#f-q').value.trim() ? `Show all ${S.deals.length} deals` : 'Clear filters';
-  $('#cards').innerHTML = rows.length ? rows.slice(0, S.shown).map(card).join('') : '<div class="empty">No deals match. Try another category, or clear the filters.</div>';
-  $('#more').hidden = rows.length <= S.shown;
+  $('#clear').textContent = S.group === 'good' && !S.cat && !$('#f-ret').value && !$('#f-q').value.trim() ? `Show all ${total} products` : 'Clear filters';
+  $('#cards').innerHTML = gs.length ? gs.slice(0, S.shown).map(card).join('') : '<div class="empty">No deals match. Try another category, or clear the filters.</div>';
+  $('#more').hidden = gs.length <= S.shown;
   $$('.mixb').forEach((t) => t.classList.toggle('dim', !!S.group && t.dataset.g !== S.group));
   $$('#legend .chip').forEach((c) => c.setAttribute('aria-pressed', String(c.dataset.g === S.group)));
   $$('#seg button').forEach((c) => c.setAttribute('aria-pressed', String(c.dataset.g === S.group)));
@@ -717,7 +767,7 @@ function openDeal(id) {
   const r = S.byId[id]; if (!r) return;
   const [lab, g, plain] = info(r), peers = (S.byKey[r.product_key] || []).filter((p) => p.id !== r.id).sort((a, b) => a.now - b.now);
   $('#dlg-body').dataset.id = r.id;
-  $('#dlg-body').innerHTML = `<div class="art" style="--glow:${(CAT_GLOW[r.category] || '#3a3a50')}55;aspect-ratio:auto;height:clamp(160px,28vw,240px);margin-bottom:16px;cursor:default">${r.image && /^https:\/\//.test(r.image) ? `<img class="photo" src="${esc(r.image)}" alt="${esc(r.product)}">` : `<img src="art/${slugify(r.category)}.svg" alt="" style="width:auto;height:clamp(130px,23vw,200px)">`}</div><div class="dhead"><div><div class="meta" style="justify-content:flex-start;gap:14px"><span>${esc(r.retailer)}</span><span>${esc(r.category)}</span></div>
+  $('#dlg-body').innerHTML = `${r.image && /^https:\/\//.test(r.image) ? `<div class="art" style="--glow:${(CAT_GLOW[r.category] || '#3a3a50')}55;aspect-ratio:auto;height:clamp(140px,24vw,220px);margin-bottom:14px;cursor:default"><img class="photo" src="${esc(r.image)}" alt="${esc(r.product)}"></div>` : `<div class="dlg-ico">${icon(r)}</div>`}<div class="dhead"><div><div class="meta" style="justify-content:flex-start;gap:14px"><span>${esc(r.retailer)}</span><span>${esc(r.category)}</span></div>
     <h2 class="disp" id="dlg-title" style="font-size:clamp(24px,3vw,34px);margin-top:4px">${esc(r.product)}</h2></div><button class="close" type="button" data-close aria-label="Close">×</button></div>
     <span class="pill ${g}">${esc(lab)}</span> <span class="pct">${esc(plain)}</span>
     <div class="ladder" id="lad"></div>
@@ -871,8 +921,8 @@ function drawHero() {
     return `<button type="button" class="mixb ${k}" data-g="${k}" style="flex:${n[k]} 1 0" title="${n[k]} ${lab[k]} (${pc}%)" aria-label="${n[k]} ${lab[k]}, ${pc}% of deals. Filter to these."></button>`;
   }).join('');
   const rets = new Set(S.deals.map((r) => r.retailer)).size;
-  $('#headline').textContent = `${S.deals.length} deals checked. ${n.good} hold up.`;
-  $('#sub').textContent = `Every deal from ${rets} Australian retailers, checked against price history and other stores. ${n.flag} come with a catch. Tap a colour to filter.`;
+  const prods = new Set(S.deals.map((r) => r.product_key)).size;
+  $('#sub').textContent = `We check Australian deals against price history and other stores, and re-check them every morning. Tracking ${S.deals.length} deals on ${prods} products right now.`;
   const latest = S.deals.map((r) => r.seen).sort().pop();
   $('#stamp').textContent = `Prices last checked ${fmtDate(latest)}. Re-checked daily on retailers' own pages.`;
   $('#foot-upd').textContent = `Data as of ${fmtDate(latest)}`;
@@ -890,7 +940,7 @@ function drawHeat() {
   const cell = {};
   S.deals.forEach((r) => { const k = r.retailer + '|' + r.category; (cell[k] = cell[k] || []).push(r.real_pct); });
   let top = null;
-  for (const k in cell) { const a = cell[k].reduce((s, v) => s + v, 0) / cell[k].length; if (cell[k].length >= 2 && (!top || a > top.a)) top = {k, a}; }
+  for (const k in cell) { const a = cell[k].reduce((s, v) => s + v, 0) / cell[k].length; if (cell[k].length >= 3 && (!top || a > top.a)) top = {k, a}; }
   if (top) { const [rr, cc] = top.k.split('|'); $('#map-title').textContent = `Deepest real discounts: ${cc} at ${rr}, averaging ${Math.round(top.a)}% off`; }
   const g = $('#heat');
   g.style.gridTemplateColumns = `9em repeat(${cats.length}, minmax(52px,1fr))`;
@@ -899,7 +949,7 @@ function drawHeat() {
     const v = cell[rt + '|' + c];
     if (!v) return `<div class="cell none" aria-label="${esc(rt)}, ${esc(c)}: no deals tracked"></div>`;
     const a = v.reduce((s, x) => s + x, 0) / v.length, w = Math.round(12 + 88 * Math.min(a, 70) / 70);
-    return `<button class="cell" type="button" data-r="${esc(rt)}" data-c="${esc(c)}" style="background:color-mix(in srgb,var(--green) ${w}%,var(--bg));color:${w > 55 ? '#fff' : 'var(--ink)'}" aria-label="${esc(rt)}, ${esc(c)}: ${Math.round(a)}% average real discount across ${v.length} deals">${Math.round(a)}%<small>${v.length}</small></button>`;
+    return `<button class="cell${v.length < 3 ? ' few' : ''}" type="button" data-r="${esc(rt)}" data-c="${esc(c)}" style="background:color-mix(in srgb,var(--green) ${w}%,var(--bg));color:${w > 55 ? '#fff' : 'var(--ink)'}" aria-label="${esc(rt)}, ${esc(c)}: ${Math.round(a)}% average real discount across ${v.length} deals">${Math.round(a)}%<small>${v.length}</small></button>`;
   }).join('')).join('');
   const sel = $('#hm-cat'), keep = sel.value;
   sel.innerHTML = '<option value="">All categories</option>' + cats.map((c) => `<option value="${esc(c)}">${esc(c)}</option>`).join('');
@@ -931,8 +981,10 @@ function drawWatch() {
   const before = S.deals.filter((r) => r.verdict === 'Cheaper before').sort((a, b) => b.now - a.now);
   $('#w-before').innerHTML = before.map((r) => `<tr><td data-l="Product"><button class="link" type="button" data-open="${esc(r.id)}">${esc(r.product)}</button></td><td data-l="Retailer">${esc(r.retailer)}</td><td class="n" data-l="Now">${money(r.now)}</td><td data-l="Found">${esc(r.history_note || r.reason)}</td></tr>`).join('');
   const h2h = Object.values(S.byKey).filter((g) => g.length > 1).map((g) => g.slice().sort((a, b) => a.now - b.now))
-    .map((s) => ({r: s[0], worst: s[s.length - 1]})).filter((x) => x.worst.now - x.r.now > 0.5).sort((a, b) => (b.worst.now - b.r.now) - (a.worst.now - a.r.now));
+    .map((s) => ({r: s[0], worst: s[s.length - 1]})).filter((x) => x.worst.now - x.r.now >= Math.max(10, x.r.now * 0.02)).sort((a, b) => (b.worst.now - b.r.now) - (a.worst.now - a.r.now));
   $('#w-h2h').innerHTML = h2h.map((x) => `<tr><td data-l="Product"><button class="link" type="button" data-open="${esc(x.r.id)}">${esc(x.r.product)}</button></td><td data-l="Cheapest at">${esc(x.r.retailer)}</td><td class="n" data-l="Price">${money(x.r.now)}</td><td class="n" data-l="You'd save">up to ${money(x.worst.now - x.r.now)}</td></tr>`).join('');
+  if (!h2h.length) $('#w-h2h').innerHTML = '<tr><td colspan="4" class="emptyrow">Right now no product we track is more than $10 cheaper at another store.</td></tr>';
+  if (!before.length) $('#w-before').innerHTML = '<tr><td colspan="4" class="emptyrow">No tracked deal has been cheaper recently.</td></tr>';
   clipRows('w-before', 5, 'deals'); clipRows('w-h2h', 5, 'products');
 }
 
