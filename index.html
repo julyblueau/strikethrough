@@ -55,6 +55,7 @@ button{font:inherit;color:inherit}
 .links a{text-decoration:none;color:var(--mute);padding:8px 10px;border-radius:999px}
 .links a:hover{color:var(--ink)}
 .links a.on{color:var(--ink);background:var(--soft)}
+.links a.pro{color:var(--ink);box-shadow:inset 0 0 0 1px var(--line);margin-left:6px}.links a.pro:hover{background:var(--soft)}
 h1{font-size:clamp(38px,6vw,68px);margin:0 0 12px;text-wrap:balance;max-width:18ch}
 h2{font-size:clamp(28px,3.4vw,40px);margin:0 0 8px;text-wrap:balance}
 h3{margin:0 0 8px;font-size:19px}
@@ -442,7 +443,7 @@ dialog::backdrop{background:rgb(0 0 0 / .65);-webkit-backdrop-filter:blur(6px);b
 <nav class="nav" aria-label="Main">
   <div class="wrap">
     <a class="logo disp" href="#top">Strike<s>through</s></a>
-    <div class="links" id="links"><a href="#deals">Deals</a><a href="#map">Where the discounts are</a><a href="#watch">Watch-outs</a><a href="#calendar">Sale dates</a><a href="#how">How we check</a><a href="#pro">For retailers</a></div>
+    <div class="links" id="links"><a href="#deals">Deals</a><a href="#map">Discount map</a><a href="#watch">Watch-outs</a><a href="#calendar">Sale calendar</a><a href="#how">How we check</a><a href="/report/black-friday-2026/">Report</a><a class="pro" href="#pro">For retailers</a></div>
   </div>
 </nav>
 
@@ -483,7 +484,7 @@ dialog::backdrop{background:rgb(0 0 0 / .65);-webkit-backdrop-filter:blur(6px);b
 <section class="band" id="deals" style="padding-top:8px">
   <div class="wrap">
     <p class="eye"><i>01</i>Deals</p>
-    <h2 class="disp">Deals, checked</h2>
+    <h2 class="disp">Today's deals, checked</h2>
     <p class="lede">Tap a product for its price story. Add up to three deals to compare them side by side.</p>
     <p class="disc" id="disc" hidden></p>
     <div class="bar" id="bar">
@@ -519,7 +520,7 @@ dialog::backdrop{background:rgb(0 0 0 / .65);-webkit-backdrop-filter:blur(6px);b
 <section class="band" id="watch">
   <div class="wrap">
     <p class="eye"><i>03</i>Watch-outs</p>
-    <h2 class="disp">Watch-outs: the headline isn't the whole story</h2>
+    <h2 class="disp">The headline isn't the whole story</h2>
     <p class="lede">Deals that were cheaper recently, and products another retailer is selling for less right now.</p>
     <div class="two">
       <div><h3>Was cheaper recently</h3><div class="scroll"><table class="stack"><thead><tr><th>Product</th><th>Retailer</th><th class="n">Now</th><th>What we found</th></tr></thead><tbody id="w-before" class="wrows"></tbody></table></div></div>
@@ -539,7 +540,7 @@ dialog::backdrop{background:rgb(0 0 0 / .65);-webkit-backdrop-filter:blur(6px);b
 
 <section class="band" id="how">
   <div class="wrap">
-    <p class="eye"><i>05</i>Method</p>
+    <p class="eye"><i>05</i>How we check</p>
     <h2 class="disp">How we check a deal</h2>
     <div class="steps">
       <div class="step"><h3>Price history</h3><p>Where trackers have recorded past prices, we mark a deal as a record low, near-record low, a price it often hits, or one that was cheaper recently.</p></div>
@@ -555,7 +556,7 @@ dialog::backdrop{background:rgb(0 0 0 / .65);-webkit-backdrop-filter:blur(6px);b
 <section class="band sheet pro t-red" id="pro">
   <div class="wrap two" style="margin-top:0">
     <div>
-      <p class="eye"><i>06</i>Strikethrough Pro</p>
+      <p class="eye"><i>06</i>For retailers</p>
       <h2 class="disp">Strikethrough Pro, for retailers and brands</h2>
       <p class="lede">See how your competitors are really discounting, every day, across your category.</p>
       <ul>
@@ -585,7 +586,7 @@ dialog::backdrop{background:rgb(0 0 0 / .65);-webkit-backdrop-filter:blur(6px);b
   <div class="wrap" style="margin-top:18px"><!--SEO-LINKS--><details class="fl"><summary>Browse deals by category</summary><p><a href="/deals/coffee-machines/">Coffee Machines</a> · <a href="/deals/computing-gaming/">Computing &amp; Gaming</a> · <a href="/deals/hair-beauty-tools/">Hair &amp; Beauty Tools</a> · <a href="/deals/headphones-audio/">Headphones &amp; Audio</a> · <a href="/deals/kitchen-appliances/">Kitchen Appliances</a> · <a href="/deals/phones-wearables/">Phones &amp; Wearables</a> · <a href="/deals/smart-home/">Smart Home</a> · <a href="/deals/tvs-home-theatre/">TVs &amp; Home Theatre</a> · <a href="/deals/tablets-ereaders/">Tablets &amp; eReaders</a> · <a href="/deals/vacuums-floorcare/">Vacuums &amp; Floorcare</a></p></details><details class="fl"><summary>Popular price checks</summary><p><a href="/price/hisense-100-q7sau/">Hisense 100&quot; Q7SAU 4K Hi-QLED TV</a> · <a href="/price/samsung-55-qn80h/">Samsung 55&quot; QN80H Neo QLED</a> · <a href="/price/nutribullet-portable/">NutriBullet Portable Blender (Black)</a> · <a href="/price/sony-65-bravia7ii/">Sony 65&quot; Bravia 7 II True RGB TV</a> · <a href="/price/lg-65-g6/">LG 65&quot; G6 OLED</a> · <a href="/price/samsung-77-s90h/">Samsung 77&quot; S90H OLED</a> · <a href="/price/tcl-75-c7l/">TCL 75&quot; C7L SQD-Mini LED TV</a> · <a href="/price/lg-65-c6/">LG 65&quot; C6 OLED</a> · <a href="/price/bose-tv-speaker/">Bose TV Speaker</a> · <a href="/price/tcl-65-c7l/">TCL 65&quot; C7L SQD-Mini LED</a> · <a href="/price/garmin-vivoactive-5/">Garmin Vivoactive 5</a> · <a href="/price/ecovacs-t50-pro-omni/">Ecovacs Deebot T50 Pro Omni</a> · <a href="/price/ecovacs-n20-pro-plus/">Ecovacs Deebot N20 Pro Plus</a> · <a href="/price/dreame-aqua10-roller/">Dreame Aqua10 Roller robot vacuum</a> · <a href="/price/fire-tv-stick-4k-max/">Amazon Fire TV Stick 4K Max</a> · <a href="/price/galaxy-watch8-40/">Samsung Galaxy Watch8 40mm</a> · <a href="/price/nespresso-vertuo-next-bundle/">Breville Nespresso Vertuo Next bundle</a> · <a href="/price/beats-solo-4/">Beats Solo 4 on-ear headphones</a> · <a href="/price/logitech-g305/">Logitech G305 Lightspeed mouse</a> · <a href="/price/dreame-aero-straight-pro/">Dreame Aero Straight Pro</a> · <a href="/price/ring-doorbell-2k-battery/">Ring Battery Video Doorbell 2K</a> · <a href="/price/moto-g37-128/">Motorola g37 5G (128GB)</a> · <a href="/price/tapo-2k-4pk/">TP-Link Tapo 2K wire-free security system (4-pack)</a> · <a href="/price/lenovo-legion-34w/">Lenovo Legion 34W-2C 34&quot; 240Hz curved monitor</a></p></details><!--/SEO-LINKS--><p class="disc" id="disc2" hidden></p></div>
 </footer>
 
-<nav class="tabbar" aria-label="Sections"><a href="#deals" data-tab="deals"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d='M20 12.5 12.5 20a1.5 1.5 0 0 1-2.1 0L3 12.6V4h8.6l8.4 8.4a1.5 1.5 0 0 1 0 2.1z'/><circle cx='7.5' cy='8.5' r='1.5'/></svg><span>Deals</span></a><a href="#map" data-tab="map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x='3' y='3' width='7' height='7' rx='1.5'/><rect x='14' y='3' width='7' height='7' rx='1.5'/><rect x='3' y='14' width='7' height='7' rx='1.5'/><rect x='14' y='14' width='7' height='7' rx='1.5'/></svg><span>Map</span></a><a href="#watch" data-tab="watch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d='M12 3 2.5 20h19z'/><path d='M12 10v4.5M12 17.5v.01'/></svg><span>Watch-outs</span></a><a href="#calendar" data-tab="calendar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x='3' y='5' width='18' height='16' rx='2'/><path d='M3 10h18M8 3v4M16 3v4'/></svg><span>Dates</span></a><button type="button" id="tab-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx='11' cy='11' r='7'/><path d='m20 20-3.5-3.5'/></svg><span>Search</span></button></nav>
+<nav class="tabbar" aria-label="Sections"><a href="#deals" data-tab="deals"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d='M20 12.5 12.5 20a1.5 1.5 0 0 1-2.1 0L3 12.6V4h8.6l8.4 8.4a1.5 1.5 0 0 1 0 2.1z'/><circle cx='7.5' cy='8.5' r='1.5'/></svg><span>Deals</span></a><a href="#map" data-tab="map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x='3' y='3' width='7' height='7' rx='1.5'/><rect x='14' y='3' width='7' height='7' rx='1.5'/><rect x='3' y='14' width='7' height='7' rx='1.5'/><rect x='14' y='14' width='7' height='7' rx='1.5'/></svg><span>Map</span></a><a href="#watch" data-tab="watch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d='M12 3 2.5 20h19z'/><path d='M12 10v4.5M12 17.5v.01'/></svg><span>Watch-outs</span></a><a href="#calendar" data-tab="calendar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x='3' y='5' width='18' height='16' rx='2'/><path d='M3 10h18M8 3v4M16 3v4'/></svg><span>Sales</span></a><button type="button" id="tab-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.6 2.6L16 9.5"/></svg><span>Check</span></button></nav>
 <button class="totop" id="totop" type="button" aria-label="Back to top" hidden><span aria-hidden="true">↑</span></button>
 <div class="tray" id="tray" hidden><div class="wrap"><span id="tray-slots" style="display:flex;gap:8px;flex-wrap:wrap"></span><div class="cta"><button class="clear" id="tray-clear" type="button">Clear</button><button class="go" id="tray-go" type="button">Compare</button></div></div></div>
 
@@ -1040,7 +1041,7 @@ $('#clear').addEventListener('click', () => { S.group = ''; S.cat = ''; $('#f-re
 $('#tray-clear').addEventListener('click', () => { S.picks = []; savePicks(); drawTray(); render(); });
 $('#tray-go').addEventListener('click', openCompare);
 $('#totop').addEventListener('click', () => scrollTo({top: 0}));
-$('#tab-search').addEventListener('click', () => { $('#deals').scrollIntoView(); setTimeout(() => $('#f-q').focus({preventScroll: true}), 350); });
+$('#tab-check').addEventListener('click', () => { $('#check').scrollIntoView({block: 'center'}); setTimeout(() => $('#chk-f [name=q]').focus({preventScroll: true}), 350); });
 document.addEventListener('click', (e) => { const b = e.target.closest('[data-unclip]'); if (!b) return; $('#' + b.dataset.unclip).classList.remove('clip'); b.remove(); });
 try { if (localStorage.getItem('st-end-x') === '1') $('.alert').hidden = true; } catch {}
 document.querySelector('.alert .acta').addEventListener('click', () => track('pro_banner_click', {}));
