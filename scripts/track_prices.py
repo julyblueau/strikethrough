@@ -314,8 +314,14 @@ def main():
     if "--raw" in sys.argv:  # debug: print the start of any URL's response
         for u in [a for a in sys.argv if a.startswith("http")]:
             try:
-                body, final = get(u)
-                print("RAW", u, "->", final, len(body)); print(body[:1500])
+                ua = "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" if "--googlebot" in sys.argv else UA
+                req = urllib.request.Request(u, headers={"User-Agent": ua})
+                with urllib.request.urlopen(req, timeout=30) as r:
+                    body = r.read().decode("utf-8", "ignore")
+                    print("RAW", u, "->", r.geturl(), r.status, len(body))
+                    for k, v in r.headers.items():
+                        print("  HDR", k, ":", v)
+                print(body[:600])
             except Exception as e:
                 print("RAW ERR", u, e)
         return
