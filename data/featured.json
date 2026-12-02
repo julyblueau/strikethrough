@@ -1,9 +1,7 @@
 {
  "note": "Editor's picks for 'Today's best 3'. Use deal ids (product_key@Retailer). Picks that stop being a good deal are skipped automatically; empty slots fill from the ranking.",
- "updated": "2026-12-01",
+ "updated": "2026-12-03",
  "ids": [
-  "lg-65-c6@The Good Guys",
-  "samsung-55-qn80h@JB Hi-Fi",
-  "bose-tv-speaker@JB Hi-Fi"
+  "lg-65-c6@JB Hi-Fi"
  ]
 }

@@ -409,11 +409,7 @@
   "url": "https://www.thegoodguys.com.au/honor-600-5g-256gb-black-h600-bk"
  },
  "honor-magic-8-pro@JB Hi-Fi": {
-  "rejected": "https://www.jbhifi.com.au/products/apple-ipad-mini-8-3-inch-wi-fi-512gb-purplea17-pro-chip",
-  "seen": [
-   "different variant/product (manual review)"
-  ],
-  "tried": "manual"
+  "url": "https://www.jbhifi.com.au/products/honor-magic8-pro-5g-512gb-sky-cyan"
  },
  "honor-x9d@JB Hi-Fi": {
   "auto": true,
@@ -1151,5 +1147,26 @@
  "westinghouse-600-oven@Harvey Norman": {
   "seen": null,
   "tried": "2026-11-30"
+ },
+ "motorola-signature@JB Hi-Fi": {
+  "url": "https://www.jbhifi.com.au/products/motorola-signature-5g-256gb-carbon"
+ },
+ "razr-70-ultra@JB Hi-Fi": {
+  "url": "https://www.jbhifi.com.au/products/motorola-razr-70-ultra-5g-256gb-pantone-orient-blue"
+ },
+ "galaxy-z-fold8-ultra-1tb@JB Hi-Fi": {
+  "url": "https://www.jbhifi.com.au/products/samsung-galaxy-z-fold8-ultra-5g-1tb-graphite"
+ },
+ "breville-barista-touch@JB Hi-Fi": {
+  "url": "https://www.jbhifi.com.au/products/breville-the-barista-touch-coffee-machine-black-stainless"
+ },
+ "switch-2-mkw-bundle@JB Hi-Fi": {
+  "url": "https://www.jbhifi.com.au/products/nintendo-switch-2-console-mario-kart-world-bundle-1"
+ },
+ "nutribullet-8l-air-fryer@JB Hi-Fi": {
+  "url": "https://www.jbhifi.com.au/products/nutribullet-nba07350-8l-air-fryer"
+ },
+ "breville-barista-express-impress@The Good Guys": {
+  "url": "https://www.thegoodguys.com.au/breville-the-barista-express-impress-bes876bss4ian1"
  }
 }

@@ -159,6 +159,11 @@
       "name": "TechRadar AU Cyber Monday laptop deals (30 Nov)",
       "url": "https://www.techradar.com/seasonal-sales/live/cyber-monday-australia-laptop-deals-2026-live",
       "date": "2026-11-30"
+    },
+    "RTL_0312": {
+      "name": "Retailer product pages (checked 3 Dec)",
+      "url": "https://strikethrough.com.au/method/",
+      "date": "2026-12-03"
     }
   },
   "house_brands": {
@@ -251,8 +256,8 @@
       4995,
       3995.0,
       "higher_before",
-      2495.0,
-      "Was $2,495 on 2 Dec",
+      2378.0,
+      "Was $2,378 on Black Friday",
       "RTL_PAGE"
     ],
     [
@@ -291,7 +296,7 @@
       1199.0,
       "higher_before",
       845.0,
-      "Was $845 on 2 Dec",
+      "Was $845 on Black Friday",
       "RTL_PAGE"
     ],
     [
@@ -304,7 +309,7 @@
       1299.0,
       "higher_before",
       644.0,
-      "Was $644 on 2 Dec",
+      "Was $644 on Black Friday",
       "RTL_PAGE"
     ],
     [
@@ -317,7 +322,7 @@
       2499.0,
       "higher_before",
       997.0,
-      "Was $997 on 2 Dec",
+      "Was $997 on Black Friday",
       "RTL_PAGE"
     ],
     [
@@ -395,7 +400,7 @@
       2995.0,
       "higher_before",
       2741.0,
-      "Was $2,741 on 2 Dec",
+      "Was $2,741 on Black Friday",
       "RTL_PAGE"
     ],
     [
@@ -408,7 +413,7 @@
       3295.0,
       "higher_before",
       2466.0,
-      "Was $2,466 on 2 Dec",
+      "Was $2,466 on Black Friday",
       "RTL_PAGE"
     ],
     [
@@ -421,7 +426,7 @@
       1495.0,
       "higher_before",
       1345.0,
-      "Was $1,345 on 2 Dec",
+      "Was $1,345 on Black Friday",
       "RTL_PAGE"
     ],
     [
@@ -473,7 +478,7 @@
       1695.0,
       "higher_before",
       1345.0,
-      "Was $1,345 on 2 Dec",
+      "Was $1,345 on Black Friday",
       "RTL_PAGE"
     ],
     [
@@ -499,7 +504,7 @@
       3995.0,
       "higher_before",
       2495.0,
-      "Was $2,495 on 2 Dec",
+      "Was $2,495 on Black Friday",
       "RTL_PAGE"
     ],
     [
@@ -603,7 +608,7 @@
       4495.0,
       "higher_before",
       2888.0,
-      "Was $2,888 on 2 Dec",
+      "Was $2,888 on Black Friday",
       "RTL_PAGE"
     ],
     [
@@ -733,7 +738,7 @@
       139.0,
       "higher_before",
       99.0,
-      "Was $99 on 2 Dec",
+      "Was $99 on Black Friday",
       "RTL_PAGE"
     ],
     [
@@ -746,7 +751,7 @@
       1095.0,
       "higher_before",
       945.0,
-      "Was $945 on 2 Dec",
+      "Was $945 on Black Friday",
       "RTL_PAGE"
     ],
     [
@@ -759,8 +764,120 @@
       129.0,
       "higher_before",
       98.0,
-      "Was $98 on 2 Dec",
+      "Was $98 on Black Friday",
       "RTL_PAGE"
+    ],
+    [
+      "motorola-signature",
+      "Motorola Signature 5G (256GB)",
+      "Motorola",
+      "Phones & Wearables",
+      "JB Hi-Fi",
+      1499,
+      996,
+      "none",
+      "",
+      "Carbon",
+      "RTL_0312",
+      "https://www.jbhifi.com.au/products/motorola-signature-5g-256gb-carbon"
+    ],
+    [
+      "honor-magic-8-pro",
+      "Honor Magic 8 Pro (512GB)",
+      "Honor",
+      "Phones & Wearables",
+      "JB Hi-Fi",
+      1999,
+      1498,
+      "none",
+      "",
+      "Sky Cyan; same price as on Black Friday",
+      "RTL_0312",
+      "https://www.jbhifi.com.au/products/honor-magic8-pro-5g-512gb-sky-cyan"
+    ],
+    [
+      "razr-70-ultra",
+      "Motorola Razr 70 Ultra (256GB)",
+      "Motorola",
+      "Phones & Wearables",
+      "JB Hi-Fi",
+      1999,
+      1496,
+      "none",
+      "",
+      "Pantone Orient Blue",
+      "RTL_0312",
+      "https://www.jbhifi.com.au/products/motorola-razr-70-ultra-5g-256gb-pantone-orient-blue"
+    ],
+    [
+      "galaxy-z-fold8-ultra-1tb",
+      "Samsung Galaxy Z Fold 8 Ultra (1TB)",
+      "Samsung",
+      "Phones & Wearables",
+      "JB Hi-Fi",
+      3899,
+      3149,
+      "none",
+      "",
+      "Graphite",
+      "RTL_0312",
+      "https://www.jbhifi.com.au/products/samsung-galaxy-z-fold8-ultra-5g-1tb-graphite"
+    ],
+    [
+      "breville-barista-touch",
+      "Breville Barista Touch",
+      "Breville",
+      "Coffee Machines",
+      "JB Hi-Fi",
+      1499,
+      988,
+      "none",
+      "",
+      "Black Stainless",
+      "RTL_0312",
+      "https://www.jbhifi.com.au/products/breville-the-barista-touch-coffee-machine-black-stainless"
+    ],
+    [
+      "switch-2-mkw-bundle",
+      "Nintendo Switch 2 + Mario Kart World bundle",
+      "Nintendo",
+      "Computing & Gaming",
+      "JB Hi-Fi",
+      799,
+      699,
+      "none",
+      "",
+      "Kmart and Target had it for $629 on Black Friday",
+      "RTL_0312",
+      "https://www.jbhifi.com.au/products/nintendo-switch-2-console-mario-kart-world-bundle-1"
+    ],
+    [
+      "nutribullet-8l-air-fryer",
+      "NutriBullet 8L air fryer (NBA07350)",
+      "NutriBullet",
+      "Kitchen Appliances",
+      "JB Hi-Fi",
+      199,
+      97,
+      "none",
+      "",
+      "",
+      "RTL_0312",
+      "https://www.jbhifi.com.au/products/nutribullet-nba07350-8l-air-fryer"
+    ],
+    [
+      "breville-barista-express-impress",
+      "Breville Barista Express Impress",
+      "Breville",
+      "Coffee Machines",
+      "The Good Guys",
+      798,
+      698,
+      "none",
+      "",
+      "Brushed Stainless Steel; deal ends 13 Dec",
+      "RTL_0312",
+      "https://www.thegoodguys.com.au/breville-the-barista-express-impress-bes876bss4ian1"
     ]
   ],
   "community": {
