@@ -28,5 +28,535 @@
   "deal": "samsung-43-m70h@Bing Lee",
   "change": "retired",
   "why": "not re-checked since 2026-11-24"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "hisense-100-q7sau@The Good Guys",
+  "change": "up",
+  "from": 2495.0,
+  "to": 3995.0
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "sony-65-bravia7ii@The Good Guys",
+  "change": "ended",
+  "from": 2634.0,
+  "to": 3995.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "tcl-75-c7l@The Good Guys",
+  "change": "ended",
+  "from": 1694.0,
+  "to": 2495.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "samsung-85-frame-pro@JB Hi-Fi",
+  "change": "ended",
+  "from": 3766.0,
+  "to": 4995.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "honor-600@The Good Guys",
+  "change": "ended",
+  "from": 699.0,
+  "to": 999.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "reolink-e1-zoom@The Good Guys",
+  "change": "ended",
+  "from": 99.0,
+  "to": 139.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "dyson-v16-piston@The Good Guys",
+  "change": "up",
+  "from": 845.0,
+  "to": 1199.0
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "dyson-v8-cyclone@The Good Guys",
+  "change": "ended",
+  "from": 317.0,
+  "to": 649.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "shark-powerpro@The Good Guys",
+  "change": "ended",
+  "from": 265.0,
+  "to": 399.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "shark-powerdetect-ce@The Good Guys",
+  "change": "ended",
+  "from": 597.0,
+  "to": 999.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "ecovacs-t50-pro-omni@JB Hi-Fi",
+  "change": "up",
+  "from": 644.0,
+  "to": 1299.0
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "ecovacs-n20-pro-plus@The Good Guys",
+  "change": "ended",
+  "from": 398.0,
+  "to": 899.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "dreame-aqua10-roller@The Good Guys",
+  "change": "up",
+  "from": 997.0,
+  "to": 2499.0
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "shark-glam@The Good Guys",
+  "change": "ended",
+  "from": 465.0,
+  "to": 699.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "shark-glossi@The Good Guys",
+  "change": "ended",
+  "from": 148.0,
+  "to": 189.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "shark-flexstyle@The Good Guys",
+  "change": "ended",
+  "from": 248.0,
+  "to": 399.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "honor-x9d@JB Hi-Fi",
+  "change": "ended",
+  "from": 487.0,
+  "to": 699.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "lg-65-c6@The Good Guys",
+  "change": "up",
+  "from": 2741.0,
+  "to": 2995.0
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "lg-65-g6@The Good Guys",
+  "change": "ended",
+  "from": 3295.0,
+  "to": 4995.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "tcl-75-c8l@The Good Guys",
+  "change": "up",
+  "from": 2466.0,
+  "to": 3295.0
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "tcl-65-c7l@The Good Guys",
+  "change": "up",
+  "from": 1345.0,
+  "to": 1495.0
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "lg-55-c6@JB Hi-Fi",
+  "change": "ended",
+  "from": 1865.0,
+  "to": 2995.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "lg-65-g6@JB Hi-Fi",
+  "change": "ended",
+  "from": 3294.0,
+  "to": 4995.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "tcl-65-c7l@JB Hi-Fi",
+  "change": "up",
+  "from": 1345.0,
+  "to": 1695.0
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "tcl-75-c7l@JB Hi-Fi",
+  "change": "ended",
+  "from": 1695.0,
+  "to": 2495.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "tcl-75-c8l@JB Hi-Fi",
+  "change": "ended",
+  "from": 2484.0,
+  "to": 3295.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "tcl-65-p8ls@JB Hi-Fi",
+  "change": "down",
+  "from": 1017.0,
+  "to": 995.0
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "sony-65-bravia7ii@JB Hi-Fi",
+  "change": "ended",
+  "from": 2637.0,
+  "to": 3995.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "hisense-100-q7sau@JB Hi-Fi",
+  "change": "up",
+  "from": 2495.0,
+  "to": 3995.0
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "samsung-55-qn80h@JB Hi-Fi",
+  "change": "ended",
+  "from": 994.0,
+  "to": 1795.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "samsung-65-qn80h@JB Hi-Fi",
+  "change": "ended",
+  "from": 1445.0,
+  "to": 2195.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "samsung-75-qn80h@JB Hi-Fi",
+  "change": "ended",
+  "from": 1845.0,
+  "to": 2995.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "samsung-55-s90h@JB Hi-Fi",
+  "change": "ended",
+  "from": 1895.0,
+  "to": 2995.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "samsung-77-s90h@JB Hi-Fi",
+  "change": "ended",
+  "from": 3592.0,
+  "to": 5495.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "sonos-arc-ultra@JB Hi-Fi",
+  "change": "ended",
+  "from": 1395.0,
+  "to": 1799.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "sony-bravia-theatre-6@JB Hi-Fi",
+  "change": "ended",
+  "from": 797.0,
+  "to": 1199.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "fire-tv-stick-4k-max@JB Hi-Fi",
+  "change": "ended",
+  "from": 59.0,
+  "to": 149.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "galaxy-a37@JB Hi-Fi",
+  "change": "ended",
+  "from": 429.0,
+  "to": 599.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "galaxy-s26-fe-128@JB Hi-Fi",
+  "change": "ended",
+  "from": 748.0,
+  "to": 1149.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "tcl-98-p8ls@The Good Guys",
+  "change": "up",
+  "from": 2888.0,
+  "to": 4495.0
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "samsung-55-qn80h@The Good Guys",
+  "change": "ended",
+  "from": 994.0,
+  "to": 1795.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "galaxy-watch8-40@JB Hi-Fi",
+  "change": "ended",
+  "from": 299.0,
+  "to": 649.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "beats-solo-4@JB Hi-Fi",
+  "change": "ended",
+  "from": 164.5,
+  "to": 329.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "logitech-g305@JB Hi-Fi",
+  "change": "ended",
+  "from": 49.0,
+  "to": 99.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "dreame-aero-straight-pro@JB Hi-Fi",
+  "change": "ended",
+  "from": 374.0,
+  "to": 749.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "samsung-77-s90h@The Good Guys",
+  "change": "ended",
+  "from": 3595.0,
+  "to": 5495.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "sony-85-bravia7ii@The Good Guys",
+  "change": "ended",
+  "from": 4263.0,
+  "to": 7495.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "samsung-100-m90h@The Good Guys",
+  "change": "ended",
+  "from": 2946.0,
+  "to": 4495.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "bw-px7-s3@JB Hi-Fi",
+  "change": "ended",
+  "from": 569.0,
+  "to": 699.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "jlab-jbuds-lux-anc@JB Hi-Fi",
+  "change": "ended",
+  "from": 97.0,
+  "to": 179.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "galaxy-s26-fe@The Good Guys",
+  "change": "ended",
+  "from": 899.0,
+  "to": 1299.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "eufy-omni-c28@JB Hi-Fi",
+  "change": "ended",
+  "from": 497.0,
+  "to": 1499.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "lenovo-legion-34w@JB Hi-Fi",
+  "change": "ended",
+  "from": 349.0,
+  "to": 699.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "nutribullet-portable@JB Hi-Fi",
+  "change": "ended",
+  "from": 39.0,
+  "to": 79.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "nutribullet-portable@The Good Guys",
+  "change": "ended",
+  "from": 38.0,
+  "to": 79.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "samsung-85-qn70h@JB Hi-Fi",
+  "change": "ended",
+  "from": 1945.0,
+  "to": 3895.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "lg-77-c6@JB Hi-Fi",
+  "change": "ended",
+  "from": 3591.0,
+  "to": 5495.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "vs-sassoon-cool-curl@The Good Guys",
+  "change": "ended",
+  "from": 48.0,
+  "to": 149.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "skullcandy-hesh-anc@The Good Guys",
+  "change": "ended",
+  "from": 99.0,
+  "to": 199.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "lenovo-loq-24@The Good Guys",
+  "change": "ended",
+  "from": 99.0,
+  "to": 199.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "lenovo-loq-27@The Good Guys",
+  "change": "ended",
+  "from": 129.0,
+  "to": 249.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "shark-steam-scrub@The Good Guys",
+  "change": "ended",
+  "from": 179.0,
+  "to": 299.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "eufy-c30-doorbell@The Good Guys",
+  "change": "up",
+  "from": 99.0,
+  "to": 139.0
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "hisense-75-q6sau@The Good Guys",
+  "change": "up",
+  "from": 945.0,
+  "to": 1095.0
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "lg-65-qned70b@The Good Guys",
+  "change": "ended",
+  "from": 962.0,
+  "to": 1295.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "nutribullet-turbo-ultimate@The Good Guys",
+  "change": "up",
+  "from": 98.0,
+  "to": 129.0
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "bose-tv-speaker@The Good Guys",
+  "change": "ended",
+  "from": 289.0,
+  "to": 419.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-03",
+  "deal": "airpods-max-2@JB Hi-Fi",
+  "change": "ended",
+  "from": 789.0,
+  "to": 999.0,
+  "why": "back to was-price"
  }
 ]
