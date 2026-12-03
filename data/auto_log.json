@@ -558,5 +558,124 @@
   "from": 789.0,
   "to": 999.0,
   "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-04",
+  "deal": "pixel-11@JB Hi-Fi",
+  "change": "ended",
+  "from": 997.0,
+  "to": 1499.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-04",
+  "deal": "pixel-11-pro@JB Hi-Fi",
+  "change": "ended",
+  "from": 1347.0,
+  "to": 1849.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-04",
+  "deal": "pixel-10a@JB Hi-Fi",
+  "change": "ended",
+  "from": 697.0,
+  "to": 949.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-04",
+  "deal": "tcl-65-c7l@The Good Guys",
+  "change": "up",
+  "from": 1495.0,
+  "to": 1695.0
+ },
+ {
+  "date": "2026-12-04",
+  "deal": "bose-tv-speaker@JB Hi-Fi",
+  "change": "ended",
+  "from": 289.0,
+  "to": 419.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-04",
+  "deal": "razr-fold@JB Hi-Fi",
+  "change": "ended",
+  "from": 1996.0,
+  "to": 2799.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-04",
+  "deal": "pixel-11-pro-fold@JB Hi-Fi",
+  "change": "ended",
+  "from": 1798.0,
+  "to": 2799.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-04",
+  "deal": "moto-edge-70-fusion-128@JB Hi-Fi",
+  "change": "ended",
+  "from": 494.0,
+  "to": 699.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-04",
+  "deal": "moto-g37-128@JB Hi-Fi",
+  "change": "ended",
+  "from": 197.0,
+  "to": 399.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-04",
+  "deal": "tapo-2k-4pk@JB Hi-Fi",
+  "change": "ended",
+  "from": 168.0,
+  "to": 429.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-04",
+  "deal": "motorola-signature@JB Hi-Fi",
+  "change": "ended",
+  "from": 996.0,
+  "to": 1499.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-04",
+  "deal": "honor-magic-8-pro@JB Hi-Fi",
+  "change": "ended",
+  "from": 1498.0,
+  "to": 1999.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-04",
+  "deal": "razr-70-ultra@JB Hi-Fi",
+  "change": "ended",
+  "from": 1496.0,
+  "to": 1999.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-04",
+  "deal": "galaxy-z-fold8-ultra-1tb@JB Hi-Fi",
+  "change": "ended",
+  "from": 3149.0,
+  "to": 3899.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-04",
+  "deal": "breville-barista-touch@JB Hi-Fi",
+  "change": "ended",
+  "from": 988.0,
+  "to": 1499.0,
+  "why": "back to was-price"
  }
 ]

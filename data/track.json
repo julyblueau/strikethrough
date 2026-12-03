@@ -58,6 +58,9 @@
   "checked": "2026-11-29",
   "url": "https://www.thegoodguys.com.au/bose-tv-speaker-soundbar-838309-5110"
  },
+ "breville-barista-express-impress@The Good Guys": {
+  "url": "https://www.thegoodguys.com.au/breville-the-barista-express-impress-bes876bss4ian1"
+ },
  "breville-barista-express@The Good Guys": {
   "rejected": "https://www.thegoodguys.com.au/breville-the-barista-express-bes870btr4ian1",
   "seen": [
@@ -69,6 +72,9 @@
   "auto": true,
   "checked": "2026-11-29",
   "url": "https://www.thegoodguys.com.au/breville-the-barista-pro-brushed-stainless-bes878bss4jan1"
+ },
+ "breville-barista-touch@JB Hi-Fi": {
+  "url": "https://www.jbhifi.com.au/products/breville-the-barista-touch-coffee-machine-black-stainless"
  },
  "breville-duo-temp-pro@Big W": {
   "seen": [
@@ -348,6 +354,9 @@
    "(no sitemap match in 9141 urls)"
   ],
   "tried": "2026-11-30"
+ },
+ "galaxy-z-fold8-ultra-1tb@JB Hi-Fi": {
+  "url": "https://www.jbhifi.com.au/products/samsung-galaxy-z-fold8-ultra-5g-1tb-graphite"
  },
  "garmin-forerunner-265@JB Hi-Fi": {
   "seen": [
@@ -690,6 +699,9 @@
   "checked": "2026-11-29",
   "url": "https://www.jbhifi.com.au/products/moto-g37-5g-128gb-pantone-impenetrable"
  },
+ "motorola-signature@JB Hi-Fi": {
+  "url": "https://www.jbhifi.com.au/products/motorola-signature-5g-256gb-carbon"
+ },
  "mova-p50-ultra@Harvey Norman": {
   "seen": null,
   "tried": "2026-11-30"
@@ -726,6 +738,9 @@
    "(no sitemap match in 108056 urls)"
   ],
   "tried": "2026-11-30"
+ },
+ "nutribullet-8l-air-fryer@JB Hi-Fi": {
+  "url": "https://www.jbhifi.com.au/products/nutribullet-nba07350-8l-air-fryer"
  },
  "nutribullet-mega-1000@The Good Guys": {
   "seen": [
@@ -823,6 +838,9 @@
  "razr-60-swarovski@Harvey Norman": {
   "seen": null,
   "tried": "2026-11-30"
+ },
+ "razr-70-ultra@JB Hi-Fi": {
+  "url": "https://www.jbhifi.com.au/products/motorola-razr-70-ultra-5g-256gb-pantone-orient-blue"
  },
  "razr-fold@JB Hi-Fi": {
   "auto": true,
@@ -1054,6 +1072,9 @@
   ],
   "tried": "2026-11-30"
  },
+ "switch-2-mkw-bundle@JB Hi-Fi": {
+  "url": "https://www.jbhifi.com.au/products/nintendo-switch-2-console-mario-kart-world-bundle-1"
+ },
  "switch-2-mkw-bundle@Kmart": {
   "seen": null,
   "tried": "2026-11-30"
@@ -1147,26 +1168,5 @@
  "westinghouse-600-oven@Harvey Norman": {
   "seen": null,
   "tried": "2026-11-30"
- },
- "motorola-signature@JB Hi-Fi": {
-  "url": "https://www.jbhifi.com.au/products/motorola-signature-5g-256gb-carbon"
- },
- "razr-70-ultra@JB Hi-Fi": {
-  "url": "https://www.jbhifi.com.au/products/motorola-razr-70-ultra-5g-256gb-pantone-orient-blue"
- },
- "galaxy-z-fold8-ultra-1tb@JB Hi-Fi": {
-  "url": "https://www.jbhifi.com.au/products/samsung-galaxy-z-fold8-ultra-5g-1tb-graphite"
- },
- "breville-barista-touch@JB Hi-Fi": {
-  "url": "https://www.jbhifi.com.au/products/breville-the-barista-touch-coffee-machine-black-stainless"
- },
- "switch-2-mkw-bundle@JB Hi-Fi": {
-  "url": "https://www.jbhifi.com.au/products/nintendo-switch-2-console-mario-kart-world-bundle-1"
- },
- "nutribullet-8l-air-fryer@JB Hi-Fi": {
-  "url": "https://www.jbhifi.com.au/products/nutribullet-nba07350-8l-air-fryer"
- },
- "breville-barista-express-impress@The Good Guys": {
-  "url": "https://www.thegoodguys.com.au/breville-the-barista-express-impress-bes876bss4ian1"
  }
 }
