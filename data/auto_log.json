@@ -677,5 +677,19 @@
   "from": 988.0,
   "to": 1499.0,
   "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-05",
+  "deal": "dyson-v16-piston@The Good Guys",
+  "change": "down",
+  "from": 1199.0,
+  "to": 887.0
+ },
+ {
+  "date": "2026-12-05",
+  "deal": "lg-65-c6@The Good Guys",
+  "change": "down",
+  "from": 2995.0,
+  "to": 2741.0
  }
 ]

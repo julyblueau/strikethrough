@@ -141,9 +141,9 @@
       "date": "2026-11-27"
     },
     "RTL_PAGE": {
-      "name": "Retailer product pages (Strikethrough price tracker, 4 Dec)",
+      "name": "Retailer product pages (Strikethrough price tracker, 5 Dec)",
       "url": "https://strikethrough.com.au/method/",
-      "date": "2026-12-04"
+      "date": "2026-12-05"
     },
     "CROCS_CM": {
       "name": "Crocs AU Cyber Sale (product pages, checked 30 Nov)",
@@ -293,7 +293,7 @@
       "Vacuums & Floorcare",
       "The Good Guys",
       1349,
-      1199.0,
+      887.0,
       "higher_before",
       845.0,
       "Was $845 on Black Friday",
@@ -358,7 +358,7 @@
       "TVs & Home Theatre",
       "The Good Guys",
       3995,
-      2995.0,
+      2741.0,
       "higher_before",
       2741.0,
       "Was $2,741 on Black Friday",
