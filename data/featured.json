@@ -1,7 +1,8 @@
 {
  "note": "Editor's picks for 'Today's best 3'. Use deal ids (product_key@Retailer). Picks that stop being a good deal are skipped automatically; empty slots fill from the ranking.",
- "updated": "2026-12-03",
+ "updated": "2026-12-07",
  "ids": [
-  "lg-65-c6@JB Hi-Fi"
+  "lg-65-c6@JB Hi-Fi",
+  "galaxy-watch9-40@The Good Guys"
  ]
 }
