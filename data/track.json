@@ -280,6 +280,9 @@
   "checked": "2026-11-29",
   "url": "https://www.jbhifi.com.au/products/amazon-fire-tv-stick-4k-max-2024"
  },
+ "fire-tv-stick-4k-select@JB Hi-Fi": {
+  "url": "https://www.jbhifi.com.au/products/amazon-fire-tv-stick-4k-select-2025"
+ },
  "fujifilm-xt30iii@Ted's Cameras": {
   "seen": null,
   "tried": "2026-11-30"
@@ -289,6 +292,9 @@
   "checked": "2026-11-29",
   "url": "https://www.jbhifi.com.au/products/samsung-galaxy-a37-5g-128gb-awesome-lavender"
  },
+ "galaxy-buds4@JB Hi-Fi": {
+  "url": "https://www.jbhifi.com.au/products/samsung-galaxy-buds4-black"
+ },
  "galaxy-s25-fe-128@Harvey Norman": {
   "seen": null,
   "tried": "2026-11-30"
@@ -296,6 +302,12 @@
  "galaxy-s25-ultra@Harvey Norman": {
   "seen": null,
   "tried": "2026-11-30"
+ },
+ "galaxy-s25-ultra@JB Hi-Fi": {
+  "url": "https://www.jbhifi.com.au/products/samsung-galaxy-s25-ultra-256gb-titanium-black"
+ },
+ "galaxy-s26-256@JB Hi-Fi": {
+  "url": "https://www.jbhifi.com.au/products/samsung-galaxy-s26-5g-256gb-black"
  },
  "galaxy-s26-fe-128@JB Hi-Fi": {
   "auto": true,
@@ -338,10 +350,19 @@
   "seen": null,
   "tried": "2026-11-30"
  },
+ "galaxy-watch-ultra2@JB Hi-Fi": {
+  "url": "https://jbhifi.com.au/products/samsung-galaxy-watch-ultra2-47mm-titanium-grey-marine-black"
+ },
  "galaxy-watch8-40@JB Hi-Fi": {
   "auto": true,
   "checked": "2026-11-29",
   "url": "https://www.jbhifi.com.au/products/samsung-galaxy-watch8-40mm-graphite"
+ },
+ "galaxy-watch9-40@JB Hi-Fi": {
+  "url": "https://jbhifi.com.au/products/samsung-galaxy-watch9-40mm-graphite"
+ },
+ "galaxy-watch9-40@The Good Guys": {
+  "url": "https://www.thegoodguys.com.au/samsung-galaxy-watch-9-bt-cream-40mm-sm-l340nzeaxsa"
  },
  "galaxy-z-flip8@JB Hi-Fi": {
   "seen": [
@@ -606,10 +627,16 @@
   "checked": "2026-11-29",
   "url": "https://www.jbhifi.com.au/products/lg-48-oled-ai-b6-4k-smart-tv-2026"
  },
+ "lg-55-b6@The Good Guys": {
+  "url": "https://www.thegoodguys.com.au/lg-55-oled-tv-b6-4k-ai-2026-oled55b6psa"
+ },
  "lg-55-c6@JB Hi-Fi": {
   "auto": true,
   "checked": "2026-11-29",
   "url": "https://www.jbhifi.com.au/products/lg-55-oled-evo-ai-c6-4k-smart-tv-2026"
+ },
+ "lg-55-qned70b@The Good Guys": {
+  "url": "https://www.thegoodguys.com.au/lg-55-inches-qned70b-ai-mini-led-4k-smart-tv-2026-55qned70bsa"
  },
  "lg-635l-instaview@The Good Guys": {
   "seen": [
@@ -814,6 +841,9 @@
   "seen": null,
   "tried": "2026-11-30"
  },
+ "pixel-buds-pro-2@JB Hi-Fi": {
+  "url": "https://jbhifi.com.au/products/google-pixel-buds-pro-2-hazel"
+ },
  "ps-pulse-explore@Big W": {
   "seen": [
    "(no sitemap match in 0 urls)"
@@ -889,6 +919,9 @@
   "auto": true,
   "checked": "2026-11-29",
   "url": "https://www.jbhifi.com.au/products/samsung-55-s90h-oled-4k-smart-ai-tv-2026"
+ },
+ "samsung-65-frame-ls03h@The Good Guys": {
+  "url": "https://www.thegoodguys.com.au/samsung-65-inches-ls03h-the-frame-qled-4k-smart-tv-2026-qa65ls03hewxxy"
  },
  "samsung-65-qn80h@JB Hi-Fi": {
   "auto": true,
@@ -1037,6 +1070,9 @@
   "seen": null,
   "tried": "2026-11-30"
  },
+ "sony-wh1000xm6@JB Hi-Fi": {
+  "url": "https://www.jbhifi.com.au/products/sony-wh-1000xm6-premium-noise-cancelling-over-ear-headphones-black"
+ },
  "sony-wh1000xm6@Kogan": {
   "seen": null,
   "tried": "2026-11-30"
@@ -1138,6 +1174,9 @@
   "checked": "2026-11-29",
   "url": "https://www.thegoodguys.com.au/tcl-98-inches-p8ls-qd-mini-led-google-tv-with-gemini-2026-98p8ls"
  },
+ "ue-boom-4@JB Hi-Fi": {
+  "url": "https://www.jbhifi.com.au/products/ultimate-ears-boom-4-portable-bluetooth-speaker-black"
+ },
  "ue-everboom@The Good Guys": {
   "auto": true,
   "checked": "2026-11-29",
@@ -1163,44 +1202,5 @@
  "westinghouse-600-oven@Harvey Norman": {
   "seen": null,
   "tried": "2026-11-30"
- },
- "galaxy-s26-256@JB Hi-Fi": {
-  "url": "https://www.jbhifi.com.au/products/samsung-galaxy-s26-5g-256gb-black"
- },
- "galaxy-s25-ultra@JB Hi-Fi": {
-  "url": "https://www.jbhifi.com.au/products/samsung-galaxy-s25-ultra-256gb-titanium-black"
- },
- "galaxy-watch9-40@JB Hi-Fi": {
-  "url": "https://jbhifi.com.au/products/samsung-galaxy-watch9-40mm-graphite"
- },
- "galaxy-watch-ultra2@JB Hi-Fi": {
-  "url": "https://jbhifi.com.au/products/samsung-galaxy-watch-ultra2-47mm-titanium-grey-marine-black"
- },
- "pixel-buds-pro-2@JB Hi-Fi": {
-  "url": "https://jbhifi.com.au/products/google-pixel-buds-pro-2-hazel"
- },
- "galaxy-buds4@JB Hi-Fi": {
-  "url": "https://www.jbhifi.com.au/products/samsung-galaxy-buds4-black"
- },
- "sony-wh1000xm6@JB Hi-Fi": {
-  "url": "https://www.jbhifi.com.au/products/sony-wh-1000xm6-premium-noise-cancelling-over-ear-headphones-black"
- },
- "ue-boom-4@JB Hi-Fi": {
-  "url": "https://www.jbhifi.com.au/products/ultimate-ears-boom-4-portable-bluetooth-speaker-black"
- },
- "fire-tv-stick-4k-select@JB Hi-Fi": {
-  "url": "https://www.jbhifi.com.au/products/amazon-fire-tv-stick-4k-select-2025"
- },
- "galaxy-watch9-40@The Good Guys": {
-  "url": "https://www.thegoodguys.com.au/samsung-galaxy-watch-9-bt-cream-40mm-sm-l340nzeaxsa"
- },
- "samsung-65-frame-ls03h@The Good Guys": {
-  "url": "https://www.thegoodguys.com.au/samsung-65-inches-ls03h-the-frame-qled-4k-smart-tv-2026-qa65ls03hewxxy"
- },
- "lg-55-b6@The Good Guys": {
-  "url": "https://www.thegoodguys.com.au/lg-55-oled-tv-b6-4k-ai-2026-oled55b6psa"
- },
- "lg-55-qned70b@The Good Guys": {
-  "url": "https://www.thegoodguys.com.au/lg-55-inches-qned70b-ai-mini-led-4k-smart-tv-2026-55qned70bsa"
  }
 }

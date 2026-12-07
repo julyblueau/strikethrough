@@ -691,5 +691,12 @@
   "change": "down",
   "from": 2995.0,
   "to": 2741.0
+ },
+ {
+  "date": "2026-12-07",
+  "deal": "lg-65-c6@The Good Guys",
+  "change": "up",
+  "from": 2741.0,
+  "to": 2995.0
  }
 ]
