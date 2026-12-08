@@ -698,5 +698,20 @@
   "change": "up",
   "from": 2741.0,
   "to": 2995.0
+ },
+ {
+  "date": "2026-12-08",
+  "deal": "lg-65-c6@The Good Guys",
+  "change": "down",
+  "from": 2995.0,
+  "to": 2741.0
+ },
+ {
+  "date": "2026-12-08",
+  "deal": "sony-wh1000xm6@JB Hi-Fi",
+  "change": "ended",
+  "from": 419.0,
+  "to": 498.0,
+  "why": "back to was-price"
  }
 ]
