@@ -1,7 +1,638 @@
 {
- "fetched": "2026-12-08T02:20:32Z",
+ "fetched": "2026-12-08T15:42:51Z",
  "source": "OzBargain deals RSS",
  "items": [
+  {
+   "node": "988030",
+   "title": "Reolink 4x Argus 3 Pro Camera + Doorbell and Chime with Base $599.99 @ Costco Wholesale [Membership Required]",
+   "link": "https://www.ozbargain.com.au/node/988030",
+   "url": "https://www.costco.com.au/Electronics/Home-Safety-Security/Home-Security-Systems/Reolink-4x-Argus-3-Pro-Camera-Doorbell-And-Chime-With-HoBase-BWS-5MC41DBB/p/231634",
+   "votes": 1,
+   "votes_neg": 0,
+   "comments": 0,
+   "expiry": "2026-12-13T00:00:00+11:00",
+   "categories": [
+    "Electrical & Electronics",
+    "Doorbell",
+    "Security Camera"
+   ],
+   "posted": "2026-12-08T15:19:06Z"
+  },
+  {
+   "node": "988028",
+   "title": "Anker Nano 30W USB C Portable Gan Charger $16.98 (RRP $19.98) + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
+   "link": "https://www.ozbargain.com.au/node/988028",
+   "url": "https://www.amazon.com.au/dp/B0BYRYDLC3",
+   "votes": 1,
+   "votes_neg": 0,
+   "comments": 2,
+   "expiry": "2026-12-23T23:59:00+11:00",
+   "categories": [
+    "Electrical & Electronics",
+    "30W",
+    "Anker",
+    "GaN Charger",
+    "Nano"
+   ],
+   "posted": "2026-12-08T14:54:45Z"
+  },
+  {
+   "node": "988027",
+   "title": "[NSW, QLD] Free Rewards for CommBank Yello Customers at JoyTM Pop-Up Locations (CommBank App Required)",
+   "link": "https://www.ozbargain.com.au/node/988027",
+   "url": "https://www.commbank.com.au/commbank-yello/commbank-yello-joy.html",
+   "votes": 2,
+   "votes_neg": 0,
+   "comments": 0,
+   "expiry": "2027-02-01T00:00:00+11:00",
+   "categories": [
+    "Other"
+   ],
+   "posted": "2026-12-08T14:43:50Z"
+  },
+  {
+   "node": "988026",
+   "title": "Apple 2026 11-Inch iPad Air M4 (Wi-Fi, 128GB $988, 256GB $1188, 1TB $2049) Delivered @ Amazon AU",
+   "link": "https://www.ozbargain.com.au/node/988026",
+   "url": "https://www.amazon.com.au/dp/B0GQWJC3K9",
+   "votes": 2,
+   "votes_neg": 0,
+   "comments": 0,
+   "expiry": "2026-12-23T23:59:00+11:00",
+   "categories": [
+    "Electrical & Electronics",
+    "11-inch",
+    "Apple",
+    "iPad Air 13 (2026 M4)",
+    "M4"
+   ],
+   "posted": "2026-12-08T14:33:48Z"
+  },
+  {
+   "node": "988025",
+   "title": "Amazon Gift Cards: 2% Cashback, [Bank] 3% Bonus Cashback, $5 Bonus Amazon GC on $250 Amazon GC Spend (Activation Req) @ ShopBack",
+   "link": "https://www.ozbargain.com.au/node/988025",
+   "url": "https://www.shopback.com.au/ecommerce/skugroup/SBV_AmazonGiftCards2",
+   "votes": 22,
+   "votes_neg": 0,
+   "comments": 2,
+   "expiry": "2026-12-15T23:59:00+11:00",
+   "categories": [
+    "Other",
+    "Amazon",
+    "Amazon Gift Card",
+    "Cashback",
+    "Gift Card"
+   ],
+   "posted": "2026-12-08T13:31:06Z"
+  },
+  {
+   "node": "988023",
+   "title": "[Westpac, StG, BoM, BSA] 4% Bonus Cashback on ShopBack Super Swap Gift Cards (+1.5% Standard Cashback, $20 Cap/Order) @ ShopBack",
+   "link": "https://www.ozbargain.com.au/node/988023",
+   "url": "https://www.shopback.com.au/ecommerce/skugroup/SBV_ShopbackGiftCards",
+   "votes": 20,
+   "votes_neg": 0,
+   "comments": 1,
+   "expiry": "2026-12-09T23:59:00+11:00",
+   "categories": [
+    "Other",
+    "Cashback",
+    "Gift Card",
+    "St.George Lounge",
+    "Westpac Lounge"
+   ],
+   "posted": "2026-12-08T13:04:57Z"
+  },
+  {
+   "node": "988021",
+   "title": "[Perks] LG G6 83 Inch $5,475.20 + Delivery @ JB Hi-Fi",
+   "link": "https://www.ozbargain.com.au/node/988021",
+   "url": "https://www.jbhifi.com.au/products/lg-83-oled-evo-ai-g6-4k-smart-tv-2026",
+   "votes": 9,
+   "votes_neg": 0,
+   "comments": 6,
+   "expiry": "2026-12-10T00:00:00+11:00",
+   "categories": [
+    "Entertainment"
+   ],
+   "posted": "2026-12-08T12:34:28Z"
+  },
+  {
+   "node": "988020",
+   "title": "GL.iNet Flint 4 (GL-BE14000) Tri-Band Wi-Fi 7 Router US$231.32 (~A$352.19), A$328.69 with Afterpay Shipped @ GL-iNet AliExpress",
+   "link": "https://www.ozbargain.com.au/node/988020",
+   "url": "https://www.aliexpress.com/item/1005013324553547.html",
+   "votes": 24,
+   "votes_neg": 0,
+   "comments": 10,
+   "expiry": "2026-12-14T19:59:00+11:00",
+   "categories": [
+    "Computing",
+    "GL.iNet",
+    "GL.iNet GL-BE14000",
+    "Wireless Router"
+   ],
+   "posted": "2026-12-08T12:29:31Z"
+  },
+  {
+   "node": "988018",
+   "title": "LG B6 48\" OLED 4k AI Smart TV $1,030.40 (w/ 20% off Coupon) + Delivery ($0 C&C) @ JB Hi-Fi",
+   "link": "https://www.ozbargain.com.au/node/988018",
+   "url": "https://www.jbhifi.com.au/products/lg-48-oled-ai-b6-4k-smart-tv-2026",
+   "votes": 21,
+   "votes_neg": 0,
+   "comments": 5,
+   "expiry": "2026-12-10T00:00:00+11:00",
+   "categories": [
+    "Electrical & Electronics",
+    "OLED TV"
+   ],
+   "posted": "2026-12-08T12:15:04Z"
+  },
+  {
+   "node": "988014",
+   "title": "DeWalt DCW210N-XJ 18V XR Brushless 125mm Random Orbital Sander (Skin Only) $149 (Was $249) @ Sydney Tools",
+   "link": "https://www.ozbargain.com.au/node/988014",
+   "url": "https://files.ozbargain.com.au/upload/196071/133641/dcw210-sander.jpg",
+   "votes": 9,
+   "votes_neg": 0,
+   "comments": 16,
+   "expiry": "2026-12-26T00:00:00+11:00",
+   "categories": [
+    "Home & Garden",
+    "DeWALT",
+    "DeWalt 18V XR",
+    "DeWALT DCW210N-XJ",
+    "Power Tool"
+   ],
+   "posted": "2026-12-08T12:11:05Z"
+  },
+  {
+   "node": "988013",
+   "title": "Sunbeam Barista Max Coffee Machine | BLACK ONLY… $377.91 (RRP $494) Delivered @ Amazon AU",
+   "link": "https://www.ozbargain.com.au/node/988013",
+   "url": "https://www.amazon.com.au/dp/B088NNSF8P",
+   "votes": 5,
+   "votes_neg": 0,
+   "comments": 0,
+   "expiry": "2026-12-23T23:59:00+11:00",
+   "categories": [
+    "Home & Garden",
+    "Barista",
+    "EM5300K",
+    "Sunbeam"
+   ],
+   "posted": "2026-12-08T12:09:28Z"
+  },
+  {
+   "node": "988007",
+   "title": "[Kogan First] BlueAnt X2i Bluetooth Speaker - Crimson Red $24.99 Delivered @ Kogan",
+   "link": "https://www.ozbargain.com.au/node/988007",
+   "url": "https://www.kogan.com/au/buy/blueant-x2i-bluetooth-speaker-crimson-red-blueant/",
+   "votes": 5,
+   "votes_neg": 0,
+   "comments": 2,
+   "expiry": "",
+   "categories": [
+    "Electrical & Electronics"
+   ],
+   "posted": "2026-12-08T11:24:35Z"
+  },
+  {
+   "node": "988005",
+   "title": "Acrylic Display Case: Graded Slab Case from $18.22, Card Box from $15.46, 30-Grid Tray $31.02 Delivered @ BargainPicks",
+   "link": "https://www.ozbargain.com.au/node/988005",
+   "url": "https://www.bargainpicks.com.au/c/acrylic-display-cases",
+   "votes": 0,
+   "votes_neg": 0,
+   "comments": 0,
+   "expiry": "2027-01-01T00:00:00+11:00",
+   "categories": [
+    "Home & Garden",
+    "Acrylic",
+    "Display Case"
+   ],
+   "posted": "2026-12-08T11:17:33Z"
+  },
+  {
+   "node": "988004",
+   "title": "Aldi Brand 1.25L Soft Drinks $0.99 (Cola, Lemonade, Lemon, Orange, Soda Water, Tonic Water) @ ALDI",
+   "link": "https://www.ozbargain.com.au/node/988004",
+   "url": "https://www.aldi.com.au/products/drinks/soft-drinks/k/1111111207?sort=price_asc",
+   "votes": 10,
+   "votes_neg": 0,
+   "comments": 15,
+   "expiry": "",
+   "categories": [
+    "Groceries",
+    "Cola",
+    "Lemonade",
+    "Soda",
+    "Soft Drink"
+   ],
+   "posted": "2026-12-08T11:15:24Z"
+  },
+  {
+   "node": "988003",
+   "title": "[Perks] Sony Alpha A7 IV Full Frame Camera $2158.20 (and $400 Sony Cashback via Redemption) + $6.99 Shipping ($0 C&C) @ JB Hi-Fi",
+   "link": "https://www.ozbargain.com.au/node/988003",
+   "url": "https://www.jbhifi.com.au/products/sony-alpha-a7-iv-full-frame-mirrorless-camera-4k-video-body-only",
+   "votes": 60,
+   "votes_neg": 0,
+   "comments": 50,
+   "expiry": "2026-12-10T00:00:00+11:00",
+   "categories": [
+    "Electrical & Electronics",
+    "Camera",
+    "Mirrorless Interchangeable Lens Camera",
+    "Sony",
+    "Sony Alpha a7 IV"
+   ],
+   "posted": "2026-12-08T11:07:03Z"
+  },
+  {
+   "node": "988001",
+   "title": "Monarc Summer Delight Caramel 4 Pack 400ml $4.79 @ ALDI",
+   "link": "https://www.ozbargain.com.au/node/988001",
+   "url": "https://www.aldi.com.au/product/monarc-summer-delight-caramel-4-pack-400ml-000000000000716814",
+   "votes": 14,
+   "votes_neg": 0,
+   "comments": 14,
+   "expiry": "2026-12-16T00:00:00+11:00",
+   "categories": [
+    "Groceries",
+    "Ice Cream"
+   ],
+   "posted": "2026-12-08T11:00:13Z"
+  },
+  {
+   "node": "987998",
+   "title": "Matter over Thread Roller Shade Motor - Motor Only US$51.92 + US$3 (~A$83.6) Delivery @ Zemismart",
+   "link": "https://www.ozbargain.com.au/node/987998",
+   "url": "https://www.zemismart.com/products/mt25a?DIST=RURBFFk%3D",
+   "votes": 0,
+   "votes_neg": 0,
+   "comments": 3,
+   "expiry": "",
+   "categories": [
+    "Electrical & Electronics",
+    "Curtain Motor"
+   ],
+   "posted": "2026-12-08T10:22:47Z"
+  },
+  {
+   "node": "987996",
+   "title": "20% off Movies and TV Shows on DVD, Blu-Ray, 4K Blu-Ray + Delivery ($0 C&C/In-Store) @ JB Hi-Fi",
+   "link": "https://www.ozbargain.com.au/node/987996",
+   "url": "https://www.jbhifi.com.au/collections/movies-tv-shows/hot-deals-on-movies-and-tv-shows",
+   "votes": 11,
+   "votes_neg": 0,
+   "comments": 4,
+   "expiry": "2026-12-10T00:00:00+11:00",
+   "categories": [
+    "Entertainment",
+    "4k Ultra HD",
+    "Blu-Ray",
+    "DVD",
+    "Movie"
+   ],
+   "posted": "2026-12-08T10:17:14Z"
+  },
+  {
+   "node": "987995",
+   "title": "Receive 5,000 Reward points (worth €100 / ~$A165) with your next hotel booking @ Accor",
+   "link": "https://www.ozbargain.com.au/node/987995",
+   "url": "https://all.accor.com/a/en/offers/50m-loyalty-reward-points.html",
+   "votes": 65,
+   "votes_neg": 0,
+   "comments": 24,
+   "expiry": "2027-01-21T00:00:00+11:00",
+   "categories": [
+    "Travel"
+   ],
+   "posted": "2026-12-08T10:16:13Z"
+  },
+  {
+   "node": "987992",
+   "title": "Asus ROG Strix 5K XG27JCG Gaming Monitor $1098.29 Delivered @ Amazon UK via AU",
+   "link": "https://www.ozbargain.com.au/node/987992",
+   "url": "https://www.amazon.com.au/dp/B09BNK6C4C?smid=A3JCEYBC5L8UJ8",
+   "votes": 4,
+   "votes_neg": 0,
+   "comments": 5,
+   "expiry": "",
+   "categories": [
+    "Computing",
+    "27inch",
+    "ASUS",
+    "ASUS ROG Strix 5K XG27JCG",
+    "Computer Peripheral"
+   ],
+   "posted": "2026-12-08T10:12:46Z"
+  },
+  {
+   "node": "987991",
+   "title": "[Perks] LG 65\" OLED EVO AI C6 4K Smart TV [2026] $2466.90 + Delivery @ JB Hi-Fi",
+   "link": "https://www.ozbargain.com.au/node/987991",
+   "url": "https://www.jbhifi.com.au/products/lg-65-oled-evo-ai-c6-4k-smart-tv-2026",
+   "votes": 46,
+   "votes_neg": 0,
+   "comments": 14,
+   "expiry": "2026-12-10T00:00:00+11:00",
+   "categories": [
+    "Electrical & Electronics",
+    "65inch",
+    "LG",
+    "LG OLED65C6PSA",
+    "OLED TV"
+   ],
+   "posted": "2026-12-08T10:09:22Z"
+  },
+  {
+   "node": "987990",
+   "title": "[Perks] Roborock Qrevo 2 Breeze Robotic Vacuum $475.20 + Delivery ($0 C&C/In-Store) @ JB Hi-Fi",
+   "link": "https://www.ozbargain.com.au/node/987990",
+   "url": "https://www.jbhifi.com.au/products/roborock-qrevo-2-breeze-robot-vacuum-cleaner",
+   "votes": 49,
+   "votes_neg": 0,
+   "comments": 35,
+   "expiry": "2026-12-10T00:00:00+11:00",
+   "categories": [
+    "Electrical & Electronics",
+    "Roborock",
+    "Roborock Qrevo 2 Breeze",
+    "Robotic Mop",
+    "Robotic Vacuum Cleaner"
+   ],
+   "posted": "2026-12-08T10:08:53Z"
+  },
+  {
+   "node": "987989",
+   "title": "[Perks] TCL 75\" P8LS 4K UHD QD Mini-LED Google TV 2026 $957.60 + Delivery ($0 C&C/In-Store) @ JB Hi-Fi",
+   "link": "https://www.ozbargain.com.au/node/987989",
+   "url": "https://www.jbhifi.com.au/products/tcl-75-p8ls-4k-uhd-qd-mini-led-google-tv-2026",
+   "votes": 16,
+   "votes_neg": 0,
+   "comments": 6,
+   "expiry": "2026-12-10T00:00:00+11:00",
+   "categories": [
+    "Electrical & Electronics",
+    "75inch",
+    "LCD TV",
+    "Mini LED TV",
+    "Smart TV"
+   ],
+   "posted": "2026-12-08T10:04:59Z"
+  },
+  {
+   "node": "987988",
+   "title": "[Perks] 20% off TVs, Kitchen Appliances, Home Security, Vacuums & More (Online Only) / in-Store Wednesday 9/12 @ JB Hi-Fi",
+   "link": "https://www.ozbargain.com.au/node/987988",
+   "url": "https://www.jbhifi.com.au/pages/perks",
+   "votes": 17,
+   "votes_neg": 0,
+   "comments": 13,
+   "expiry": "2026-12-10T00:00:00+11:00",
+   "categories": [
+    "Electrical & Electronics"
+   ],
+   "posted": "2026-12-08T09:54:13Z"
+  },
+  {
+   "node": "987982",
+   "title": "Singapore Airlines Vietnam Return: e.g. Ho Chi Minh City PER $661, DRW $780, SYD $815, MEL $848, ADL $856, BNE $897 & More @ BTF",
+   "link": "https://www.ozbargain.com.au/node/987982",
+   "url": "https://www.beatthatflight.com.au/deals/singapore-airlines-to-vietnam-from-661-return-february-to-november-2027",
+   "votes": 15,
+   "votes_neg": 0,
+   "comments": 3,
+   "expiry": "",
+   "categories": [
+    "Travel",
+    "Airfare",
+    "Asia",
+    "Da Nang",
+    "Hanoi"
+   ],
+   "posted": "2026-12-08T09:16:46Z"
+  },
+  {
+   "node": "987981",
+   "title": "Flashforge AD5X Multi-Colour 3D Printer A$382.99 with Afterpay AU Stock Delivered @ FLASHFORGE 3D Printer Store AliExpress",
+   "link": "https://www.ozbargain.com.au/node/987981",
+   "url": "https://www.aliexpress.com/item/1005010170386394.html",
+   "votes": 23,
+   "votes_neg": 0,
+   "comments": 24,
+   "expiry": "2026-12-14T19:59:00+11:00",
+   "categories": [
+    "Electrical & Electronics",
+    "3D Printer",
+    "Flashforge",
+    "Flashforge Adventurer 5X"
+   ],
+   "posted": "2026-12-08T09:14:12Z"
+  },
+  {
+   "node": "987980",
+   "title": "DeepSeek V4.1 Flash in WorkBuddy International $0 Until 14 Dec 2026 @ WorkBuddy",
+   "link": "https://www.ozbargain.com.au/node/987980",
+   "url": "https://www.tencentcloud.com/act/pro/workbuddy?fromSource=intl.25953895.25953895.25953895&utm_id=intl.25953895.25953895.25953895",
+   "votes": 11,
+   "votes_neg": 0,
+   "comments": 3,
+   "expiry": "2026-12-15T00:00:00+11:00",
+   "categories": [
+    "Computing",
+    "Artificial Intelligence",
+    "WorkBuddy"
+   ],
+   "posted": "2026-12-08T09:13:49Z"
+  },
+  {
+   "node": "987979",
+   "title": "[Android] Softly: Sleep & White Noise Sounds – Lifetime Premium A$0.99 (Was A$16.99) @ Google Play",
+   "link": "https://www.ozbargain.com.au/node/987979",
+   "url": "https://play.google.com/store/apps/details?id=com.anonymous.WhiteNoiseRN",
+   "votes": 2,
+   "votes_neg": 0,
+   "comments": 9,
+   "expiry": "2026-12-17T00:00:00+11:00",
+   "categories": [
+    "Mobile",
+    "Android App"
+   ],
+   "posted": "2026-12-08T09:12:55Z"
+  },
+  {
+   "node": "987977",
+   "title": "Vtoman X7 Jump Starter 4250A with Air Compressor US$51 (~A$77.56) AU Stock Delivered @ Vtoman Global Store AliExpress",
+   "link": "https://www.ozbargain.com.au/node/987977",
+   "url": "https://www.aliexpress.com/item/1005012466713002.html",
+   "votes": 4,
+   "votes_neg": 0,
+   "comments": 2,
+   "expiry": "2026-12-14T19:59:00+11:00",
+   "categories": [
+    "Automotive",
+    "Air Compressor",
+    "Jump Starter"
+   ],
+   "posted": "2026-12-08T09:05:20Z"
+  },
+  {
+   "node": "987976",
+   "title": "10c/L off Fuel via FuelPay (Participating Service Stations Only, App Required) @ Ampol",
+   "link": "https://www.ozbargain.com.au/node/987976",
+   "url": "https://www.ampol.com.au/app/legals",
+   "votes": 4,
+   "votes_neg": 0,
+   "comments": 5,
+   "expiry": "",
+   "categories": [
+    "Automotive",
+    "Fuel"
+   ],
+   "posted": "2026-12-08T09:01:47Z"
+  },
+  {
+   "node": "987971",
+   "title": "M-VAVE SK15 FM-1 Portable Synthesizer - Purple US$49.37 (~A$74.85) Delivered @ HaiDun Music Store AliExpress",
+   "link": "https://www.ozbargain.com.au/node/987971",
+   "url": "https://www.aliexpress.com/item/1005012499001058.html",
+   "votes": 45,
+   "votes_neg": 0,
+   "comments": 14,
+   "expiry": "",
+   "categories": [
+    "Electrical & Electronics",
+    "M-Vave",
+    "Synthesiser"
+   ],
+   "posted": "2026-12-08T08:34:36Z"
+  },
+  {
+   "node": "987968",
+   "title": "NOVOO 140W GaN III USB-C Charger (3x USB-C, 1x USB-A) $58.99 + Delivery ($0 with Prime/ $59 Spend) @ Mbest-AU via Amazon AU",
+   "link": "https://www.ozbargain.com.au/node/987968",
+   "url": "https://www.amazon.com.au/dp/B0H1G2W3N7",
+   "votes": 32,
+   "votes_neg": 0,
+   "comments": 9,
+   "expiry": "",
+   "categories": [
+    "Electrical & Electronics",
+    "GaN Charger",
+    "NOVOO",
+    "NOVOO RG140",
+    "USB Charger"
+   ],
+   "posted": "2026-12-08T08:11:42Z"
+  },
+  {
+   "node": "987963",
+   "title": "30cm Metal Ruler (Stainless Steel) $1 + Delivery ($0 with OnePass/ C&C/ in-Store) @ Target",
+   "link": "https://www.ozbargain.com.au/node/987963",
+   "url": "https://www.target.com.au/p/3-cm-metal-ruler/68743093",
+   "votes": 44,
+   "votes_neg": 0,
+   "comments": 20,
+   "expiry": "",
+   "categories": [
+    "Other",
+    "Metal Ruler",
+    "Ruler",
+    "Stationery"
+   ],
+   "posted": "2026-12-08T07:44:43Z"
+  },
+  {
+   "node": "987956",
+   "title": "[PC, Linux, Steam] Free - To Make a Game @ Steam",
+   "link": "https://www.ozbargain.com.au/node/987956",
+   "url": "https://store.steampowered.com/app/1889000/To_Make_a_Game/",
+   "votes": 77,
+   "votes_neg": 0,
+   "comments": 0,
+   "expiry": "",
+   "categories": [
+    "Gaming",
+    "Linux Game",
+    "PC Game",
+    "Steam Game",
+    "Video Game"
+   ],
+   "posted": "2026-12-08T06:53:39Z"
+  },
+  {
+   "node": "987954",
+   "title": "[PS4 | Xbox One] Tomb Raider: Definitive Survivor Trilogy $6.99 @ PlayStation Store | Microsoft Xbox Store",
+   "link": "https://www.ozbargain.com.au/node/987954",
+   "url": "https://store.playstation.com/en-au/product/EP0082-CUSA27688_00-0299001029018095",
+   "votes": 37,
+   "votes_neg": 0,
+   "comments": 11,
+   "expiry": "2026-12-23T00:00:00+11:00",
+   "categories": [
+    "Gaming",
+    "Downloadable Content",
+    "Downloadable Games",
+    "PS4 Game",
+    "Rise of The Tomb Raider"
+   ],
+   "posted": "2026-12-08T06:44:09Z"
+  },
+  {
+   "node": "987946",
+   "title": "Xiaomi High Speed Hair Dryer $47.50, Water Flosser 2 $29.75, Photo Printer 1S $64.75 + Delivery @ Xiaomi AU",
+   "link": "https://www.ozbargain.com.au/node/987946",
+   "url": "https://www.mi.com/au/event/christmas-gift-guide/",
+   "votes": 41,
+   "votes_neg": 0,
+   "comments": 38,
+   "expiry": "2026-12-24T00:00:00+11:00",
+   "categories": [
+    "Electrical & Electronics",
+    "Hair Dryer",
+    "Photo Printer",
+    "Water Flosser",
+    "Xiaomi"
+   ],
+   "posted": "2026-12-08T05:30:58Z"
+  },
+  {
+   "node": "987938",
+   "title": "8 Pieces Wicked Boneless for $8.95 Pickup @ KFC (Online/App Order Required)",
+   "link": "https://www.ozbargain.com.au/node/987938",
+   "url": "https://files.ozbargain.com.au/upload/173606/133627/screenshot_20261208_135721_facebook.jpg",
+   "votes": 71,
+   "votes_neg": 0,
+   "comments": 29,
+   "expiry": "2026-12-09T22:00:00+11:00",
+   "categories": [
+    "Dining & Takeaway",
+    "Fast Food",
+    "Fried Chicken"
+   ],
+   "posted": "2026-12-08T04:00:27Z"
+  },
+  {
+   "node": "987925",
+   "title": "$30 off Your Next Afterpay \"Pay in 4\" Purchase (Minimum $60 Spend) @ Afterpay",
+   "link": "https://www.ozbargain.com.au/node/987925",
+   "url": "https://www.afterpay.com/en-AU",
+   "votes": 63,
+   "votes_neg": 0,
+   "comments": 21,
+   "expiry": "2026-12-15T00:00:00+11:00",
+   "categories": [
+    "Other",
+    "Afterpay",
+    "Buy Now Pay Later"
+   ],
+   "posted": "2026-12-08T03:34:30Z"
+  },
   {
    "node": "987897",
    "title": "[Refurb] HP Elite Dragonfly Chromebook Intel i7 1265u 4.80GHz 32GB 512GB 13.5\" Touch $804 Shipped @ Australian Computer Traders",
@@ -82,15 +713,16 @@
   },
   {
    "node": "987891",
-   "title": "[Targeted] $10 Bonus Store Credit via Email for Club Members @ BCF",
+   "title": "$10 Bonus Store Credit via Email for Club Members (Activation Required) @ BCF",
    "link": "https://www.ozbargain.com.au/node/987891",
    "url": "https://www.bcf.com.au/",
-   "votes": 7,
+   "votes": 44,
    "votes_neg": 0,
-   "comments": 4,
-   "expiry": "2026-12-17T00:00:00+11:00",
+   "comments": 17,
+   "expiry": "2026-12-11T00:00:00+11:00",
    "categories": [
-    "Sports & Outdoors"
+    "Sports & Outdoors",
+    "Store Credit"
    ],
    "posted": "2026-12-08T01:12:52Z"
   },
@@ -212,13 +844,13 @@
    "title": "$10 off Haul (Min Spend $20) + Delivery ($0 with 3+ Items) @ Amazon Haul",
    "link": "https://www.ozbargain.com.au/node/987882",
    "url": "https://www.amazon.com.au/haul/store",
-   "votes": 35,
+   "votes": 87,
    "votes_neg": 0,
-   "comments": 19,
+   "comments": 33,
    "expiry": "",
    "categories": [
     "Other",
-    "Amazon"
+    "Christmas"
    ],
    "posted": "2026-12-07T23:26:02Z"
   },
@@ -259,7 +891,7 @@
    "title": "Free Shipping on Orders @ YETI",
    "link": "https://www.ozbargain.com.au/node/987878",
    "url": "https://au.yeti.com/pages/shipping-and-returns",
-   "votes": 36,
+   "votes": 55,
    "votes_neg": 0,
    "comments": 9,
    "expiry": "2026-12-10T08:00:00+11:00",
@@ -418,12 +1050,12 @@
   },
   {
    "node": "987864",
-   "title": "Singapore Airlines: Milan, Italy Return PER $1236, DRW $1266, CNS $1269, ADL $1338, SYD $1340, BNE $1340, MEL $1385 @IWTF",
+   "title": "Singapore Airlines: Milan, Italy Return PER $1236, DRW $1266, CNS $1269, ADL $1338, SYD $1340, BNE $1340, MEL $1385 @ IWTF",
    "link": "https://www.ozbargain.com.au/node/987864",
    "url": "https://iwantthatflight.com.au/deal/italy-on-singapore-airlines-from-1505-return?ozb=70",
-   "votes": 48,
+   "votes": 66,
    "votes_neg": 0,
-   "comments": 11,
+   "comments": 18,
    "expiry": "2026-12-23T00:00:00+11:00",
    "categories": [
     "Travel",
@@ -4323,631 +4955,6 @@
     "Video on Demand"
    ],
    "posted": "2026-12-02T10:44:16Z"
-  },
-  {
-   "node": "987057",
-   "title": "Nothing CMF Phone 2 Pro 8/128GB $224 Delivered (New Customer Must Add Plan) @ amaysim",
-   "link": "https://www.ozbargain.com.au/node/987057",
-   "url": "https://www.amaysim.com.au/devices/phones/nothing/nothing-cmf-phone-2-pro/128gb-black",
-   "votes": 54,
-   "votes_neg": 0,
-   "comments": 28,
-   "expiry": "",
-   "categories": [
-    "Mobile",
-    "CMF Phone 2 Pro",
-    "Mobile Phone",
-    "Nothing Technology Ltd",
-    "Android"
-   ],
-   "posted": "2026-12-02T10:21:19Z"
-  },
-  {
-   "node": "987056",
-   "title": "Harman Kardon Aura Studio 5 Wi-Fi, $377.68 (RRP $549.95) Delivered @ Amazon AU",
-   "link": "https://www.ozbargain.com.au/node/987056",
-   "url": "https://www.amazon.com.au/dp/B0H6M1NNT4",
-   "votes": 12,
-   "votes_neg": 0,
-   "comments": 3,
-   "expiry": "",
-   "categories": [
-    "Electrical & Electronics",
-    "Harman Kardon Aura Studio 5 Wi-Fi"
-   ],
-   "posted": "2026-12-02T10:17:14Z"
-  },
-  {
-   "node": "987055",
-   "title": "[PC] Free First Adopter Membership: Lifetime Access to All Features for The First 50 Users @ emailbudAI",
-   "link": "https://www.ozbargain.com.au/node/987055",
-   "url": "https://www.emailbudai.com/",
-   "votes": 3,
-   "votes_neg": 0,
-   "comments": 16,
-   "expiry": "2026-12-03T08:00:00+11:00",
-   "categories": [
-    "Computing",
-    "AI Email Assistant",
-    "Email Summary",
-    "emailbudAI",
-    "Install emailbudAI"
-   ],
-   "posted": "2026-12-02T09:57:30Z"
-  },
-  {
-   "node": "987054",
-   "title": "Free Hungry Jack's Cheeseburger (in-Store or via Drive-Thru) or with $1 Minimum Spend Online(NBL27 Round 11) @ Hungry Jack's App",
-   "link": "https://www.ozbargain.com.au/node/987054",
-   "url": "https://files.ozbargain.com.au/upload/345392/133524/nbl960p.jpg",
-   "votes": 87,
-   "votes_neg": 0,
-   "comments": 6,
-   "expiry": "2026-12-06T23:59:00+11:00",
-   "categories": [
-    "Dining & Takeaway",
-    "Burger",
-    "Cheeseburger"
-   ],
-   "posted": "2026-12-02T09:51:12Z"
-  },
-  {
-   "node": "987050",
-   "title": "KitchenAid KHBV53 Classic Variable Speed Hand Blender (Empire Red) $49 + Delivery ($0 with Prime/ $59 Spend) @ Amazon AU",
-   "link": "https://www.ozbargain.com.au/node/987050",
-   "url": "https://amazon.com.au/dp/B09CSY8PLR",
-   "votes": 46,
-   "votes_neg": 0,
-   "comments": 21,
-   "expiry": "2026-12-02T21:31:00+11:00",
-   "categories": [
-    "Electrical & Electronics",
-    "KitchenAid",
-    "KitchenAid KHBV53",
-    "Stick Mixer"
-   ],
-   "posted": "2026-12-02T09:36:16Z"
-  },
-  {
-   "node": "987048",
-   "title": "20% off Dyson eBay (Max $700 Discount): Dyson V8 Cyclone Vacuum Cleaner $212 Delivered (Sold Out) @ Dyson eBay",
-   "link": "https://www.ozbargain.com.au/node/987048",
-   "url": "https://www.ebay.com.au/itm/158065521766",
-   "votes": 96,
-   "votes_neg": 7,
-   "comments": 118,
-   "expiry": "2026-12-17T00:00:00+11:00",
-   "categories": [
-    "Electrical & Electronics",
-    "Cordless",
-    "Cordless Vacuum Cleaner",
-    "Dyson",
-    "Dyson V8 Cyclone"
-   ],
-   "posted": "2026-12-02T09:09:36Z"
-  },
-  {
-   "node": "987046",
-   "title": "15% off Mulberry Silk Scrunchies & Acetate Claw Clips + Free Shipping over $25 @ LUXEDAISY",
-   "link": "https://www.ozbargain.com.au/node/987046",
-   "url": "https://luxedaisy.com.au/",
-   "votes": 2,
-   "votes_neg": 0,
-   "comments": 0,
-   "expiry": "2026-12-10T00:00:00+11:00",
-   "categories": [
-    "Fashion & Apparel",
-    "Claw Clip",
-    "Hair Accessory",
-    "Scrunchie",
-    "Silk"
-   ],
-   "posted": "2026-12-02T08:51:08Z"
-  },
-  {
-   "node": "987045",
-   "title": "$10 off Your Order ($60 Minimum Spend) + $5.99 Delivery @ Milkrun",
-   "link": "https://www.ozbargain.com.au/node/987045",
-   "url": "https://www.milkrun.com/",
-   "votes": 3,
-   "votes_neg": 1,
-   "comments": 2,
-   "expiry": "2027-01-03T00:00:00+11:00",
-   "categories": [
-    "Groceries"
-   ],
-   "posted": "2026-12-02T08:46:45Z"
-  },
-  {
-   "node": "987044",
-   "title": "22 Free Software Gifts Worth $1,029 (1,000 Licences Per Product) @ WinXDVD 2026 Christmas Giveaway",
-   "link": "https://www.ozbargain.com.au/node/987044",
-   "url": "https://www.winxdvd.com/giveaway/advent-calendar.htm?ttref=26xmas-cal-obz-mty",
-   "votes": 2,
-   "votes_neg": 1,
-   "comments": 6,
-   "expiry": "2026-12-29T00:00:00+11:00",
-   "categories": [
-    "Computing",
-    "Christmas",
-    "Christmas Gift",
-    "Gift",
-    "Software"
-   ],
-   "posted": "2026-12-02T08:37:47Z"
-  },
-  {
-   "node": "987043",
-   "title": "Costway 3-Piece Reading Pillow Set Extra Large Lap Desk with Coaster $49.95 + Delivery ($0 to Most Areas) @ Costway",
-   "link": "https://www.ozbargain.com.au/node/987043",
-   "url": "https://au.costway.com/3-piece-reading-pillow-set-extra-large-lap-desk-with-coaster.html",
-   "votes": 0,
-   "votes_neg": 0,
-   "comments": 5,
-   "expiry": "2026-12-17T00:00:00+11:00",
-   "categories": [
-    "Home & Garden",
-    "Bedroom Furniture",
-    "Reading Pillow"
-   ],
-   "posted": "2026-12-02T08:28:23Z"
-  },
-  {
-   "node": "987041",
-   "title": "[PC, VR, Steam] Free - STARVAULT VR @ Steam",
-   "link": "https://www.ozbargain.com.au/node/987041",
-   "url": "https://store.steampowered.com/app/4020320/STARVAULT_VR/",
-   "votes": 85,
-   "votes_neg": 0,
-   "comments": 2,
-   "expiry": "",
-   "categories": [
-    "Gaming",
-    "PC Game",
-    "Steam Game",
-    "Video Game",
-    "VR Game"
-   ],
-   "posted": "2026-12-02T08:07:48Z"
-  },
-  {
-   "node": "987036",
-   "title": "OnePlus Buds 4 Wireless ANC Earphones - Green US$60.03 (~A$90.97) AU Stock Delivered @ Lumixar Store AliExpress",
-   "link": "https://www.ozbargain.com.au/node/987036",
-   "url": "https://www.aliexpress.com/item/1005012101497339.html",
-   "votes": 14,
-   "votes_neg": 0,
-   "comments": 7,
-   "expiry": "2026-12-04T19:59:00+11:00",
-   "categories": [
-    "Electrical & Electronics",
-    "Bluetooth Earphones",
-    "Cyber Monday",
-    "Earphones",
-    "OnePlus"
-   ],
-   "posted": "2026-12-02T08:04:46Z"
-  },
-  {
-   "node": "987035",
-   "title": "Anker eufyMake E1 UV Printer Basic Bundle $2,899 ($1,640 Off RRP) Delivered @ eufyMake AU",
-   "link": "https://www.ozbargain.com.au/node/987035",
-   "url": "https://eufymake.io/pvpF88",
-   "votes": 9,
-   "votes_neg": 0,
-   "comments": 0,
-   "expiry": "2026-12-16T00:00:00+11:00",
-   "categories": [
-    "Electrical & Electronics",
-    "3D Printer",
-    "Anker"
-   ],
-   "posted": "2026-12-02T07:53:47Z"
-  },
-  {
-   "node": "987034",
-   "title": "$20 off Your First Order ($60 Minimum Spend, New Customers Only) + $5.99 Delivery @ MILKRUN",
-   "link": "https://www.ozbargain.com.au/node/987034",
-   "url": "https://www.milkrun.com/",
-   "votes": 8,
-   "votes_neg": 0,
-   "comments": 0,
-   "expiry": "2027-02-03T00:00:00+11:00",
-   "categories": [
-    "Groceries"
-   ],
-   "posted": "2026-12-02T07:52:45Z"
-  },
-  {
-   "node": "987033",
-   "title": "Earn 20x Flybuys Points on Apple Gift Cards (Max 5 Cards Per Day, In-Store Only) @ Coles",
-   "link": "https://www.ozbargain.com.au/node/987033",
-   "url": "https://www.coles.com.au/catalogues",
-   "votes": 12,
-   "votes_neg": 0,
-   "comments": 6,
-   "expiry": "2026-12-16T00:00:00+11:00",
-   "categories": [
-    "Electrical & Electronics",
-    "Apple",
-    "Apple Gift Card",
-    "Gift Card",
-    "Reward Points"
-   ],
-   "posted": "2026-12-02T07:52:00Z"
-  },
-  {
-   "node": "987032",
-   "title": "Samsung 77\" OLED S90H 4K Vision AI Smart TV (2026) $3299.40 + $49 Delivery @ Samsung Education Store",
-   "link": "https://www.ozbargain.com.au/node/987032",
-   "url": "https://www.samsung.com/au/multistore/samsung_education_au/pd.QA77S90HAWXXY/",
-   "votes": 22,
-   "votes_neg": 0,
-   "comments": 10,
-   "expiry": "2026-12-03T00:00:00+11:00",
-   "categories": [
-    "Electrical & Electronics",
-    "77inch",
-    "OLED TV",
-    "Samsung",
-    "Samsung QA77S90HAWXXY"
-   ],
-   "posted": "2026-12-02T07:43:30Z"
-  },
-  {
-   "node": "987029",
-   "title": "[NSW] Free Entry to City of Sydney Aquatic & Fitness Centres on Saturday 5th Dec",
-   "link": "https://www.ozbargain.com.au/node/987029",
-   "url": "https://cityofsydneyleisure.com.au/news-and-events/summer-open-day",
-   "votes": 11,
-   "votes_neg": 0,
-   "comments": 5,
-   "expiry": "2026-12-05T20:00:00+11:00",
-   "categories": [
-    "Sports & Outdoors",
-    "Swimming Pool"
-   ],
-   "posted": "2026-12-02T07:21:23Z"
-  },
-  {
-   "node": "987028",
-   "title": "6 Days of Deals for DashPass Members (e.g. Oporto 50% off Chicken Rappa Strip Box) @ DoorDash",
-   "link": "https://www.ozbargain.com.au/node/987028",
-   "url": "https://www.doordash.com/en-AU/home",
-   "votes": 45,
-   "votes_neg": 0,
-   "comments": 19,
-   "expiry": "2026-12-07T00:00:00+11:00",
-   "categories": [
-    "Dining & Takeaway"
-   ],
-   "posted": "2026-12-02T07:18:32Z"
-  },
-  {
-   "node": "987026",
-   "title": "$50 Cash Back for 30 x $3+ Debit Card Purchases @ Westpac",
-   "link": "https://www.ozbargain.com.au/node/987026",
-   "url": "https://www.westpac.com.au/",
-   "votes": 56,
-   "votes_neg": 0,
-   "comments": 44,
-   "expiry": "2027-01-01T00:00:00+11:00",
-   "categories": [
-    "Financial",
-    "Cashback",
-    "Westpac"
-   ],
-   "posted": "2026-12-02T06:36:11Z"
-  },
-  {
-   "node": "987016",
-   "title": "$20 off $100+ Prezzee Groceries or Fuel Swap Gift Cards When Paying with PayPal @ Prezzee",
-   "link": "https://www.ozbargain.com.au/node/987016",
-   "url": "https://prezzee.com.au/en-au/au/store/groceries-au-gift-card/",
-   "votes": 74,
-   "votes_neg": 0,
-   "comments": 24,
-   "expiry": "2026-12-07T00:00:00+11:00",
-   "categories": [
-    "Groceries",
-    "Ampol",
-    "AmpolCash",
-    "Blackhawk Network (Australia)",
-    "Coles"
-   ],
-   "posted": "2026-12-02T05:56:46Z"
-  },
-  {
-   "node": "986997",
-   "title": "Increased Trade-in for Consoles: PS5 Digital $585 Cash / $650 Credit, Xbox Series X 1TB $801/$890, Switch 2 $486/$540 @ EB Games",
-   "link": "https://www.ozbargain.com.au/node/986997",
-   "url": "https://www.ebgames.com.au/christmas-trade-deals",
-   "votes": 88,
-   "votes_neg": 0,
-   "comments": 119,
-   "expiry": "",
-   "categories": [
-    "Gaming",
-    "Christmas",
-    "Game Console",
-    "Store Credit"
-   ],
-   "posted": "2026-12-02T04:25:51Z"
-  },
-  {
-   "node": "986995",
-   "title": "Gaming PC: RX 9070 XT, 7800X3D, 32GB CL30 RAM, 1TB G4 SSD, B850, 750W Gold PSU $3119+ Del ($0 Headset with VIC C&C) @ Evatech",
-   "link": "https://www.ozbargain.com.au/node/986995",
-   "url": "https://evatech.com.au/custom-pc/241824/XMAS600/600/",
-   "votes": 43,
-   "votes_neg": 0,
-   "comments": 28,
-   "expiry": "2027-01-01T00:00:00+11:00",
-   "categories": [
-    "Computing",
-    "Christmas",
-    "Computer",
-    "Desktop Computer"
-   ],
-   "posted": "2026-12-02T04:23:20Z"
-  },
-  {
-   "node": "986983",
-   "title": "Redeem Minimum 2000 Flybuys Points in-Store, Get 2000 Bonus Flybuys Points @ Bunnings Warehouse (Activation Required)",
-   "link": "https://www.ozbargain.com.au/node/986983",
-   "url": "https://files.ozbargain.com.au/upload/558964/133516/img_20261202_135143.jpg",
-   "votes": 38,
-   "votes_neg": 0,
-   "comments": 34,
-   "expiry": "2026-12-09T00:00:00+11:00",
-   "categories": [
-    "Home & Garden",
-    "Reward Points"
-   ],
-   "posted": "2026-12-02T02:58:19Z"
-  },
-  {
-   "node": "986975",
-   "title": "Sony A7c II Mirrorless Camera Body (Black or Silver) $2,099 & Redeem $300 Sony Cashback + $9.90 Delivery ($0 C&C) @ Georges Cam",
-   "link": "https://www.ozbargain.com.au/node/986975",
-   "url": "https://www.georges.com.au/products/sony-a7c-ii-mirrorless-camera-with-bonus-shooting-grip?variant=51596872614055",
-   "votes": 73,
-   "votes_neg": 0,
-   "comments": 99,
-   "expiry": "",
-   "categories": [
-    "Electrical & Electronics",
-    "Camera",
-    "Mirrorless Interchangeable Lens Camera",
-    "Sony",
-    "Sony Alpha A7C II"
-   ],
-   "posted": "2026-12-02T02:03:48Z"
-  },
-  {
-   "node": "986959",
-   "title": "12 Daily Deals Online / [QLD] 24 Daily Deals in-Store (IKEA Family Membership Required) + Delivery ($0 C&C/ in-Store) @ IKEA",
-   "link": "https://www.ozbargain.com.au/node/986959",
-   "url": "https://www.ikea.com/au/en/campaigns/12-days-of-festive-faves-pub80ab9d40/",
-   "votes": 69,
-   "votes_neg": 0,
-   "comments": 50,
-   "expiry": "2026-12-25T00:00:00+11:00",
-   "categories": [
-    "Home & Garden",
-    "Christmas",
-    "Furniture"
-   ],
-   "posted": "2026-12-02T00:21:09Z"
-  },
-  {
-   "node": "986952",
-   "title": "Makita 18V 24mm Brushless Cordless SDS Rotary DHR242Z $279 Delivered @ Power Tool Specialists (Price Beat $251.10 @ Bunnings)",
-   "link": "https://www.ozbargain.com.au/node/986952",
-   "url": "https://powertoolspecialists.com.au/products/18v-brushless-rotary-hammer-li-ion",
-   "votes": 49,
-   "votes_neg": 0,
-   "comments": 49,
-   "expiry": "",
-   "categories": [
-    "Home & Garden",
-    "18V",
-    "Cordless Tool",
-    "Makita",
-    "Makita DHR242Z"
-   ],
-   "posted": "2026-12-01T23:42:10Z"
-  },
-  {
-   "node": "986942",
-   "title": "Apple HomePod mini 2 $218 + Delivery ($0 C&C/In-Store) @ JB Hi-Fi (Price Beat $207.10 @ Officeworks)",
-   "link": "https://www.ozbargain.com.au/node/986942",
-   "url": "https://www.jbhifi.com.au/products/apple-homepod-mini-2-midnight",
-   "votes": 6,
-   "votes_neg": 0,
-   "comments": 1,
-   "expiry": "",
-   "categories": [
-    "Electrical & Electronics",
-    "Apple",
-    "Apple HomePod Mini 2",
-    "Voice Assistant"
-   ],
-   "posted": "2026-12-01T22:25:42Z"
-  },
-  {
-   "node": "986941",
-   "title": "12 Days of Deals [Day 1]: Sony 85\" BRAVIA 3 II 4K Google TV $2,199.99 Delivered (Save $1,300) + More @ Costco [Membership Req]",
-   "link": "https://www.ozbargain.com.au/node/986941",
-   "url": "https://www.costco.com.au/c/FY27P4W2-EC1106-12-Days-of-Deals-Day-1",
-   "votes": 4,
-   "votes_neg": 0,
-   "comments": 4,
-   "expiry": "2026-12-14T00:00:00+11:00",
-   "categories": [
-    "Other"
-   ],
-   "posted": "2026-12-01T22:18:40Z"
-  },
-  {
-   "node": "986940",
-   "title": "Kings 24Ah Lithium Portable Power Pack $129 ($0 C&C) @ 4wd Supa Centre",
-   "link": "https://www.ozbargain.com.au/node/986940",
-   "url": "https://www.4wdsupacentre.com.au/24ah-lithium-portable-power-pack.html?srsltid=AY6E960LU4bDvP_CYKCBqtlXM-TfPu_V196Rz8hJ95uNTS_YOZ8Nztgi",
-   "votes": 3,
-   "votes_neg": 0,
-   "comments": 1,
-   "expiry": "2026-12-03T00:00:00+11:00",
-   "categories": [
-    "Automotive"
-   ],
-   "posted": "2026-12-01T22:14:35Z"
-  },
-  {
-   "node": "986939",
-   "title": "Kangaroo Island - Book Your SeakLink Ferry and The Driver Travels Free",
-   "link": "https://www.ozbargain.com.au/node/986939",
-   "url": "https://www.sealink.com.au/kangaroo-island/special-offers/driveon/",
-   "votes": 2,
-   "votes_neg": 0,
-   "comments": 6,
-   "expiry": "2026-12-14T00:00:00+11:00",
-   "categories": [
-    "Travel"
-   ],
-   "posted": "2026-12-01T22:06:10Z"
-  },
-  {
-   "node": "986936",
-   "title": "Create Account, Provide Credit Card Information & Claim a Free 3D Printer Part (Non Customised) @ Xometry",
-   "link": "https://www.ozbargain.com.au/node/986936",
-   "url": "https://www.xometry.com/holiday-gift/",
-   "votes": 3,
-   "votes_neg": 4,
-   "comments": 11,
-   "expiry": "2027-01-01T00:00:00+11:00",
-   "categories": [
-    "Home & Garden"
-   ],
-   "posted": "2026-12-01T21:06:20Z"
-  },
-  {
-   "node": "986935",
-   "title": "8x 250g Bags Fresh Roasted Specialty Coffee Beans Variety/Holiday Pack $59 + Delivery ($0 with $85 Order) @ Manna Beans",
-   "link": "https://www.ozbargain.com.au/node/986935",
-   "url": "https://mannabeans.com.au/coffeedeal11226/",
-   "votes": 4,
-   "votes_neg": 0,
-   "comments": 8,
-   "expiry": "2026-12-22T00:00:00+11:00",
-   "categories": [
-    "Groceries",
-    "Beans",
-    "Coffee",
-    "Espresso"
-   ],
-   "posted": "2026-12-01T21:00:21Z"
-  },
-  {
-   "node": "986933",
-   "title": "Exploding Kittens Original Edition Card Game $17 + Delivery ($0 with OnePass/C&C/in store) @ Target / Amazon AU (Backorder)",
-   "link": "https://www.ozbargain.com.au/node/986933",
-   "url": "https://www.target.com.au/p/exploding-kittens/61873506",
-   "votes": 46,
-   "votes_neg": 0,
-   "comments": 6,
-   "expiry": "",
-   "categories": [
-    "Gaming",
-    "Board Game",
-    "Card Game",
-    "Exploding Kittens",
-    "Exploding Kittens (Brand)"
-   ],
-   "posted": "2026-12-01T20:27:17Z"
-  },
-  {
-   "node": "986932",
-   "title": "Tostitos Mexican Salsa Chips 165g $2.60 ($2.34 Sub & Save / [Prime] 2 for $4.42) + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
-   "link": "https://www.ozbargain.com.au/node/986932",
-   "url": "https://www.amazon.com.au/dp/B0CKXY3CZ9?smid=ANEGB3WVEVKZB",
-   "votes": 9,
-   "votes_neg": 0,
-   "comments": 3,
-   "expiry": "2026-12-09T00:00:00+11:00",
-   "categories": [
-    "Groceries",
-    "Corn Chips",
-    "Tostitos"
-   ],
-   "posted": "2026-12-01T20:21:23Z"
-  },
-  {
-   "node": "986930",
-   "title": "[PS5] Death Stranding 2: On The Beach $32.98 + Delivery ($0 with Prime/$59 Spend) @ Amazon Germany via AU",
-   "link": "https://www.ozbargain.com.au/node/986930",
-   "url": "https://www.amazon.com.au/dp/B0F1DLJYJ1?smid=A3P6X2GIMA114Z",
-   "votes": 45,
-   "votes_neg": 0,
-   "comments": 11,
-   "expiry": "",
-   "categories": [
-    "Gaming",
-    "Death Stranding 2",
-    "Physical Media (Video Game)",
-    "PS5 Game",
-    "Sony Interactive Entertainment"
-   ],
-   "posted": "2026-12-01T20:17:05Z"
-  },
-  {
-   "node": "986929",
-   "title": "[Cebu Pacific] Sydney to Manila Return from $633 (Nonstop, Carry-on Only) @ Aviasales",
-   "link": "https://www.ozbargain.com.au/node/986929",
-   "url": "https://www.aviasales.com/search/SYD0903MNL23031",
-   "votes": 3,
-   "votes_neg": 0,
-   "comments": 5,
-   "expiry": "",
-   "categories": [
-    "Travel"
-   ],
-   "posted": "2026-12-01T20:06:32Z"
-  },
-  {
-   "node": "986928",
-   "title": "Gooloo GP2000 2000A Portable Jump Starter $55.99 with Code @ Gooloo eBay",
-   "link": "https://www.ozbargain.com.au/node/986928",
-   "url": "https://www.ebay.com.au/itm/336837830084",
-   "votes": 17,
-   "votes_neg": 0,
-   "comments": 13,
-   "expiry": "2026-12-12T00:00:00+11:00",
-   "categories": [
-    "Automotive",
-    "GOOLOO",
-    "GOOLOO GP2000",
-    "Jump Starter"
-   ],
-   "posted": "2026-12-01T20:01:38Z"
-  },
-  {
-   "node": "986927",
-   "title": "Penrite Enviro+ GF-S 5W-30 Engine Oil 5L $49.99 (Member Price) + Delivery ($0 C&C/In-Store) @ Autobarn",
-   "link": "https://www.ozbargain.com.au/node/986927",
-   "url": "https://autobarn.com.au/ab/Autobarn-Category/Shop-our-Full-Range-by-Brand-at-Autobarn/Penrite/Penrite-Enviro%2B-GF-S-5W-30-Full-Synthetic-Engine-Oil-5L/p/OA02392",
-   "votes": 4,
-   "votes_neg": 0,
-   "comments": 3,
-   "expiry": "",
-   "categories": [
-    "Automotive",
-    "5W-30",
-    "Engine Oil",
-    "Penrite",
-    "Penrite Enviro+ GF-S"
-   ],
-   "posted": "2026-12-01T19:56:11Z"
   }
  ]
 }
