@@ -38,6 +38,9 @@
   ],
   "tried": "2026-11-30"
  },
+ "at-lp120xbt@JB Hi-Fi": {
+  "url": "https://jbhifi.com.au/products/audio-technica-lp120xbt-fully-manual-direct-drive-turntable-black"
+ },
  "beats-solo-4@JB Hi-Fi": {
   "auto": true,
   "checked": "2026-11-29",
@@ -292,6 +295,12 @@
   "checked": "2026-11-29",
   "url": "https://www.jbhifi.com.au/products/samsung-galaxy-a37-5g-128gb-awesome-lavender"
  },
+ "galaxy-a57-128@JB Hi-Fi": {
+  "url": "https://jbhifi.com.au/products/samsung-galaxy-a57-5g-128gb-awesome-navy"
+ },
+ "galaxy-a57-128@The Good Guys": {
+  "url": "https://www.thegoodguys.com.au/samsung-galaxy-a57-5g-128gb-navy-11901362222"
+ },
  "galaxy-buds4@JB Hi-Fi": {
   "url": "https://www.jbhifi.com.au/products/samsung-galaxy-buds4-black"
  },
@@ -504,6 +513,12 @@
   ],
   "tried": "2026-11-30"
  },
+ "jbl-flip-7@JB Hi-Fi": {
+  "url": "https://www.jbhifi.com.au/products/jbl-flip-7-portable-waterproof-bluetooth-speaker-black"
+ },
+ "jbl-partybox-otg2-plus@JB Hi-Fi": {
+  "url": "https://www.jbhifi.com.au/products/jbl-partybox-on-the-go-2-plus-with-easysing-ai-karaoke-mics-black"
+ },
  "jlab-jbuds-lux-anc@JB Hi-Fi": {
   "auto": true,
   "checked": "2026-11-29",
@@ -699,6 +714,9 @@
   "checked": "2026-11-29",
   "url": "https://www.thegoodguys.com.au/marley-revolution-turntable-with-speakers-em-jt304-sb"
  },
+ "marshall-kilburn-3@JB Hi-Fi": {
+  "url": "https://www.jbhifi.com.au/products/marshall-kilburn-iii-portable-speaker-black-brass"
+ },
  "meta-quest-s3@JB Hi-Fi": {
   "seen": [
    "(no sitemap match in 108056 urls)"
@@ -844,6 +862,9 @@
  "pixel-buds-pro-2@JB Hi-Fi": {
   "url": "https://jbhifi.com.au/products/google-pixel-buds-pro-2-hazel"
  },
+ "pixel-buds-pro-2@The Good Guys": {
+  "url": "https://www.thegoodguys.com.au/google-pixel-buds-pro-2-olive-ga12449-tw"
+ },
  "ps-pulse-explore@Big W": {
   "seen": [
    "(no sitemap match in 0 urls)"
@@ -969,6 +990,9 @@
   "seen": null,
   "tried": "2026-11-30"
  },
+ "sennheiser-accentum-plus@JB Hi-Fi": {
+  "url": "https://jbhifi.com.au/products/sennheiser-accentum-plus-adaptive-nc-wireless-over-ear-headphones-black"
+ },
  "sennheiser-accentum@Big W": {
   "seen": [
    "(no sitemap match in 0 urls)"
@@ -1016,6 +1040,12 @@
   "auto": true,
   "checked": "2026-11-29",
   "url": "https://www.thegoodguys.com.au/skullcandy-hesh-anc-headphones-253838"
+ },
+ "sonos-ace@JB Hi-Fi": {
+  "url": "https://www.jbhifi.com.au/products/sonos-ace-active-noise-cancelling-over-ear-headphones-black"
+ },
+ "sonos-ace@The Good Guys": {
+  "url": "https://www.thegoodguys.com.au/sonos-ace-noise-cancelling-headphones-aceg1r21blk"
  },
  "sonos-arc-ultra@JB Hi-Fi": {
   "auto": true,
@@ -1202,35 +1232,5 @@
  "westinghouse-600-oven@Harvey Norman": {
   "seen": null,
   "tried": "2026-11-30"
- },
- "sennheiser-accentum-plus@JB Hi-Fi": {
-  "url": "https://jbhifi.com.au/products/sennheiser-accentum-plus-adaptive-nc-wireless-over-ear-headphones-black"
- },
- "sonos-ace@JB Hi-Fi": {
-  "url": "https://www.jbhifi.com.au/products/sonos-ace-active-noise-cancelling-over-ear-headphones-black"
- },
- "sonos-ace@The Good Guys": {
-  "url": "https://www.thegoodguys.com.au/sonos-ace-noise-cancelling-headphones-aceg1r21blk"
- },
- "marshall-kilburn-3@JB Hi-Fi": {
-  "url": "https://www.jbhifi.com.au/products/marshall-kilburn-iii-portable-speaker-black-brass"
- },
- "jbl-flip-7@JB Hi-Fi": {
-  "url": "https://www.jbhifi.com.au/products/jbl-flip-7-portable-waterproof-bluetooth-speaker-black"
- },
- "jbl-partybox-otg2-plus@JB Hi-Fi": {
-  "url": "https://www.jbhifi.com.au/products/jbl-partybox-on-the-go-2-plus-with-easysing-ai-karaoke-mics-black"
- },
- "at-lp120xbt@JB Hi-Fi": {
-  "url": "https://jbhifi.com.au/products/audio-technica-lp120xbt-fully-manual-direct-drive-turntable-black"
- },
- "galaxy-a57-128@JB Hi-Fi": {
-  "url": "https://jbhifi.com.au/products/samsung-galaxy-a57-5g-128gb-awesome-navy"
- },
- "galaxy-a57-128@The Good Guys": {
-  "url": "https://www.thegoodguys.com.au/samsung-galaxy-a57-5g-128gb-navy-11901362222"
- },
- "pixel-buds-pro-2@The Good Guys": {
-  "url": "https://www.thegoodguys.com.au/google-pixel-buds-pro-2-olive-ga12449-tw"
  }
 }

@@ -713,5 +713,43 @@
   "from": 419.0,
   "to": 498.0,
   "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-10",
+  "deal": "ipad-air-m4@JB Hi-Fi",
+  "change": "ended",
+  "from": 999.0,
+  "to": 1249.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-10",
+  "deal": "ipad-air-13-m4@JB Hi-Fi",
+  "change": "ended",
+  "from": 1299.0,
+  "to": 1599.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-10",
+  "deal": "ue-everboom@The Good Guys",
+  "change": "ended",
+  "from": 245.0,
+  "to": 349.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-10",
+  "deal": "hisense-75-q6sau@The Good Guys",
+  "change": "up",
+  "from": 1095.0,
+  "to": 1195.0
+ },
+ {
+  "date": "2026-12-10",
+  "deal": "sonos-ace@The Good Guys",
+  "change": "down",
+  "from": 329.0,
+  "to": 299.0
  }
 ]

@@ -141,9 +141,9 @@
       "date": "2026-11-27"
     },
     "RTL_PAGE": {
-      "name": "Retailer product pages (Strikethrough price tracker, 9 Dec)",
+      "name": "Retailer product pages (Strikethrough price tracker, 10 Dec)",
       "url": "https://strikethrough.com.au/method/",
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     "CROCS_CM": {
       "name": "Crocs AU Cyber Sale (product pages, checked 30 Nov)",
@@ -492,32 +492,6 @@
       "RTL_PAGE"
     ],
     [
-      "ipad-air-m4",
-      "Apple iPad Air 11\" (M4, 128GB)",
-      "Apple",
-      "Tablets & eReaders",
-      "JB Hi-Fi",
-      1249,
-      999,
-      "none",
-      "",
-      "",
-      "RTL_PAGE"
-    ],
-    [
-      "ipad-air-13-m4",
-      "Apple iPad Air 13\" (M4, 128GB)",
-      "Apple",
-      "Tablets & eReaders",
-      "JB Hi-Fi",
-      1599,
-      1299,
-      "none",
-      "",
-      "",
-      "RTL_PAGE"
-    ],
-    [
       "tcl-98-p8ls",
       "TCL 98\" P8LS QD-Mini LED",
       "TCL",
@@ -570,19 +544,6 @@
       "RTL_PAGE"
     ],
     [
-      "ue-everboom",
-      "Ultimate Ears Everboom",
-      "Ultimate Ears",
-      "Headphones & Audio",
-      "The Good Guys",
-      349.95,
-      245,
-      "none",
-      "",
-      "",
-      "RTL_PAGE"
-    ],
-    [
       "breville-pizzaiolo",
       "Breville Smart Oven Pizzaiolo",
       "Breville",
@@ -628,10 +589,10 @@
       "TVs & Home Theatre",
       "The Good Guys",
       1295,
-      1095.0,
+      1195.0,
       "higher_before",
-      945.0,
-      "Was $945 on Black Friday",
+      1095.0,
+      "Was $1,095 on 9 Dec",
       "RTL_PAGE"
     ],
     [
@@ -896,7 +857,7 @@
       "none",
       "",
       "Black",
-      "JB_XMAS_CAT",
+      "RTL_PAGE",
       "https://jbhifi.com.au/products/sennheiser-accentum-plus-adaptive-nc-wireless-over-ear-headphones-black"
     ],
     [
@@ -910,7 +871,7 @@
       "none",
       "",
       "Black",
-      "RTL_1012",
+      "RTL_PAGE",
       "https://www.jbhifi.com.au/products/sonos-ace-active-noise-cancelling-over-ear-headphones-black"
     ],
     [
@@ -920,11 +881,11 @@
       "Headphones & Audio",
       "The Good Guys",
       399,
-      329,
+      299.0,
       "none",
       "",
       "Black; deal ends 4 Jan",
-      "RTL_1012",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/sonos-ace-noise-cancelling-headphones-aceg1r21blk"
     ],
     [
@@ -938,7 +899,7 @@
       "none",
       "",
       "Black & Brass",
-      "RTL_1012",
+      "RTL_PAGE",
       "https://www.jbhifi.com.au/products/marshall-kilburn-iii-portable-speaker-black-brass"
     ],
     [
@@ -952,7 +913,7 @@
       "none",
       "",
       "Black; deal runs to 30 Dec",
-      "JB_XMAS_CAT",
+      "RTL_PAGE",
       "https://www.jbhifi.com.au/products/jbl-flip-7-portable-waterproof-bluetooth-speaker-black"
     ],
     [
@@ -966,7 +927,7 @@
       "none",
       "",
       "Black, with EasySing mics; deal runs to 30 Dec",
-      "JB_XMAS_CAT",
+      "RTL_PAGE",
       "https://www.jbhifi.com.au/products/jbl-partybox-on-the-go-2-plus-with-easysing-ai-karaoke-mics-black"
     ],
     [
@@ -980,7 +941,7 @@
       "none",
       "",
       "Black",
-      "JB_XMAS_CAT",
+      "RTL_PAGE",
       "https://jbhifi.com.au/products/audio-technica-lp120xbt-fully-manual-direct-drive-turntable-black"
     ],
     [
@@ -994,7 +955,7 @@
       "none",
       "",
       "Awesome Navy",
-      "JB_XMAS_CAT",
+      "RTL_PAGE",
       "https://jbhifi.com.au/products/samsung-galaxy-a57-5g-128gb-awesome-navy"
     ],
     [
@@ -1008,7 +969,7 @@
       "none",
       "",
       "Awesome Navy; deal ends 1 Jan",
-      "RTL_1012",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/samsung-galaxy-a57-5g-128gb-navy-11901362222"
     ],
     [
@@ -1022,7 +983,7 @@
       "none",
       "",
       "Olive; deal ends 24 Dec",
-      "RTL_1012",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/google-pixel-buds-pro-2-olive-ga12449-tw"
     ]
   ],
