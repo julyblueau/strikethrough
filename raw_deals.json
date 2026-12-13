@@ -174,6 +174,11 @@
       "name": "Retailer product pages (checked 10 Dec)",
       "url": "https://strikethrough.com.au/method/",
       "date": "2026-12-10"
+    },
+    "RTL_1412": {
+      "name": "Retailer product and deal pages (checked 14 Dec)",
+      "url": "https://strikethrough.com.au/method/",
+      "date": "2026-12-14"
     }
   },
   "house_brands": {
@@ -985,6 +990,174 @@
       "Olive; deal ends 24 Dec",
       "RTL_PAGE",
       "https://www.thegoodguys.com.au/google-pixel-buds-pro-2-olive-ga12449-tw"
+    ],
+    [
+      "lg-65-qned90b",
+      "LG 65\" QNED90B Mini LED TV",
+      "LG",
+      "TVs & Home Theatre",
+      "The Good Guys",
+      2195,
+      1671,
+      "none",
+      "",
+      "Deal ends 16 Dec",
+      "RTL_1412",
+      "https://www.thegoodguys.com.au/lg-65-inches-qned90b-evo-ai-mini-led-4k-smart-tv-2026-65qned90bsa"
+    ],
+    [
+      "lg-65-qned90b",
+      "LG 65\" QNED90B Mini LED TV",
+      "LG",
+      "TVs & Home Theatre",
+      "JB Hi-Fi",
+      2195,
+      1671,
+      "none",
+      "",
+      "",
+      "RTL_1412",
+      "https://www.jbhifi.com.au/products/lg-65-qned90b-evo-ai-mini-led-4k-smart-tv-2026"
+    ],
+    [
+      "lg-55-b6",
+      "LG 55\" B6 OLED",
+      "LG",
+      "TVs & Home Theatre",
+      "JB Hi-Fi",
+      2495,
+      1895,
+      "none",
+      "",
+      "",
+      "RTL_1412",
+      "https://www.jbhifi.com.au/products/lg-55-oled-ai-b6-4k-smart-tv-2026"
+    ],
+    [
+      "lg-83-c6",
+      "LG 83\" C6 OLED",
+      "LG",
+      "TVs & Home Theatre",
+      "The Good Guys",
+      7495,
+      5977,
+      "none",
+      "",
+      "",
+      "RTL_1412",
+      "https://www.thegoodguys.com.au/lg-83-inches-oled-evo-ai-c6-4k-smart-tv-2026-oled83c6psa"
+    ],
+    [
+      "samsung-75-frame-ls03h",
+      "Samsung 75\" The Frame LS03H QLED (2026)",
+      "Samsung",
+      "TVs & Home Theatre",
+      "The Good Guys",
+      2995,
+      2295,
+      "none",
+      "",
+      "",
+      "RTL_1412",
+      "https://www.thegoodguys.com.au/samsung-75-inches-ls03h-the-frame-qled-4k-smart-tv-2026-qa75ls03hewxxy"
+    ],
+    [
+      "samsung-75-frame-ls03h",
+      "Samsung 75\" The Frame LS03H QLED (2026)",
+      "Samsung",
+      "TVs & Home Theatre",
+      "JB Hi-Fi",
+      2477,
+      2295,
+      "none",
+      "",
+      "JB Hi-Fi lists a was-price of $2,477; The Good Guys lists $2,995",
+      "RTL_1412",
+      "https://www.jbhifi.com.au/products/samsung-75-the-frame-qled-4k-smart-tv-2026"
+    ],
+    [
+      "lg-stanbyme-2",
+      "LG StanbyME 2 27\" Portable Touchscreen TV",
+      "LG",
+      "TVs & Home Theatre",
+      "The Good Guys",
+      2195,
+      1644,
+      "none",
+      "",
+      "",
+      "RTL_1412",
+      "https://www.thegoodguys.com.au/lg-27-inches-stanbyme-2-portable-smart-touch-screen-tv-27lx6tdga"
+    ],
+    [
+      "galaxy-ring",
+      "Samsung Galaxy Ring",
+      "Samsung",
+      "Phones & Wearables",
+      "JB Hi-Fi",
+      699,
+      299,
+      "none",
+      "",
+      "Titanium Black (price checked on size 8)",
+      "RTL_1412",
+      "https://www.jbhifi.com.au/products/samsung-galaxy-ring-size-8-titanium-black"
+    ],
+    [
+      "galaxy-a57-256",
+      "Samsung Galaxy A57 5G (256GB)",
+      "Samsung",
+      "Phones & Wearables",
+      "The Good Guys",
+      949,
+      799,
+      "none",
+      "",
+      "Awesome Lilac",
+      "RTL_1412",
+      "https://www.thegoodguys.com.au/samsung-galaxy-a57-5g-256gb-awesome-lilac-11901362223"
+    ],
+    [
+      "galaxy-fit3",
+      "Samsung Galaxy Fit3 Fitness Band",
+      "Samsung",
+      "Phones & Wearables",
+      "The Good Guys",
+      149,
+      99,
+      "none",
+      "",
+      "Grey",
+      "RTL_1412",
+      "https://www.thegoodguys.com.au/samsung-galaxy-fit3-watch-grey-bt-sm-r390nzaaxsa"
+    ],
+    [
+      "galaxy-tab-s10-fe",
+      "Samsung Galaxy Tab S10 FE (128GB, Wi-Fi)",
+      "Samsung",
+      "Tablets & eReaders",
+      "The Good Guys",
+      849,
+      649,
+      "none",
+      "",
+      "Grey, 8GB RAM",
+      "RTL_1412",
+      "https://www.thegoodguys.com.au/samsung-tab-s10-fe-wi-fi-8gb-128gb-grey-sm-x520nzaaxsa"
+    ],
+    [
+      "tapo-c500",
+      "TP-Link Tapo C500 Outdoor Pan/Tilt Camera",
+      "TP-Link",
+      "Smart Home",
+      "The Good Guys",
+      89,
+      65,
+      "none",
+      "",
+      "",
+      "RTL_1412",
+      "https://www.thegoodguys.com.au/tp-link-outdoor-hd-pantilt-security-wi-fi-camera-tapo-c500"
     ]
   ],
   "community": {
@@ -1155,6 +1328,12 @@
       "url": "https://www.ozbargain.com.au/node/986222",
       "posted": "2026-11-28",
       "checked": "2026-11-29"
+    },
+    "galaxy-ring|JB Hi-Fi": {
+      "votes": 160,
+      "url": "https://www.ozbargain.com.au/node/988267",
+      "posted": "2026-12-10",
+      "checked": "2026-12-14"
     }
   }
 }
