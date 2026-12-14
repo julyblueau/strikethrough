@@ -301,8 +301,17 @@
  "galaxy-a57-128@The Good Guys": {
   "url": "https://www.thegoodguys.com.au/samsung-galaxy-a57-5g-128gb-navy-11901362222"
  },
+ "galaxy-a57-256@The Good Guys": {
+  "url": "https://www.thegoodguys.com.au/samsung-galaxy-a57-5g-256gb-awesome-lilac-11901362223"
+ },
  "galaxy-buds4@JB Hi-Fi": {
   "url": "https://www.jbhifi.com.au/products/samsung-galaxy-buds4-black"
+ },
+ "galaxy-fit3@The Good Guys": {
+  "url": "https://www.thegoodguys.com.au/samsung-galaxy-fit3-watch-grey-bt-sm-r390nzaaxsa"
+ },
+ "galaxy-ring@JB Hi-Fi": {
+  "url": "https://www.jbhifi.com.au/products/samsung-galaxy-ring-size-8-titanium-black"
  },
  "galaxy-s25-fe-128@Harvey Norman": {
   "seen": null,
@@ -358,6 +367,9 @@
  "galaxy-tab-a11-plus@Samsung AU": {
   "seen": null,
   "tried": "2026-11-30"
+ },
+ "galaxy-tab-s10-fe@The Good Guys": {
+  "url": "https://www.thegoodguys.com.au/samsung-tab-s10-fe-wi-fi-8gb-128gb-grey-sm-x520nzaaxsa"
  },
  "galaxy-watch-ultra2@JB Hi-Fi": {
   "url": "https://jbhifi.com.au/products/samsung-galaxy-watch-ultra2-47mm-titanium-grey-marine-black"
@@ -642,6 +654,9 @@
   "checked": "2026-11-29",
   "url": "https://www.jbhifi.com.au/products/lg-48-oled-ai-b6-4k-smart-tv-2026"
  },
+ "lg-55-b6@JB Hi-Fi": {
+  "url": "https://www.jbhifi.com.au/products/lg-55-oled-ai-b6-4k-smart-tv-2026"
+ },
  "lg-55-b6@The Good Guys": {
   "url": "https://www.thegoodguys.com.au/lg-55-oled-tv-b6-4k-ai-2026-oled55b6psa"
  },
@@ -695,6 +710,12 @@
   ],
   "tried": "2026-11-30"
  },
+ "lg-65-qned90b@JB Hi-Fi": {
+  "url": "https://www.jbhifi.com.au/products/lg-65-qned90b-evo-ai-mini-led-4k-smart-tv-2026"
+ },
+ "lg-65-qned90b@The Good Guys": {
+  "url": "https://www.thegoodguys.com.au/lg-65-inches-qned90b-evo-ai-mini-led-4k-smart-tv-2026-65qned90bsa"
+ },
  "lg-75-qned86b@Harvey Norman": {
   "seen": null,
   "tried": "2026-11-30"
@@ -703,6 +724,12 @@
   "auto": true,
   "checked": "2026-11-29",
   "url": "https://www.jbhifi.com.au/products/lg-77-oled-evo-ai-c6-4k-smart-tv-2026"
+ },
+ "lg-83-c6@The Good Guys": {
+  "url": "https://www.thegoodguys.com.au/lg-83-inches-oled-evo-ai-c6-4k-smart-tv-2026-oled83c6psa"
+ },
+ "lg-stanbyme-2@The Good Guys": {
+  "url": "https://www.thegoodguys.com.au/lg-27-inches-stanbyme-2-portable-smart-touch-screen-tv-27lx6tdga"
  },
  "logitech-g305@JB Hi-Fi": {
   "auto": true,
@@ -949,6 +976,12 @@
   "checked": "2026-11-29",
   "url": "https://www.jbhifi.com.au/products/samsung-65-qn80h-neo-qled-4k-mini-led-smart-ai-tv-2026"
  },
+ "samsung-75-frame-ls03h@JB Hi-Fi": {
+  "url": "https://www.jbhifi.com.au/products/samsung-75-the-frame-qled-4k-smart-tv-2026"
+ },
+ "samsung-75-frame-ls03h@The Good Guys": {
+  "url": "https://www.thegoodguys.com.au/samsung-75-inches-ls03h-the-frame-qled-4k-smart-tv-2026-qa75ls03hewxxy"
+ },
  "samsung-75-qn80h@JB Hi-Fi": {
   "auto": true,
   "checked": "2026-11-29",
@@ -1164,6 +1197,9 @@
   "checked": "2026-11-29",
   "url": "https://www.jbhifi.com.au/products/tp-link-tapo-2k-3mp-smart-wire-free-security-system-4-pack"
  },
+ "tapo-c500@The Good Guys": {
+  "url": "https://www.thegoodguys.com.au/tp-link-outdoor-hd-pantilt-security-wi-fi-camera-tapo-c500"
+ },
  "tcl-65-c7l@JB Hi-Fi": {
   "auto": true,
   "checked": "2026-11-29",
@@ -1232,41 +1268,5 @@
  "westinghouse-600-oven@Harvey Norman": {
   "seen": null,
   "tried": "2026-11-30"
- },
- "lg-65-qned90b@The Good Guys": {
-  "url": "https://www.thegoodguys.com.au/lg-65-inches-qned90b-evo-ai-mini-led-4k-smart-tv-2026-65qned90bsa"
- },
- "lg-65-qned90b@JB Hi-Fi": {
-  "url": "https://www.jbhifi.com.au/products/lg-65-qned90b-evo-ai-mini-led-4k-smart-tv-2026"
- },
- "lg-55-b6@JB Hi-Fi": {
-  "url": "https://www.jbhifi.com.au/products/lg-55-oled-ai-b6-4k-smart-tv-2026"
- },
- "lg-83-c6@The Good Guys": {
-  "url": "https://www.thegoodguys.com.au/lg-83-inches-oled-evo-ai-c6-4k-smart-tv-2026-oled83c6psa"
- },
- "samsung-75-frame-ls03h@The Good Guys": {
-  "url": "https://www.thegoodguys.com.au/samsung-75-inches-ls03h-the-frame-qled-4k-smart-tv-2026-qa75ls03hewxxy"
- },
- "samsung-75-frame-ls03h@JB Hi-Fi": {
-  "url": "https://www.jbhifi.com.au/products/samsung-75-the-frame-qled-4k-smart-tv-2026"
- },
- "lg-stanbyme-2@The Good Guys": {
-  "url": "https://www.thegoodguys.com.au/lg-27-inches-stanbyme-2-portable-smart-touch-screen-tv-27lx6tdga"
- },
- "galaxy-ring@JB Hi-Fi": {
-  "url": "https://www.jbhifi.com.au/products/samsung-galaxy-ring-size-8-titanium-black"
- },
- "galaxy-a57-256@The Good Guys": {
-  "url": "https://www.thegoodguys.com.au/samsung-galaxy-a57-5g-256gb-awesome-lilac-11901362223"
- },
- "galaxy-fit3@The Good Guys": {
-  "url": "https://www.thegoodguys.com.au/samsung-galaxy-fit3-watch-grey-bt-sm-r390nzaaxsa"
- },
- "galaxy-tab-s10-fe@The Good Guys": {
-  "url": "https://www.thegoodguys.com.au/samsung-tab-s10-fe-wi-fi-8gb-128gb-grey-sm-x520nzaaxsa"
- },
- "tapo-c500@The Good Guys": {
-  "url": "https://www.thegoodguys.com.au/tp-link-outdoor-hd-pantilt-security-wi-fi-camera-tapo-c500"
  }
 }

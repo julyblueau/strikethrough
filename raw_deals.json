@@ -141,9 +141,9 @@
       "date": "2026-11-27"
     },
     "RTL_PAGE": {
-      "name": "Retailer product pages (Strikethrough price tracker, 13 Dec)",
+      "name": "Retailer product pages (Strikethrough price tracker, 14 Dec)",
       "url": "https://strikethrough.com.au/method/",
-      "date": "2026-12-13"
+      "date": "2026-12-14"
     },
     "CROCS_CM": {
       "name": "Crocs AU Cyber Sale (product pages, checked 30 Nov)",
@@ -648,7 +648,7 @@
       "Coffee Machines",
       "The Good Guys",
       798,
-      698,
+      688.0,
       "none",
       "",
       "Brushed Stainless Steel; deal ends 13 Dec",
@@ -1002,7 +1002,7 @@
       "none",
       "",
       "Deal ends 16 Dec",
-      "RTL_1412",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/lg-65-inches-qned90b-evo-ai-mini-led-4k-smart-tv-2026-65qned90bsa"
     ],
     [
@@ -1016,7 +1016,7 @@
       "none",
       "",
       "",
-      "RTL_1412",
+      "RTL_PAGE",
       "https://www.jbhifi.com.au/products/lg-65-qned90b-evo-ai-mini-led-4k-smart-tv-2026"
     ],
     [
@@ -1030,7 +1030,7 @@
       "none",
       "",
       "",
-      "RTL_1412",
+      "RTL_PAGE",
       "https://www.jbhifi.com.au/products/lg-55-oled-ai-b6-4k-smart-tv-2026"
     ],
     [
@@ -1044,7 +1044,7 @@
       "none",
       "",
       "",
-      "RTL_1412",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/lg-83-inches-oled-evo-ai-c6-4k-smart-tv-2026-oled83c6psa"
     ],
     [
@@ -1058,7 +1058,7 @@
       "none",
       "",
       "",
-      "RTL_1412",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/samsung-75-inches-ls03h-the-frame-qled-4k-smart-tv-2026-qa75ls03hewxxy"
     ],
     [
@@ -1072,7 +1072,7 @@
       "none",
       "",
       "JB Hi-Fi lists a was-price of $2,477; The Good Guys lists $2,995",
-      "RTL_1412",
+      "RTL_PAGE",
       "https://www.jbhifi.com.au/products/samsung-75-the-frame-qled-4k-smart-tv-2026"
     ],
     [
@@ -1086,7 +1086,7 @@
       "none",
       "",
       "",
-      "RTL_1412",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/lg-27-inches-stanbyme-2-portable-smart-touch-screen-tv-27lx6tdga"
     ],
     [
@@ -1114,7 +1114,7 @@
       "none",
       "",
       "Awesome Lilac",
-      "RTL_1412",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/samsung-galaxy-a57-5g-256gb-awesome-lilac-11901362223"
     ],
     [
@@ -1128,7 +1128,7 @@
       "none",
       "",
       "Grey",
-      "RTL_1412",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/samsung-galaxy-fit3-watch-grey-bt-sm-r390nzaaxsa"
     ],
     [
@@ -1142,7 +1142,7 @@
       "none",
       "",
       "Grey, 8GB RAM",
-      "RTL_1412",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/samsung-tab-s10-fe-wi-fi-8gb-128gb-grey-sm-x520nzaaxsa"
     ],
     [
@@ -1156,7 +1156,7 @@
       "none",
       "",
       "",
-      "RTL_1412",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/tp-link-outdoor-hd-pantilt-security-wi-fi-camera-tapo-c500"
     ]
   ],
