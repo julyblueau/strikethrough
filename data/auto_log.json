@@ -765,5 +765,13 @@
   "change": "down",
   "from": 698.0,
   "to": 688.0
+ },
+ {
+  "date": "2026-12-16",
+  "deal": "switch-2-mkw-bundle@JB Hi-Fi",
+  "change": "ended",
+  "from": 699.0,
+  "to": 839.0,
+  "why": "back to was-price"
  }
 ]
