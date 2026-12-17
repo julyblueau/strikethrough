@@ -989,5 +989,11 @@
   "from": 668.0,
   "to": 1099.0,
   "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-18",
+  "deal": "galaxy-ring@JB Hi-Fi",
+  "change": "retired",
+  "why": "not re-checked since 2026-12-14"
  }
 ]
