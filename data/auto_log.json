@@ -995,5 +995,12 @@
   "deal": "galaxy-ring@JB Hi-Fi",
   "change": "retired",
   "why": "not re-checked since 2026-12-14"
+ },
+ {
+  "date": "2026-12-19",
+  "deal": "galaxy-a57-128@JB Hi-Fi",
+  "change": "down",
+  "from": 699.0,
+  "to": 587.0
  }
 ]
