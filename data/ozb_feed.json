@@ -1,13 +1,93 @@
 {
- "fetched": "2026-12-19T19:53:41Z",
+ "fetched": "2026-12-19T23:12:22Z",
  "source": "OzBargain deals RSS",
  "items": [
+  {
+   "node": "989703",
+   "title": "Bulknews EU Usenet blocks 6TB ~$24.77 12TB ~$49.53",
+   "link": "https://www.ozbargain.com.au/node/989703",
+   "url": "https://www.bulknews.eu/usenet-plans/",
+   "votes": 1,
+   "votes_neg": 0,
+   "comments": 0,
+   "expiry": "2026-12-27T00:00:00+11:00",
+   "categories": [
+    "Computing"
+   ],
+   "posted": "2026-12-19T23:10:09Z"
+  },
+  {
+   "node": "989702",
+   "title": "Dyson Airwrap Origin 647669-01 (Prussian Blue/Rich Copper) $349.98 Delivered (Save $250, Membership Req) @ Costco AU",
+   "link": "https://www.ozbargain.com.au/node/989702",
+   "url": "https://www.costco.com.au/p/293964",
+   "votes": 1,
+   "votes_neg": 0,
+   "comments": 0,
+   "expiry": "2027-01-07T00:00:00+11:00",
+   "categories": [
+    "Electrical & Electronics",
+    "Dyson",
+    "Dyson Airwrap",
+    "Hair Styler",
+    "membership required"
+   ],
+   "posted": "2026-12-19T23:08:07Z"
+  },
+  {
+   "node": "989699",
+   "title": "Member: Tropical Pink and Wild Rose YETI at 20% Off (e.g. 20oz Tumbler $36.00 (Was $45.00) + Delivery / $100+ Spend) @ Macpac",
+   "link": "https://www.ozbargain.com.au/node/989699",
+   "url": "https://www.macpac.com.au/brands/yeti?search_term=Yeti",
+   "votes": 2,
+   "votes_neg": 0,
+   "comments": 0,
+   "expiry": "",
+   "categories": [
+    "Sports & Outdoors",
+    "Macpac",
+    "Yeti"
+   ],
+   "posted": "2026-12-19T22:42:46Z"
+  },
+  {
+   "node": "989698",
+   "title": "Apple iPhone 18 Pro Max 1TB $3,199.99 @ Costco (Membership Required)",
+   "link": "https://www.ozbargain.com.au/node/989698",
+   "url": "https://www.costco.com.au/Electronics/Mobile-Phones/iPhones/iPhone-18-Pro-Max/Apple-iPhone-18-Pro-Max-1TB/p/283646",
+   "votes": 2,
+   "votes_neg": 0,
+   "comments": 3,
+   "expiry": "2026-12-21T00:00:00+11:00",
+   "categories": [
+    "Electrical & Electronics"
+   ],
+   "posted": "2026-12-19T22:35:19Z"
+  },
+  {
+   "node": "989694",
+   "title": "Full Boar 40% Off: 9pc Recip Blades $24, 10pc Multi-Tool $45, 25pk 125mm Metal Discs $29.98 @ Bunnings",
+   "link": "https://www.ozbargain.com.au/node/989694",
+   "url": "https://www.bunnings.com.au/full-boar-230mm-reciprocation-saw-blades-assorted-set-9-piece_p1113440](https://www.bunnings.com.au/full-boar-230mm-reciprocation-saw-blades-assorted-set-9-piece_p1113440",
+   "votes": 27,
+   "votes_neg": 0,
+   "comments": 13,
+   "expiry": "",
+   "categories": [
+    "Home & Garden",
+    "Angle Grinder Disc",
+    "Bunnings",
+    "Full Boar",
+    "Multi-Tool Blades"
+   ],
+   "posted": "2026-12-19T20:40:09Z"
+  },
   {
    "node": "989692",
    "title": "Mercenary Day Slay Ride Local Flavor Weapon Skin for Borderlands 4 @ Gearbox Software",
    "link": "https://www.ozbargain.com.au/node/989692",
    "url": "https://shift.gearboxsoftware.com/rewards",
-   "votes": 2,
+   "votes": 20,
    "votes_neg": 0,
    "comments": 0,
    "expiry": "",
@@ -25,9 +105,9 @@
    "title": "10% Off Amart Furniture, DoorDash, Hoyts, Temple & Webster, Ticketmaster Gift Cards at Google Play",
    "link": "https://www.ozbargain.com.au/node/989691",
    "url": "https://files.ozbargain.com.au/upload/198925/133855/screenshot_20261220_063129_google_play_store.jpg",
-   "votes": 1,
+   "votes": 6,
    "votes_neg": 0,
-   "comments": 0,
+   "comments": 1,
    "expiry": "",
    "categories": [
     "Dining & Takeaway",
@@ -43,9 +123,9 @@
    "title": "[PC, Epic] Free - 1000xRESIST @ Epic Games",
    "link": "https://www.ozbargain.com.au/node/989689",
    "url": "https://store.epicgames.com/en-US/free-games",
-   "votes": 24,
+   "votes": 93,
    "votes_neg": 0,
-   "comments": 0,
+   "comments": 6,
    "expiry": "2026-12-21T03:00:00+11:00",
    "categories": [
     "Gaming",
@@ -61,7 +141,7 @@
    "title": "[iOS, Android] Free: Bercea Plus Lifetime Unlock in Bercea Baby Sleep Tracker (Open by 3 Jan) @ App Store & Google Play",
    "link": "https://www.ozbargain.com.au/node/989688",
    "url": "https://bercea.app/en/bercea-plus",
-   "votes": 0,
+   "votes": 1,
    "votes_neg": 0,
    "comments": 0,
    "expiry": "2027-01-04T00:00:00+11:00",
@@ -75,12 +155,12 @@
   },
   {
    "node": "989687",
-   "title": "50% off Blind Boxes @ EB Games",
+   "title": "50% Off Blind Boxes + Delivery ($0 C&C/In-Store) @ EB Games",
    "link": "https://www.ozbargain.com.au/node/989687",
    "url": "https://www.ebgames.com.au/search?category=collectibles&subcategory=collectibles-blind-boxes",
-   "votes": 11,
+   "votes": 26,
    "votes_neg": 0,
-   "comments": 1,
+   "comments": 5,
    "expiry": "",
    "categories": [
     "Toys & Kids"
@@ -89,12 +169,12 @@
   },
   {
    "node": "989685",
-   "title": "UGREEN CCC Certified 25W Magsafe Power Bank 10000mAh Cable $95.98 (RRP $159.99) Delivered @ UGREEN GROUP LIMITED AU Amazon AU",
+   "title": "UGREEN CCC Certified 25W MagSafe Power Bank 10000mAh Cable $95.98 (RRP $159.99) Delivered @ UGREEN GROUP LIMITED AU Amazon AU",
    "link": "https://www.ozbargain.com.au/node/989685",
    "url": "https://www.amazon.com.au/dp/B0G2S9LVS4",
    "votes": 6,
    "votes_neg": 0,
-   "comments": 1,
+   "comments": 6,
    "expiry": "2026-12-23T00:00:00+11:00",
    "categories": [
     "Mobile",
@@ -110,9 +190,9 @@
    "title": "[NSW, ACT] 50% off 1-Year Roadside Assistance - Everyday Care $69.50, Complete Care $124.50, Ultimate Care $154.50 @ NRMA",
    "link": "https://www.ozbargain.com.au/node/989681",
    "url": "https://www.mynrma.com.au/RSA-upgrade",
-   "votes": 17,
+   "votes": 27,
    "votes_neg": 0,
-   "comments": 7,
+   "comments": 14,
    "expiry": "2027-02-01T00:00:00+11:00",
    "categories": [
     "Automotive",
@@ -127,7 +207,7 @@
    "url": "https://store.creality.com/au/products/creality-spacepi-x4l?_fid=6bd73a4de&_pos=2&_sid=913cfb168&_ss=r&q=x4%2520l",
    "votes": 7,
    "votes_neg": 0,
-   "comments": 0,
+   "comments": 6,
    "expiry": "2026-12-26T00:00:00+11:00",
    "categories": [
     "Electrical & Electronics",
@@ -143,9 +223,9 @@
    "title": "[VIC, Short Dated] 2kg Chicken Bites $1 @ Patties Factory Outlet, Pakenham",
    "link": "https://www.ozbargain.com.au/node/989679",
    "url": "https://www.facebook.com/pattiesfoodsdirect/posts/pfbid02rhWNyV7ueSRC2FbxP5MFhSMYLBjrUnedifx1y4KtZZZ8ttgTNiwUVGD5uKFaMWSpl",
-   "votes": 13,
+   "votes": 17,
    "votes_neg": 0,
-   "comments": 12,
+   "comments": 16,
    "expiry": "2026-12-25T00:00:00+11:00",
    "categories": [
     "Groceries",
@@ -177,9 +257,9 @@
    "title": "$10 off Minimum $20 First Order with Select Merchants @ Fantuan Delivery App",
    "link": "https://www.ozbargain.com.au/node/989672",
    "url": "https://www.fantuan.ca/en-US",
-   "votes": 6,
+   "votes": 7,
    "votes_neg": 0,
-   "comments": 3,
+   "comments": 5,
    "expiry": "",
    "categories": [
     "Dining & Takeaway",
@@ -192,9 +272,9 @@
    "title": "[PC, Steam] Ghost of Tsushima Director's Cut A$39.31 @ GameBillet",
    "link": "https://www.ozbargain.com.au/node/989671",
    "url": "https://www.gamebillet.com/ghost-of-tsushima-directors-cut-pre-order",
-   "votes": 17,
+   "votes": 25,
    "votes_neg": 0,
-   "comments": 2,
+   "comments": 3,
    "expiry": "2027-01-05T00:00:00+11:00",
    "categories": [
     "Gaming",
@@ -210,7 +290,7 @@
    "title": "[VIC, SA] 15% Off All Orders @ Bami Vietnamese",
    "link": "https://www.ozbargain.com.au/node/989670",
    "url": "https://bamivietnamese.com.au/app/",
-   "votes": 8,
+   "votes": 10,
    "votes_neg": 0,
    "comments": 0,
    "expiry": "2026-12-21T00:00:00+11:00",
@@ -223,10 +303,10 @@
   },
   {
    "node": "989663",
-   "title": "Glow in The Dark PLA 3D Filament 30% off $20.29 Each + Del ($0 with 3 or More Rolls Until 20 Dec / WA C&C) @ Creative Monkey",
+   "title": "Glow in the Dark PLA Filament 1kg $20.29 + Delivery ($0 with 3+ Rolls Until 20 Dec / WA C&C) @ Creative Monkey",
    "link": "https://www.ozbargain.com.au/node/989663",
    "url": "https://www.creativemonkey.com.au/collections/glow-in-the-dark-pla",
-   "votes": 2,
+   "votes": 3,
    "votes_neg": 0,
    "comments": 6,
    "expiry": "2026-12-26T00:00:00+11:00",
@@ -243,7 +323,7 @@
    "url": "https://8networks.com.au/offers/perth-scorchers",
    "votes": 3,
    "votes_neg": 0,
-   "comments": 1,
+   "comments": 3,
    "expiry": "2027-02-04T00:00:00+11:00",
    "categories": [
     "Mobile",
@@ -276,9 +356,9 @@
    "title": "Macpac Cascade AzTec V2 75L Hiking Pack $220 (Was $600) Delivered / C&C / in Limited Stores @ BCF",
    "link": "https://www.ozbargain.com.au/node/989652",
    "url": "https://www.bcf.com.au/p/macpac-cascade-aztec-v2-hiking-pack-75l/M596728.html",
-   "votes": 36,
+   "votes": 41,
    "votes_neg": 0,
-   "comments": 19,
+   "comments": 26,
    "expiry": "",
    "categories": [
     "Sports & Outdoors",
@@ -293,9 +373,9 @@
    "title": "Scorpion EXO-491 Matt Black Helmet Size S/L/2XL Only $104.90 (RRP $299.94) Delivered @ Peter Stevens",
    "link": "https://www.ozbargain.com.au/node/989651",
    "url": "https://www.peterstevens.com.au/case481001001-c-scorpion-exo-exo-491-solid-matte-blk.html",
-   "votes": 6,
+   "votes": 10,
    "votes_neg": 0,
-   "comments": 3,
+   "comments": 4,
    "expiry": "",
    "categories": [
     "Automotive",
@@ -346,7 +426,7 @@
    "url": "https://www.amazon.com.au/dp/B0D5LH42R6",
    "votes": 17,
    "votes_neg": 0,
-   "comments": 19,
+   "comments": 25,
    "expiry": "2026-12-23T23:59:00+11:00",
    "categories": [
     "Health & Beauty",
@@ -361,9 +441,9 @@
    "title": "La Roche-Posay 40% off + $9.95 Delivery ($0 C&C/ in-Store/ OnePass/ $60 Member Order) @ Priceline",
    "link": "https://www.ozbargain.com.au/node/989627",
    "url": "https://www.priceline.com.au/brand/la-rocheposay",
-   "votes": 30,
+   "votes": 33,
    "votes_neg": 0,
-   "comments": 13,
+   "comments": 19,
    "expiry": "2026-12-25T00:00:00+11:00",
    "categories": [
     "Health & Beauty",
@@ -379,9 +459,9 @@
    "title": "Acer Aspire Lite 14 Ryzen-3 8GB 256GB Laptop $444 (Price Check Button) + Del ($429 C&C until 24/12) @ The Good Guys",
    "link": "https://www.ozbargain.com.au/node/989626",
    "url": "https://www.thegoodguys.com.au/acer-aspire-lite-14-14-inches-ryzen-3-8gb-256gb-laptop-nxdpfsa001",
-   "votes": 66,
+   "votes": 71,
    "votes_neg": 0,
-   "comments": 41,
+   "comments": 44,
    "expiry": "2027-01-01T00:00:00+11:00",
    "categories": [
     "Computing",
@@ -399,7 +479,7 @@
    "url": "https://www.shopback.com.au/ecommerce/checkout/sboc_ShopBackSuperSwap_100.00_2026-12-19_Promo",
    "votes": 63,
    "votes_neg": 0,
-   "comments": 20,
+   "comments": 21,
    "expiry": "2026-12-19T23:59:00+11:00",
    "categories": [
     "Other",
@@ -428,9 +508,9 @@
    "title": "Dragonpass Airport Lounge Pass (1,400+ Lounges Worldwide) $48.99 Per Entry @ Wise",
    "link": "https://www.ozbargain.com.au/node/989622",
    "url": "https://wise.com/au/feature/lounge-passes",
-   "votes": 72,
+   "votes": 78,
    "votes_neg": 0,
-   "comments": 66,
+   "comments": 81,
    "expiry": "",
    "categories": [
     "Travel",
@@ -529,9 +609,9 @@
    "title": "Meals for Mutts High Performance Turkey Dog Food 20kg for $70.99 + Delivery ($0 to Metro Areas) @ PetPost",
    "link": "https://www.ozbargain.com.au/node/989614",
    "url": "https://www.petpost.com.au/products/meals-for-mutts-dog-hi-perform-grain-free-turkey-with-chick-variant-100000003441",
-   "votes": 15,
+   "votes": 18,
    "votes_neg": 0,
-   "comments": 12,
+   "comments": 13,
    "expiry": "",
    "categories": [
     "Pets",
@@ -546,9 +626,9 @@
    "title": "Montblanc Explorer Eau de Parfum for Men (100ml), Original $69.99 (RRP $152) Delivered @ Amazon AU (Excl. TAS, NT)",
    "link": "https://www.ozbargain.com.au/node/989613",
    "url": "https://www.amazon.com.au/dp/B07K1BW1XY",
-   "votes": 36,
+   "votes": 37,
    "votes_neg": 0,
-   "comments": 17,
+   "comments": 18,
    "expiry": "",
    "categories": [
     "Health & Beauty",
@@ -614,9 +694,9 @@
    "title": "Panasonic DP-UB820 4K UHD Blu-Ray Player $649 C&C / In-Store Only @ JB Hi-Fi",
    "link": "https://www.ozbargain.com.au/node/989606",
    "url": "https://www.jbhifi.com.au/products/panasonic-dp-ub820-4k-ultra-hd-blu-ray-player-with-dolby-vision-and-hdr10-support",
-   "votes": 16,
+   "votes": 20,
    "votes_neg": 0,
-   "comments": 20,
+   "comments": 28,
    "expiry": "",
    "categories": [
     "Electrical & Electronics",
@@ -649,9 +729,9 @@
    "title": "ToolPRO Set of 4 Pliers $18.99 (Was $38.99) + Delivery ($0 C&C/ in-Store/ $130 Order) @ Supercheap Auto",
    "link": "https://www.ozbargain.com.au/node/989602",
    "url": "https://www.supercheapauto.com.au/p/toolpro-toolpro-plier-set-4-piece/540557.html",
-   "votes": 60,
+   "votes": 65,
    "votes_neg": 0,
-   "comments": 23,
+   "comments": 29,
    "expiry": "",
    "categories": [
     "Home & Garden",
@@ -663,13 +743,13 @@
   },
   {
    "node": "989601",
-   "title": "[PC, Steam] Assassin's Creed: Valhalla 90% Off, Complete $20.99, Ragnarök $14.99, Deluxe $11.99, Base $8.99 @ Steam",
+   "title": "[PC, Steam] Assassin's Creed Valhalla 90% Off: Complete Ed. $20.99, Ragnarök Ed. $14.99, Deluxe Ed. $11.99, Base $8.99 @ Steam",
    "link": "https://www.ozbargain.com.au/node/989601",
    "url": "https://store.steampowered.com/app/2208920/",
-   "votes": 8,
+   "votes": 14,
    "votes_neg": 0,
    "comments": 2,
-   "expiry": "2027-01-06T00:00:00+11:00",
+   "expiry": "2027-01-05T05:00:00+11:00",
    "categories": [
     "Gaming",
     "Assassin's Creed Valhalla",
@@ -700,7 +780,7 @@
    "title": "Ubiquiti UniFi UDR7 Dream Router 7 $479 (Was $519) + Shipping ($0 C&C) @ Umart / MSY",
    "link": "https://www.ozbargain.com.au/node/989599",
    "url": "https://www.umart.com.au/product/ubiquiti-unifi-udr7-dream-router-7-router-udr7-88735",
-   "votes": 16,
+   "votes": 20,
    "votes_neg": 0,
    "comments": 11,
    "expiry": "",
@@ -751,9 +831,9 @@
    "title": "[QLD] 25% off @ Brisbane Airport Parking",
    "link": "https://www.ozbargain.com.au/node/989595",
    "url": "https://parking.bne.com.au/",
-   "votes": 43,
+   "votes": 48,
    "votes_neg": 0,
-   "comments": 11,
+   "comments": 14,
    "expiry": "2026-12-26T00:00:00+11:00",
    "categories": [
     "Travel",
@@ -4986,91 +5066,6 @@
     "Tefal GC27B8"
    ],
    "posted": "2026-12-15T03:00:03Z"
-  },
-  {
-   "node": "988998",
-   "title": "8 Pieces Wicked Boneless for $8.95 Pickup @ KFC (Online/App Order Required)",
-   "link": "https://www.ozbargain.com.au/node/988998",
-   "url": "https://files.ozbargain.com.au/upload/173606/133627/screenshot_20261208_135721_facebook.jpg",
-   "votes": 54,
-   "votes_neg": 0,
-   "comments": 13,
-   "expiry": "2026-12-16T22:00:00+11:00",
-   "categories": [
-    "Dining & Takeaway",
-    "Fast Food",
-    "Fried Chicken"
-   ],
-   "posted": "2026-12-15T02:58:42Z"
-  },
-  {
-   "node": "988988",
-   "title": "Gaming PC: Ryzen 5 9600X, RTX 5060 Ti 8GB, 16GB RAM, 1TB SSD $1699 + Free RiTONA Hoodie & Stand + $40 Del (VIC C&C) @ Radium PCs",
-   "link": "https://www.ozbargain.com.au/node/988988",
-   "url": "https://radiumpcs.com.au/products/kudan-ritona",
-   "votes": 77,
-   "votes_neg": 0,
-   "comments": 34,
-   "expiry": "2027-01-01T00:00:00+11:00",
-   "categories": [
-    "Computing",
-    "Computer",
-    "Desktop Computer",
-    "Hoodie"
-   ],
-   "posted": "2026-12-15T01:59:48Z"
-  },
-  {
-   "node": "988986",
-   "title": "Free 'Beach Passport' Training Course + 150 Qantas Points for Completion @ Surf Life Saving Australia",
-   "link": "https://www.ozbargain.com.au/node/988986",
-   "url": "https://beachpassport.org.au/",
-   "votes": 76,
-   "votes_neg": 0,
-   "comments": 21,
-   "expiry": "2027-05-01T00:00:00+10:00",
-   "categories": [
-    "Sports & Outdoors",
-    "Frequent Flyer",
-    "Qantas Frequent Flyer",
-    "Reward Points",
-    "Swimming"
-   ],
-   "posted": "2026-12-15T01:48:57Z"
-  },
-  {
-   "node": "988985",
-   "title": "Claude Duet US$500/Week Promotional Credit for Eligible Paid Pro, Max, Ultra & Team Plans Until 8 Jan 2027 @ Claude",
-   "link": "https://www.ozbargain.com.au/node/988985",
-   "url": "https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer",
-   "votes": 45,
-   "votes_neg": 0,
-   "comments": 46,
-   "expiry": "2027-01-09T00:00:00+11:00",
-   "categories": [
-    "Computing",
-    "Artificial Intelligence",
-    "Store Credit"
-   ],
-   "posted": "2026-12-15T01:48:47Z"
-  },
-  {
-   "node": "988975",
-   "title": "Ryobi 36V HP Brushless 1200 PSI Pressure Washer Tool Only $149 (Was $349) Delivered (C&C/In-Store) + $60 eGift Card @ Bunnings",
-   "link": "https://www.ozbargain.com.au/node/988975",
-   "url": "https://www.bunnings.com.au/ryobi-36v-hp-brushless-1200-psi-pressure-washer-r36xpws30-tool-only_p0848870",
-   "votes": 51,
-   "votes_neg": 0,
-   "comments": 45,
-   "expiry": "2027-01-11T00:00:00+11:00",
-   "categories": [
-    "Home & Garden",
-    "36V",
-    "Pressure Cleaner",
-    "RYOBI",
-    "RYOBI 36V Lithium"
-   ],
-   "posted": "2026-12-15T00:44:20Z"
   }
  ]
 }
