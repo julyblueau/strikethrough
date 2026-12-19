@@ -209,6 +209,10 @@
   "seen": null,
   "tried": "2026-11-30"
  },
+ "dyson-spot-scrub@JB Hi-Fi": {
+  "checked": "2026-12-20",
+  "url": "https://www.jbhifi.com.au/products/dyson-spotscrubai-wet-and-dry-robot-vacuum"
+ },
  "dyson-supersonic-nural@Dyson AU": {
   "seen": null,
   "tried": "2026-11-30"
@@ -671,6 +675,10 @@
   "checked": "2026-11-29",
   "url": "https://www.jbhifi.com.au/products/lg-55-oled-evo-ai-c6-4k-smart-tv-2026"
  },
+ "lg-55-c6@The Good Guys": {
+  "checked": "2026-12-20",
+  "url": "https://www.thegoodguys.com.au/lg-55-inches-oled-evo-ai-c6-4k-smart-tv-2026-oled55c6psa"
+ },
  "lg-55-qned70b@The Good Guys": {
   "url": "https://www.thegoodguys.com.au/lg-55-inches-qned70b-ai-mini-led-4k-smart-tv-2026-55qned70bsa"
  },
@@ -711,8 +719,12 @@
   "url": "https://www.thegoodguys.com.au/lg-65-inches-qned70b-ai-mini-led-4k-smart-tv-2026-65qned70bsa"
  },
  "lg-65-qned86@JB Hi-Fi": {
-  "url": "https://www.jbhifi.com.au/products/lg-65-qned86b-evo-ai-mini-led-4k-smart-tv-2026",
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "url": "https://www.jbhifi.com.au/products/lg-65-qned86b-evo-ai-mini-led-4k-smart-tv-2026"
+ },
+ "lg-65-qned86@The Good Guys": {
+  "checked": "2026-12-20",
+  "url": "https://www.thegoodguys.com.au/lg-65-inches-qned86b-evo-ai-mini-led-4k-smart-tv-2026-65qned86bsa"
  },
  "lg-65-qned90b@JB Hi-Fi": {
   "url": "https://www.jbhifi.com.au/products/lg-65-qned90b-evo-ai-mini-led-4k-smart-tv-2026"
@@ -724,10 +736,22 @@
   "seen": null,
   "tried": "2026-11-30"
  },
+ "lg-75-qned86b@JB Hi-Fi": {
+  "checked": "2026-12-20",
+  "url": "https://www.jbhifi.com.au/products/lg-75-qned86b-evo-ai-mini-led-4k-smart-tv-2026"
+ },
+ "lg-75-qned86b@The Good Guys": {
+  "checked": "2026-12-20",
+  "url": "https://www.thegoodguys.com.au/lg-75-inches-qned86b-evo-ai-mini-led-4k-smart-tv-2026-75qned86bsa"
+ },
  "lg-77-c6@JB Hi-Fi": {
   "auto": true,
   "checked": "2026-11-29",
   "url": "https://www.jbhifi.com.au/products/lg-77-oled-evo-ai-c6-4k-smart-tv-2026"
+ },
+ "lg-77-c6@The Good Guys": {
+  "checked": "2026-12-20",
+  "url": "https://www.thegoodguys.com.au/lg-77-inches-oled-evo-ai-c6-4k-smart-tv-2026-oled77c6psa"
  },
  "lg-83-c6@The Good Guys": {
   "url": "https://www.thegoodguys.com.au/lg-83-inches-oled-evo-ai-c6-4k-smart-tv-2026-oled83c6psa"
@@ -865,6 +889,10 @@
    "(no sitemap match in 9141 urls)"
   ],
   "tried": "2026-11-30"
+ },
+ "pixel-10-pro-fold@JB Hi-Fi": {
+  "checked": "2026-12-20",
+  "url": "https://www.jbhifi.com.au/products/google-pixel-10-pro-fold-5g-256gb-moonstone"
  },
  "pixel-10a@JB Hi-Fi": {
   "auto": true,
@@ -1263,6 +1291,14 @@
   "checked": "2026-11-29",
   "url": "https://www.thegoodguys.com.au/tcl-75-inches-c8l-premium-sqd-mini-led-google-tv-with-gemini-2026-75c8l"
  },
+ "tcl-85-c8l@JB Hi-Fi": {
+  "checked": "2026-12-20",
+  "url": "https://www.jbhifi.com.au/products/tcl-85-c8l-premium-sqd-mini-led-4k-uhd-google-tv-with-gemini-2026"
+ },
+ "tcl-85-c8l@The Good Guys": {
+  "checked": "2026-12-20",
+  "url": "https://www.thegoodguys.com.au/tcl-85-inches-c8l-premium-sqd-mini-led-google-tv-with-gemini-2026-85c8l"
+ },
  "tcl-98-p8ls@The Good Guys": {
   "auto": true,
   "checked": "2026-11-29",
@@ -1296,41 +1332,5 @@
  "westinghouse-600-oven@Harvey Norman": {
   "seen": null,
   "tried": "2026-11-30"
- },
- "lg-77-c6@The Good Guys": {
-  "url": "https://www.thegoodguys.com.au/lg-77-inches-oled-evo-ai-c6-4k-smart-tv-2026-oled77c6psa",
-  "checked": "2026-12-20"
- },
- "lg-55-c6@The Good Guys": {
-  "url": "https://www.thegoodguys.com.au/lg-55-inches-oled-evo-ai-c6-4k-smart-tv-2026-oled55c6psa",
-  "checked": "2026-12-20"
- },
- "lg-65-qned86@The Good Guys": {
-  "url": "https://www.thegoodguys.com.au/lg-65-inches-qned86b-evo-ai-mini-led-4k-smart-tv-2026-65qned86bsa",
-  "checked": "2026-12-20"
- },
- "lg-75-qned86b@The Good Guys": {
-  "url": "https://www.thegoodguys.com.au/lg-75-inches-qned86b-evo-ai-mini-led-4k-smart-tv-2026-75qned86bsa",
-  "checked": "2026-12-20"
- },
- "tcl-85-c8l@The Good Guys": {
-  "url": "https://www.thegoodguys.com.au/tcl-85-inches-c8l-premium-sqd-mini-led-google-tv-with-gemini-2026-85c8l",
-  "checked": "2026-12-20"
- },
- "lg-75-qned86b@JB Hi-Fi": {
-  "url": "https://www.jbhifi.com.au/products/lg-75-qned86b-evo-ai-mini-led-4k-smart-tv-2026",
-  "checked": "2026-12-20"
- },
- "tcl-85-c8l@JB Hi-Fi": {
-  "url": "https://www.jbhifi.com.au/products/tcl-85-c8l-premium-sqd-mini-led-4k-uhd-google-tv-with-gemini-2026",
-  "checked": "2026-12-20"
- },
- "pixel-10-pro-fold@JB Hi-Fi": {
-  "url": "https://www.jbhifi.com.au/products/google-pixel-10-pro-fold-5g-256gb-moonstone",
-  "checked": "2026-12-20"
- },
- "dyson-spot-scrub@JB Hi-Fi": {
-  "url": "https://www.jbhifi.com.au/products/dyson-spotscrubai-wet-and-dry-robot-vacuum",
-  "checked": "2026-12-20"
  }
 }

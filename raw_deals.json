@@ -141,9 +141,9 @@
       "date": "2026-11-27"
     },
     "RTL_PAGE": {
-      "name": "Retailer product pages (Strikethrough price tracker, 19 Dec)",
+      "name": "Retailer product pages (Strikethrough price tracker, 20 Dec)",
       "url": "https://strikethrough.com.au/method/",
-      "date": "2026-12-19"
+      "date": "2026-12-20"
     },
     "CROCS_CM": {
       "name": "Crocs AU Cyber Sale (product pages, checked 30 Nov)",
@@ -1013,7 +1013,7 @@
       "none",
       "",
       "Deal ends 30 Dec. JB Hi-Fi had it for $3,591 on Black Friday",
-      "RTL_2012",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/lg-77-inches-oled-evo-ai-c6-4k-smart-tv-2026-oled77c6psa"
     ],
     [
@@ -1027,7 +1027,7 @@
       "none",
       "",
       "Deal ends 30 Dec. JB Hi-Fi had it for $1,865 on Black Friday",
-      "RTL_2012",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/lg-55-inches-oled-evo-ai-c6-4k-smart-tv-2026-oled55c6psa"
     ],
     [
@@ -1041,7 +1041,7 @@
       "none",
       "",
       "65QNED86BSA (2026); deal ends 30 Dec. $161 under JB Hi-Fi's Black Friday price",
-      "RTL_2012",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/lg-65-inches-qned86b-evo-ai-mini-led-4k-smart-tv-2026-65qned86bsa"
     ],
     [
@@ -1055,7 +1055,7 @@
       "none",
       "",
       "Deal ends 30 Dec. $278 under Harvey Norman's Black Friday price",
-      "RTL_2012",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/lg-75-inches-qned86b-evo-ai-mini-led-4k-smart-tv-2026-75qned86bsa"
     ],
     [
@@ -1069,7 +1069,7 @@
       "none",
       "",
       "Deal ends 30 Dec. $67 cheaper than on Black Friday ($962)",
-      "RTL_2012",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/lg-65-inches-qned70b-ai-mini-led-4k-smart-tv-2026-65qned70bsa"
     ],
     [
@@ -1083,7 +1083,7 @@
       "none",
       "",
       "Deal ends 30 Dec. $50 cheaper than on Black Friday ($1,694)",
-      "RTL_2012",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/tcl-75-inches-c7l-premium-sqd-mini-led-google-tv-with-gemini-2026-75c7l"
     ],
     [
@@ -1097,7 +1097,7 @@
       "none",
       "",
       "Deal ends 30 Dec",
-      "RTL_2012",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/tcl-85-inches-c8l-premium-sqd-mini-led-google-tv-with-gemini-2026-85c8l"
     ],
     [
@@ -1111,7 +1111,7 @@
       "higher_before",
       3591,
       "Was $3,591 on Black Friday",
-      "RTL_2012",
+      "RTL_PAGE",
       "https://www.jbhifi.com.au/products/lg-77-oled-evo-ai-c6-4k-smart-tv-2026"
     ],
     [
@@ -1125,7 +1125,7 @@
       "higher_before",
       1865,
       "Was $1,865 on Black Friday",
-      "RTL_2012",
+      "RTL_PAGE",
       "https://www.jbhifi.com.au/products/lg-55-oled-evo-ai-c6-4k-smart-tv-2026"
     ],
     [
@@ -1139,7 +1139,7 @@
       "none",
       "",
       "65QNED86BSA (2026). $160 cheaper than on Black Friday ($1,444)",
-      "RTL_2012",
+      "RTL_PAGE",
       "https://www.jbhifi.com.au/products/lg-65-qned86b-evo-ai-mini-led-4k-smart-tv-2026"
     ],
     [
@@ -1153,7 +1153,7 @@
       "none",
       "",
       "",
-      "RTL_2012",
+      "RTL_PAGE",
       "https://www.jbhifi.com.au/products/lg-75-qned86b-evo-ai-mini-led-4k-smart-tv-2026"
     ],
     [
@@ -1167,7 +1167,7 @@
       "none",
       "",
       "$50 cheaper than on Black Friday ($1,695)",
-      "RTL_2012",
+      "RTL_PAGE",
       "https://www.jbhifi.com.au/products/tcl-75-c7l-sqd-mini-led-4k-uhd-google-tv-with-gemini-2026"
     ],
     [
@@ -1181,7 +1181,7 @@
       "none",
       "",
       "",
-      "RTL_2012",
+      "RTL_PAGE",
       "https://www.jbhifi.com.au/products/tcl-85-c8l-premium-sqd-mini-led-4k-uhd-google-tv-with-gemini-2026"
     ],
     [
@@ -1195,7 +1195,7 @@
       "none",
       "",
       "Moonstone",
-      "RTL_2012",
+      "RTL_PAGE",
       "https://www.jbhifi.com.au/products/google-pixel-10-pro-fold-5g-256gb-moonstone"
     ],
     [
@@ -1209,7 +1209,7 @@
       "none",
       "",
       "Amazon AU had it for $1,075 on Black Friday",
-      "RTL_2012",
+      "RTL_PAGE",
       "https://www.jbhifi.com.au/products/dyson-spotscrubai-wet-and-dry-robot-vacuum"
     ]
   ],
