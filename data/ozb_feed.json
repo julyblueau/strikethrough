@@ -1,36 +1,224 @@
 {
- "fetched": "2026-12-20T20:11:30Z",
+ "fetched": "2026-12-20T23:43:01Z",
  "source": "OzBargain deals RSS",
  "items": [
   {
-   "node": "989803",
-   "title": "Back to the Future trilogy $7.99 @ Apple TV",
-   "link": "https://www.ozbargain.com.au/node/989803",
-   "url": "https://tv.apple.com/us/movie/back-to-the-future/umc.cmc.1alygfljzpxrofhgpoa6mmjnb",
-   "votes": 7,
+   "node": "989824",
+   "title": "HP Omnipad Tablet + Keyboard, 12\", Snapdragon 6 Gen 3 8GB 256GB Wi-Fi, 256GB or 128GB $399.20 / $359.20 Delivered @ HP eBay",
+   "link": "https://www.ozbargain.com.au/node/989824",
+   "url": "https://www.ebay.com.au/sch/i.html?_from=R40&_nkw=HP+OmniPad+Detachable+Tablet&_sacat=0&_trksid=p2332490.m570.l1313",
+   "votes": 2,
+   "votes_neg": 0,
+   "comments": 0,
+   "expiry": "",
+   "categories": [
+    "Computing",
+    "12inch",
+    "HP",
+    "HP OmniPad 12",
+    "Tablet"
+   ],
+   "posted": "2026-12-20T23:33:42Z"
+  },
+  {
+   "node": "989823",
+   "title": "Dune 4WD King Titan II Deluxe Double Swag Green for 2 @ $199.99 (Members Price) + Delivery / C&C @ Anaconda",
+   "link": "https://www.ozbargain.com.au/node/989823",
+   "url": "https://www.anacondastores.com/en-au/p/dune-4wd-king-titan-ii-deluxe-double-swag/BP90242531-green",
+   "votes": 3,
+   "votes_neg": 0,
+   "comments": 0,
+   "expiry": "2026-12-24T00:00:00+11:00",
+   "categories": [
+    "Sports & Outdoors",
+    "Tent"
+   ],
+   "posted": "2026-12-20T23:33:00Z"
+  },
+  {
+   "node": "989821",
+   "title": "40% off All Travel eSIMs (Bali, Japan, NZ, USA, Europe & More) from $3.54 @ E.Tel",
+   "link": "https://www.ozbargain.com.au/node/989821",
+   "url": "https://etel.com.au/travelesim?lightbox=box26",
+   "votes": 4,
+   "votes_neg": 0,
+   "comments": 2,
+   "expiry": "2026-12-26T23:59:00+11:00",
+   "categories": [
+    "Mobile",
+    "Boxing Day",
+    "eSIM",
+    "Travel SIM Card"
+   ],
+   "posted": "2026-12-20T23:18:33Z"
+  },
+  {
+   "node": "989819",
+   "title": "Samsung 77\" OLED S90H 4K TV (2026) $3,024.45 + Bonus 27\" FHD Monitor + $49 Delivery @ Samsung Education Store",
+   "link": "https://www.ozbargain.com.au/node/989819",
+   "url": "https://www.samsung.com/au/multistore/samsung_education_au/pd.QA77S90HAWXXY/",
+   "votes": 11,
+   "votes_neg": 0,
+   "comments": 5,
+   "expiry": "2026-12-31T00:00:00+11:00",
+   "categories": [
+    "Electrical & Electronics",
+    "27inch",
+    "77inch",
+    "Gaming Monitor",
+    "IPS Monitor"
+   ],
+   "posted": "2026-12-20T22:53:09Z"
+  },
+  {
+   "node": "989817",
+   "title": "Samsung Galaxy Watch8 LTE 44mm (Graphite) $396 + Delivery ($0 C&C / In-Store) @ JB Hi-FI",
+   "link": "https://www.ozbargain.com.au/node/989817",
+   "url": "https://www.jbhifi.com.au/products/samsung-galaxy-watch8-lte-44mm-graphite",
+   "votes": 2,
    "votes_neg": 0,
    "comments": 1,
    "expiry": "",
    "categories": [
+    "Electrical & Electronics",
+    "Samsung",
+    "Samsung Galaxy Watch8",
+    "Smartwatch",
+    "Wear OS"
+   ],
+   "posted": "2026-12-20T22:49:31Z"
+  },
+  {
+   "node": "989815",
+   "title": "Free Fast Delivery On Orders Above $30 (Some Exclusions), 1/2 Price Cancer Council, Hamilton SPF @ Chemist Warehouse",
+   "link": "https://www.ozbargain.com.au/node/989815",
+   "url": "https://www.chemistwarehouse.com.au/help-centre/terms-and-policies/promotional-terms-and-conditions",
+   "votes": 28,
+   "votes_neg": 0,
+   "comments": 0,
+   "expiry": "2026-12-24T13:00:00+11:00",
+   "categories": [
+    "Health & Beauty",
+    "Cancer Council",
+    "Cancer Council Face And Body Moisturiser",
+    "Free Shipping",
+    "Hamilton Everyday Face"
+   ],
+   "posted": "2026-12-20T22:44:01Z"
+  },
+  {
+   "node": "989812",
+   "title": "Cytress Board Game $9.99 + Delivery ($0 Prime / $59 Spend) @ Amazon AU",
+   "link": "https://www.ozbargain.com.au/node/989812",
+   "url": "https://www.amazon.com.au/dp/B0DT1MZ52B?smid=ANEGB3WVEVKZB",
+   "votes": 18,
+   "votes_neg": 0,
+   "comments": 4,
+   "expiry": "2026-12-21T10:26:08+11:00",
+   "categories": [
+    "Gaming",
+    "Board Game",
+    "Cytress"
+   ],
+   "posted": "2026-12-20T22:39:40Z"
+  },
+  {
+   "node": "989810",
+   "title": "$30 off Voucher with Minimum $200 Eligible Spend in Store @ The Good Guys",
+   "link": "https://www.ozbargain.com.au/node/989810",
+   "url": "https://www.thegoodguys.com.au/offer",
+   "votes": 36,
+   "votes_neg": 0,
+   "comments": 16,
+   "expiry": "2027-01-01T00:00:00+11:00",
+   "categories": [
+    "Electrical & Electronics",
+    "Boxing Day"
+   ],
+   "posted": "2026-12-20T22:09:13Z"
+  },
+  {
+   "node": "989809",
+   "title": "[PC, Steam] Split/Second $10.32 @ Steam (65% off)",
+   "link": "https://www.ozbargain.com.au/node/989809",
+   "url": "https://store.steampowered.com/app/297860/SplitSecond/",
+   "votes": 11,
+   "votes_neg": 0,
+   "comments": 5,
+   "expiry": "2027-01-05T05:00:00+11:00",
+   "categories": [
+    "Gaming",
+    "Disney Interactive Studios",
+    "PC Game",
+    "Split/Second: Velocity",
+    "Steam Game"
+   ],
+   "posted": "2026-12-20T22:00:50Z"
+  },
+  {
+   "node": "989808",
+   "title": "Autoglym Fully Loaded Clean & Gleam Detailing Kit $74.99 (Was $99.99) + Delivery ($0 C&C from Limited Stores) @ Supercheap Auto",
+   "link": "https://www.ozbargain.com.au/node/989808",
+   "url": "https://www.supercheapauto.com.au/p/autoglym-autoglym-fully-loaded-clean-gleam-detailing-kit/740721.html?vid=ct%2F7VDQbQ%2Bw7W5nTq0oTeg%3D%3D",
+   "votes": 18,
+   "votes_neg": 0,
+   "comments": 14,
+   "expiry": "2026-12-23T00:59:00+11:00",
+   "categories": [
+    "Automotive",
+    "Autoglym",
+    "Car Wash Kit"
+   ],
+   "posted": "2026-12-20T21:40:25Z"
+  },
+  {
+   "node": "989806",
+   "title": "10% off UberEATS Gift Card (Max Gift Card Value $200), App Required, 1 Redemption Only @ UberEATS",
+   "link": "https://www.ozbargain.com.au/node/989806",
+   "url": "https://ubereats.com/",
+   "votes": 31,
+   "votes_neg": 0,
+   "comments": 12,
+   "expiry": "2026-12-24T05:15:00+11:00",
+   "categories": [
+    "Dining & Takeaway",
+    "Gift Card",
+    "Uber",
+    "Uber Gift Card"
+   ],
+   "posted": "2026-12-20T21:21:57Z"
+  },
+  {
+   "node": "989803",
+   "title": "Back to The Future Trilogy $7.99 @ Apple TV",
+   "link": "https://www.ozbargain.com.au/node/989803",
+   "url": "https://tv.apple.com/us/movie/back-to-the-future/umc.cmc.1alygfljzpxrofhgpoa6mmjnb",
+   "votes": 44,
+   "votes_neg": 0,
+   "comments": 23,
+   "expiry": "",
+   "categories": [
     "Entertainment",
-    "Apple",
-    "Apple TV",
     "Back to The Future",
-    "Media Player"
+    "Movie",
+    "Video on Demand"
    ],
    "posted": "2026-12-20T19:15:50Z"
   },
   {
    "node": "989802",
-   "title": "Seville DC Breeze Tower Fan 9 Speed with Remote (EHF10145) $54.99 In-store @ Costco (Membership Required)",
+   "title": "Seville DC Breeze Tower Fan 9-Speed with Remote (EHF10145) $54.99 In-store @ Costco (Membership Required)",
    "link": "https://www.ozbargain.com.au/node/989802",
    "url": "https://www.costco.com.au/Home-Kitchen/Heating-Cooling/Fans/Seville-DC-Breeze-Tower-Fan-EHF10145/p/258690",
-   "votes": 3,
+   "votes": 7,
    "votes_neg": 0,
-   "comments": 0,
+   "comments": 4,
    "expiry": "",
    "categories": [
-    "Electrical & Electronics"
+    "Electrical & Electronics",
+    "Fan",
+    "Seville",
+    "Tower Fan"
    ],
    "posted": "2026-12-20T18:12:32Z"
   },
@@ -39,15 +227,16 @@
    "title": "[PC, Epic] Free - Graveyard Keeper @ Epic Games",
    "link": "https://www.ozbargain.com.au/node/989798",
    "url": "https://store.epicgames.com/p/graveyard-keeper-fa5116",
-   "votes": 40,
+   "votes": 115,
    "votes_neg": 0,
-   "comments": 3,
+   "comments": 13,
    "expiry": "2026-12-22T03:00:00+11:00",
    "categories": [
     "Gaming",
+    "Epic Store Game",
     "Graveyard Keeper",
-    "tinyBuild",
-    "Video Game"
+    "PC Game",
+    "tinyBuild"
    ],
    "posted": "2026-12-20T15:08:50Z"
   },
@@ -56,16 +245,14 @@
    "title": "BOSCH H352 Rear Wiper Blade (Fits MAZ CX-5, HYU Tucson, TOY Corolla [ZZE122]) $15.35 + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
    "link": "https://www.ozbargain.com.au/node/989797",
    "url": "https://www.amazon.com.au/dp/B0068M0SNI",
-   "votes": 7,
+   "votes": 22,
    "votes_neg": 0,
-   "comments": 6,
+   "comments": 12,
    "expiry": "",
    "categories": [
     "Automotive",
     "Bosch",
-    "Car",
-    "Hyundai Motors",
-    "Hyundai Tucson"
+    "Wiper Blades"
    ],
    "posted": "2026-12-20T14:57:03Z"
   },
@@ -74,16 +261,16 @@
    "title": "25% off RRP Storewide, 50% off Selected Penrite Engine Oils (e.g. Full Synthetic 5W-30 6L $45.49) @ Supercheap Auto",
    "link": "https://www.ozbargain.com.au/node/989795",
    "url": "https://www.supercheapauto.com.au/",
-   "votes": 31,
+   "votes": 75,
    "votes_neg": 0,
-   "comments": 6,
-   "expiry": "2026-12-23T00:00:00+11:00",
+   "comments": 18,
+   "expiry": "2026-12-23T00:59:00+11:00",
    "categories": [
     "Automotive",
+    "5W-30",
     "Automotive Accessory",
     "Automotive Parts",
-    "Car Accessory",
-    "Car Care"
+    "Car Accessory"
    ],
    "posted": "2026-12-20T14:19:01Z"
   },
@@ -94,13 +281,12 @@
    "url": "https://apps.apple.com/au/app/treekling-christmas-tree-deco/id6847148268",
    "votes": 3,
    "votes_neg": 1,
-   "comments": 16,
+   "comments": 18,
    "expiry": "2026-12-26T19:00:00+11:00",
    "categories": [
     "Mobile",
     "Christmas",
-    "iOS App",
-    "Treekling"
+    "iOS App"
    ],
    "posted": "2026-12-20T12:28:42Z"
   },
@@ -109,9 +295,9 @@
    "title": "Etihad Business to Europe Return: SYD - Frankfurt $5811, Paris $6026, MEL - Frankfurt $6154, London $6332 & More Dec - Apr @ BTF",
    "link": "https://www.ozbargain.com.au/node/989787",
    "url": "https://www.beatthatflight.com.au/deals/etihad-business-class-to-europe-sydney-from-5811-melbourne-from-6154-return-dec-2026-apr-2027",
-   "votes": 6,
+   "votes": 8,
    "votes_neg": 0,
-   "comments": 1,
+   "comments": 4,
    "expiry": "",
    "categories": [
     "Travel",
@@ -124,47 +310,45 @@
   },
   {
    "node": "989779",
-   "title": "More World Mastercard: 10 DragonPass Lounge Visits/Year + Up to 50,000 Bonus Points ($10k Spend in 90 Days), $270 AF @ Bankwest",
+   "title": "More World Mastercard: 10 DragonPass Lounge Visits/Year + 40,000 Bonus Points ($10,000 Spend in 90 Days), $270/Yr Fee @ Bankwest",
    "link": "https://www.ozbargain.com.au/node/989779",
    "url": "https://www.bankwest.com.au/credit-cards/rewards",
-   "votes": 10,
+   "votes": 15,
    "votes_neg": 0,
-   "comments": 8,
+   "comments": 18,
    "expiry": "",
    "categories": [
     "Financial",
     "Airport Lounge",
-    "Bankwest",
     "Credit Card",
-    "DragonPass"
+    "Reward Points"
    ],
    "posted": "2026-12-20T11:20:29Z"
   },
   {
    "node": "989777",
-   "title": "Midea Venus 3.5kW Reverse Cycle Inverter Split System Air Conditioner $839 (Was $1,075) + Delivery (SYD C&C) @ Ople Appliances",
+   "title": "Midea Venus 3.5kW Reverse Cycle Inverter Split System Air Conditioner $839 (Was $1,075) + Delivery ($0 NSW C&C) @ Ople Appliance",
    "link": "https://www.ozbargain.com.au/node/989777",
    "url": "https://ople.com.au/products/midea-3-5-kw-venus-reverse-inverter-air-conditioner-mfag35vb-n-w-1",
-   "votes": 9,
+   "votes": 12,
    "votes_neg": 0,
-   "comments": 12,
+   "comments": 23,
    "expiry": "",
    "categories": [
-    "Home & Garden",
+    "Electrical & Electronics",
     "Air Conditioner",
-    "Midea",
-    "Reverse Cycle"
+    "Midea"
    ],
    "posted": "2026-12-20T10:40:49Z"
   },
   {
    "node": "989776",
-   "title": "[PS5, XBX] The Blood of Dawnwalker Day One Edition $64 (Was $99) + Delivery ($0 C&C/In-Store) @ JB Hi-Fi",
+   "title": "[PS5, XBX] The Blood of Dawnwalker Day One Edition $64 (Was $99) + Delivery ($0 C&C / In-Store) @ JB Hi-Fi",
    "link": "https://www.ozbargain.com.au/node/989776",
    "url": "https://www.jbhifi.com.au/products/playstation-5-the-blood-of-dawnwalker-day-one-edition",
-   "votes": 30,
+   "votes": 37,
    "votes_neg": 0,
-   "comments": 7,
+   "comments": 10,
    "expiry": "",
    "categories": [
     "Gaming",
@@ -182,7 +366,7 @@
    "url": "https://store.eyeconcepts.com.au/products/4-x-dailies-total1-90-pack",
    "votes": 0,
    "votes_neg": 0,
-   "comments": 9,
+   "comments": 11,
    "expiry": "2027-01-11T00:00:00+11:00",
    "categories": [
     "Health & Beauty",
@@ -194,15 +378,17 @@
   },
   {
    "node": "989768",
-   "title": "Woozoo Globe Fan Circulator In-Store $29.99 @ Costco",
+   "title": "Woozoo Globe Fan Circulator In-Store $29.99 @ Costco (Membership Required)",
    "link": "https://www.ozbargain.com.au/node/989768",
    "url": "https://files.ozbargain.com.au/upload/446709/133864/screenshot_2026-12-20_at_5.49.04_pm.png",
-   "votes": 124,
+   "votes": 159,
    "votes_neg": 0,
-   "comments": 43,
+   "comments": 63,
    "expiry": "2027-01-18T00:00:00+11:00",
    "categories": [
-    "Electrical & Electronics"
+    "Electrical & Electronics",
+    "Fan",
+    "Woozoo"
    ],
    "posted": "2026-12-20T10:01:52Z"
   },
@@ -211,9 +397,9 @@
    "title": "Indiana Jones 4-Movie Collection (4K) $9.99 (to Buy) @ Apple TV",
    "link": "https://www.ozbargain.com.au/node/989767",
    "url": "https://tv.apple.com/au/movie-bundle/umc.cmr.its.bun.1y08ypsv99ebae0s1uil2wca9?at=1l3v4gB&ct=website",
-   "votes": 22,
+   "votes": 31,
    "votes_neg": 0,
-   "comments": 16,
+   "comments": 18,
    "expiry": "",
    "categories": [
     "Entertainment",
@@ -227,9 +413,9 @@
    "title": "[PC, Steam] Grand Theft Auto IV: The Complete Edition $8.98 (70% off) @ Steam",
    "link": "https://www.ozbargain.com.au/node/989765",
    "url": "https://store.steampowered.com/app/12210/Grand_Theft_Auto_IV_The_Complete_Edition/",
-   "votes": 67,
+   "votes": 80,
    "votes_neg": 0,
-   "comments": 13,
+   "comments": 19,
    "expiry": "2027-01-05T05:00:00+11:00",
    "categories": [
     "Gaming",
@@ -245,7 +431,7 @@
    "title": "200x Trust Loratadine 10mg Hayfever Relief Medication $24.99 Delivered @ PharmacySavings",
    "link": "https://www.ozbargain.com.au/node/989763",
    "url": "https://pharmacysavings.com.au/products/200x-trust-loratadine-10mg-generic-claratyne-alternate-10mg-eofy",
-   "votes": 3,
+   "votes": 4,
    "votes_neg": 0,
    "comments": 0,
    "expiry": "",
@@ -280,9 +466,9 @@
    "title": "$4 Colonel Collectibles with $10 Minimum Spend - Pickup Only, Online or App Order Only @ KFC",
    "link": "https://www.ozbargain.com.au/node/989761",
    "url": "https://www.kfc.com.au/menu/fomo-wow/colonel-collectible",
-   "votes": 11,
-   "votes_neg": 10,
-   "comments": 39,
+   "votes": 12,
+   "votes_neg": 13,
+   "comments": 41,
    "expiry": "2027-01-05T00:00:00+11:00",
    "categories": [
     "Dining & Takeaway",
@@ -314,7 +500,7 @@
    "title": "Apple AirTag 4-Pack (2nd Gen) + Bonus HyperX Cloud Mini Headset $119 Delivered @ Hub by Triforce",
    "link": "https://www.ozbargain.com.au/node/989758",
    "url": "https://hub.triforce.com.au/product/airtag-2nd-gen-4-pack/",
-   "votes": 21,
+   "votes": 27,
    "votes_neg": 0,
    "comments": 3,
    "expiry": "2026-12-23T00:00:00+11:00",
@@ -385,9 +571,9 @@
    "title": "[SA] Australia vs New Zealand Test Day 5 $10 Tickets, Children Aged 15 & Under Free (Adelaide Oval) @ Cricket Australia Ticketek",
    "link": "https://www.ozbargain.com.au/node/989744",
    "url": "https://hotshow1.ticketek.com.au/shows/show.aspx?sh=TESADO0127",
-   "votes": 57,
+   "votes": 64,
    "votes_neg": 0,
-   "comments": 14,
+   "comments": 22,
    "expiry": "2026-12-22T00:00:00+11:00",
    "categories": [
     "Entertainment",
@@ -472,7 +658,7 @@
    "title": "[PC, Steam, Switch, XSX, XB1, Epic] Dave The Diver - Ichiban's Holiday Pack $1.23 @ Steam, $1.56 @ Xbox, $1.65 @ Nintendo eShop",
    "link": "https://www.ozbargain.com.au/node/989729",
    "url": "https://store.steampowered.com/app/3543180/DAVE_THE_DIVER_Ichibans_Holiday_Content_Pack/",
-   "votes": 39,
+   "votes": 41,
    "votes_neg": 0,
    "comments": 8,
    "expiry": "2027-01-01T00:00:00+11:00",
@@ -508,7 +694,7 @@
    "title": "Free \"WExpress\" Express Shipping on Orders over $49 @ Wild Earth",
    "link": "https://www.ozbargain.com.au/node/989727",
    "url": "https://www.wildearth.com.au/view/sale#/sort:ga_unique_purchases:desc",
-   "votes": 27,
+   "votes": 29,
    "votes_neg": 0,
    "comments": 1,
    "expiry": "",
@@ -593,7 +779,7 @@
    "title": "[PC, Mac, Linux, Steam] Free - Tulpa @ Steam",
    "link": "https://www.ozbargain.com.au/node/989720",
    "url": "https://store.steampowered.com/app/331340/Tulpa/",
-   "votes": 73,
+   "votes": 80,
    "votes_neg": 0,
    "comments": 2,
    "expiry": "",
@@ -646,9 +832,9 @@
    "title": "50% off HOYTS Regular Combo $11.30 @ NAB Goodies (NAB Payment & App Required)",
    "link": "https://www.ozbargain.com.au/node/989717",
    "url": "https://www.hoyts.com.au/nabgoodies",
-   "votes": 75,
+   "votes": 81,
    "votes_neg": 0,
-   "comments": 21,
+   "comments": 24,
    "expiry": "2027-01-14T00:00:00+11:00",
    "categories": [
     "Dining & Takeaway",
@@ -697,9 +883,9 @@
    "title": "10% off Gift Cards: $100 Uber, UberEats / $50 Ultimate Students, Her, Baby & Mum, Beauty & Spa (Max 1 Per Brand) @ Afterpay App",
    "link": "https://www.ozbargain.com.au/node/989713",
    "url": "https://www.afterpay.com/en-AU",
-   "votes": 58,
+   "votes": 61,
    "votes_neg": 0,
-   "comments": 8,
+   "comments": 9,
    "expiry": "",
    "categories": [
     "Other",
@@ -4909,188 +5095,6 @@
     "Biozet Attack"
    ],
    "posted": "2026-12-16T06:04:56Z"
-  },
-  {
-   "node": "989185",
-   "title": "Free Santa Mail Reply Letter + Free Collectable Ornament (1 in 10 Chance of Rare Pip) In-Store @ Australia Post",
-   "link": "https://www.ozbargain.com.au/node/989185",
-   "url": "https://auspost.com.au/campaign-corner/santa-mail-is-back-for-2026",
-   "votes": 6,
-   "votes_neg": 0,
-   "comments": 4,
-   "expiry": "2026-12-21T00:00:00+11:00",
-   "categories": [
-    "Toys & Kids",
-    "Australia Post Santa Mail"
-   ],
-   "posted": "2026-12-16T05:56:35Z"
-  },
-  {
-   "node": "989183",
-   "title": "EB Games: 2 for 1 on Selected Games, Figures & Merch (Cheapest Item Free) @ EB Games",
-   "link": "https://www.ozbargain.com.au/node/989183",
-   "url": "https://www.ebgames.com.au/search?promotions=Buy+1+Get+1+Free",
-   "votes": 7,
-   "votes_neg": 0,
-   "comments": 0,
-   "expiry": "2026-12-27T00:00:00+11:00",
-   "categories": [
-    "Toys & Kids",
-    "Gaming Accessory"
-   ],
-   "posted": "2026-12-16T05:51:48Z"
-  },
-  {
-   "node": "989181",
-   "title": "Optus $395 Prepaid SIM 365 Days for $208, Boost Mobile $300 Prepaid SIM 365 Days for $238 Delivered @ Lucky Mobile",
-   "link": "https://www.ozbargain.com.au/node/989181",
-   "url": "https://luckymobile.com.au/mobile-plus/product/optus-flex-plus-350-prepaid-sim/",
-   "votes": 4,
-   "votes_neg": 0,
-   "comments": 5,
-   "expiry": "2026-12-30T00:00:00+11:00",
-   "categories": [
-    "Mobile",
-    "Boost Mobile",
-    "Boost Mobile $300 Pre-Paid SIM Starter Kit",
-    "Optus",
-    "Optus $395 Pre-Paid SIM Starter Kit"
-   ],
-   "posted": "2026-12-16T05:43:03Z"
-  },
-  {
-   "node": "989180",
-   "title": "4% Cashback on $100 ShopBack Super Swap Gift Cards @ ShopBack",
-   "link": "https://www.ozbargain.com.au/node/989180",
-   "url": "https://www.shopback.com.au/ecommerce/skugroup/sbv_shopbackgiftcardspromo3",
-   "votes": 47,
-   "votes_neg": 0,
-   "comments": 4,
-   "expiry": "",
-   "categories": [
-    "Other",
-    "Cashback",
-    "Gift Card"
-   ],
-   "posted": "2026-12-16T05:35:03Z"
-  },
-  {
-   "node": "989179",
-   "title": "Stanley FatMax V20 Hedge Trimmer 4.0Ah Kit $80.50 Delivered @ Amazon AU",
-   "link": "https://www.ozbargain.com.au/node/989179",
-   "url": "https://www.amazon.com.au/dp/B0D1JNTCB3",
-   "votes": 21,
-   "votes_neg": 0,
-   "comments": 17,
-   "expiry": "2026-12-16T16:48:12+11:00",
-   "categories": [
-    "Home & Garden",
-    "Hedge Trimmer",
-    "Power Tool",
-    "Stanley",
-    "Stanley Fatmax"
-   ],
-   "posted": "2026-12-16T05:31:57Z"
-  },
-  {
-   "node": "989178",
-   "title": "Reebok Workout Plus Sneakers $69.95 (RRP $160) + $10 Delivery ($0 C&C / $150 Order) @ Foot Locker",
-   "link": "https://www.ozbargain.com.au/node/989178",
-   "url": "https://www.footlocker.com.au/en/product/~/244310706304.html",
-   "votes": 6,
-   "votes_neg": 0,
-   "comments": 1,
-   "expiry": "",
-   "categories": [
-    "Fashion & Apparel",
-    "Footwear",
-    "Reebok"
-   ],
-   "posted": "2026-12-16T05:30:03Z"
-  },
-  {
-   "node": "989176",
-   "title": "[NSW] Red Rock Deli Chips 150-165g $1.45, Cadbury Favourites $7, Kirks Soft Drink Cans 10x375mL $8.45 & More @ SPAR",
-   "link": "https://www.ozbargain.com.au/node/989176",
-   "url": "https://www.spar.com.au/sparq",
-   "votes": 4,
-   "votes_neg": 0,
-   "comments": 1,
-   "expiry": "2026-12-30T00:00:00+11:00",
-   "categories": [
-    "Groceries",
-    "Arnott's",
-    "Arnott's Jatz",
-    "Arnott's Shapes",
-    "Asahi Beverages"
-   ],
-   "posted": "2026-12-16T05:19:35Z"
-  },
-  {
-   "node": "989175",
-   "title": "Samsung 32\" F6000 FHD Smart TV 2025 $267 (with Price Beat) + Additional $15 off with Click and Collect @ The Good Guys",
-   "link": "https://www.ozbargain.com.au/node/989175",
-   "url": "https://www.thegoodguys.com.au/samsung-32-inches-f6000-fhd-smart-tv-2025-ua32f6000fwxxy?srsltid=AY6E960i4in40vvOSwpGkjTIQHqZxy3qEA8zZKTpGQdI5_7dNpOzGAiit2s",
-   "votes": 3,
-   "votes_neg": 0,
-   "comments": 18,
-   "expiry": "2026-12-17T00:00:00+11:00",
-   "categories": [
-    "Electrical & Electronics",
-    "Samsung 32"
-   ],
-   "posted": "2026-12-16T05:19:00Z"
-  },
-  {
-   "node": "989174",
-   "title": "10% Cashback on HOYTS Gift Cards + [Westpac, StG, BoM, BSA] 10% Bonus Cashback @ ShopBack",
-   "link": "https://www.ozbargain.com.au/node/989174",
-   "url": "https://www.shopback.com.au/ecommerce/skugroup/SBV_HOYTSGiftCardsPromo",
-   "votes": 10,
-   "votes_neg": 0,
-   "comments": 1,
-   "expiry": "2026-12-19T00:00:00+11:00",
-   "categories": [
-    "Entertainment",
-    "Cashback",
-    "Gift Card",
-    "Hoyts"
-   ],
-   "posted": "2026-12-16T05:16:34Z"
-  },
-  {
-   "node": "989171",
-   "title": "10% Cashback on Event Cinemas Gift Cards + [Westpac, StG, BoM, BSA] 10% Bonus Cashback @ ShopBack",
-   "link": "https://www.ozbargain.com.au/node/989171",
-   "url": "https://www.shopback.com.au/ecommerce/skugroup/SBV_EventCinemasGiftCardsPromo",
-   "votes": 8,
-   "votes_neg": 0,
-   "comments": 0,
-   "expiry": "2026-12-19T00:00:00+11:00",
-   "categories": [
-    "Entertainment",
-    "Cashback",
-    "Event Cinemas",
-    "Gift Card"
-   ],
-   "posted": "2026-12-16T05:11:10Z"
-  },
-  {
-   "node": "989168",
-   "title": "50% off Smash Icon Bottles: 1.1L $20 (Was $40), 475ml Kids $15 (Was $30) + $10 Delivery ($0 with $75 Order) @ Smash",
-   "link": "https://www.ozbargain.com.au/node/989168",
-   "url": "https://smashproducts.com.au/products/reusable-ceramic-icon-water-bottle-1-1l-lilac",
-   "votes": 3,
-   "votes_neg": 0,
-   "comments": 2,
-   "expiry": "2026-12-22T00:00:00+11:00",
-   "categories": [
-    "Home & Garden",
-    "Drink Bottle",
-    "Insulated Bottle",
-    "Smash"
-   ],
-   "posted": "2026-12-16T05:00:12Z"
   }
  ]
 }
