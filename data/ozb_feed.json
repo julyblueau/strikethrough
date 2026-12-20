@@ -1,19 +1,402 @@
 {
- "fetched": "2026-12-20T05:21:09Z",
+ "fetched": "2026-12-20T14:41:04Z",
  "source": "OzBargain deals RSS",
  "items": [
   {
-   "node": "989730",
-   "title": "[SUBS] The Take (2027) Movie Coming to Netflix 15th Jan @ Netflix",
-   "link": "https://www.ozbargain.com.au/node/989730",
-   "url": "https://www.netflix.com/au/title/81289270",
-   "votes": 4,
+   "node": "989795",
+   "title": "25% off RRP Storewide, 50% off Selected Penrite Engine Oils (e.g. Full Synthetic 5W-30 6L $45.49) @ Supercheap Auto",
+   "link": "https://www.ozbargain.com.au/node/989795",
+   "url": "https://www.supercheapauto.com.au/",
+   "votes": 2,
    "votes_neg": 0,
-   "comments": 1,
+   "comments": 0,
+   "expiry": "2026-12-23T00:00:00+11:00",
+   "categories": [
+    "Automotive",
+    "Automotive Accessory",
+    "Automotive Parts",
+    "Car Accessory",
+    "Car Care"
+   ],
+   "posted": "2026-12-20T14:19:01Z"
+  },
+  {
+   "node": "989790",
+   "title": "[iOS] Treekling Plus Christmas Tree Decorator – 1 Year Free (Was $2.99) for 500 New Subscribers @ Apple App Store",
+   "link": "https://www.ozbargain.com.au/node/989790",
+   "url": "https://apps.apple.com/au/app/treekling-christmas-tree-deco/id6847148268",
+   "votes": 2,
+   "votes_neg": 0,
+   "comments": 12,
+   "expiry": "2026-12-26T19:00:00+11:00",
+   "categories": [
+    "Mobile",
+    "Christmas",
+    "iOS App",
+    "Treekling"
+   ],
+   "posted": "2026-12-20T12:28:42Z"
+  },
+  {
+   "node": "989787",
+   "title": "Etihad Business to Europe Return: SYD - Frankfurt $5811, Paris $6026, MEL - Frankfurt $6154, London $6332 & More Dec - Apr @ BTF",
+   "link": "https://www.ozbargain.com.au/node/989787",
+   "url": "https://www.beatthatflight.com.au/deals/etihad-business-class-to-europe-sydney-from-5811-melbourne-from-6154-return-dec-2026-apr-2027",
+   "votes": 1,
+   "votes_neg": 0,
+   "comments": 0,
+   "expiry": "",
+   "categories": [
+    "Travel",
+    "Abu Dhabi",
+    "Airfare",
+    "Amsterdam",
+    "Asia"
+   ],
+   "posted": "2026-12-20T11:51:54Z"
+  },
+  {
+   "node": "989779",
+   "title": "More World Mastercard: 10 DragonPass Lounge Visits/Year + Up to 50,000 Bonus Points ($10k Spend in 90 Days), $270 AF",
+   "link": "https://www.ozbargain.com.au/node/989779",
+   "url": "https://www.bankwest.com.au/credit-cards/rewards",
+   "votes": 7,
+   "votes_neg": 0,
+   "comments": 8,
+   "expiry": "",
+   "categories": [
+    "Financial",
+    "Airport Lounge",
+    "Bankwest",
+    "Credit Card",
+    "DragonPass"
+   ],
+   "posted": "2026-12-20T11:20:29Z"
+  },
+  {
+   "node": "989777",
+   "title": "Midea Venus 3.5kW Reverse Cycle Inverter Split System Air Conditioner $839 (Was $1,075) + Delivery (SYD C&C) @ Ople Appliances",
+   "link": "https://www.ozbargain.com.au/node/989777",
+   "url": "https://ople.com.au/products/midea-3-5-kw-venus-reverse-inverter-air-conditioner-mfag35vb-n-w-1",
+   "votes": 6,
+   "votes_neg": 0,
+   "comments": 12,
+   "expiry": "",
+   "categories": [
+    "Home & Garden",
+    "Air Conditioner",
+    "Midea",
+    "Reverse Cycle"
+   ],
+   "posted": "2026-12-20T10:40:49Z"
+  },
+  {
+   "node": "989776",
+   "title": "[PS5, XBX] The Blood of Dawnwalker Day One Edition $64 (Was $99) + Delivery ($0 C&C/In-Store) @ JB Hi-Fi",
+   "link": "https://www.ozbargain.com.au/node/989776",
+   "url": "https://www.jbhifi.com.au/products/playstation-5-the-blood-of-dawnwalker-day-one-edition",
+   "votes": 27,
+   "votes_neg": 0,
+   "comments": 7,
+   "expiry": "",
+   "categories": [
+    "Gaming",
+    "Bandai Namco Entertainment",
+    "Physical Media (Video Game)",
+    "PS5 Game",
+    "The Blood of Dawnwalker"
+   ],
+   "posted": "2026-12-20T10:28:27Z"
+  },
+  {
+   "node": "989774",
+   "title": "4x Dailies Total1 90-Pack Contact Lenses (6-Month Supply) $399 Delivered ($99.75/Box) @ Eye Concepts",
+   "link": "https://www.ozbargain.com.au/node/989774",
+   "url": "https://store.eyeconcepts.com.au/products/4-x-dailies-total1-90-pack",
+   "votes": 0,
+   "votes_neg": 0,
+   "comments": 7,
+   "expiry": "2027-01-11T00:00:00+11:00",
+   "categories": [
+    "Health & Beauty",
+    "Alcon",
+    "Contact Lens",
+    "Dailies Total1"
+   ],
+   "posted": "2026-12-20T10:24:13Z"
+  },
+  {
+   "node": "989768",
+   "title": "Woozoo Globe Fan Circulator In-Store $29.99 @ Costco",
+   "link": "https://www.ozbargain.com.au/node/989768",
+   "url": "https://files.ozbargain.com.au/upload/446709/133864/screenshot_2026-12-20_at_5.49.04_pm.png",
+   "votes": 100,
+   "votes_neg": 0,
+   "comments": 36,
+   "expiry": "2027-01-18T00:00:00+11:00",
+   "categories": [
+    "Electrical & Electronics"
+   ],
+   "posted": "2026-12-20T10:01:52Z"
+  },
+  {
+   "node": "989767",
+   "title": "Indiana Jones 4-Movie Collection (4K) $9.99 (to Buy) @ Apple TV",
+   "link": "https://www.ozbargain.com.au/node/989767",
+   "url": "https://tv.apple.com/au/movie-bundle/umc.cmr.its.bun.1y08ypsv99ebae0s1uil2wca9?at=1l3v4gB&ct=website",
+   "votes": 20,
+   "votes_neg": 0,
+   "comments": 15,
    "expiry": "",
    "categories": [
     "Entertainment",
-    "Streaming Service Addition"
+    "Movie",
+    "Video on Demand"
+   ],
+   "posted": "2026-12-20T10:01:26Z"
+  },
+  {
+   "node": "989765",
+   "title": "[PC, Steam] Grand Theft Auto IV: The Complete Edition $8.98 (70% off) @ Steam",
+   "link": "https://www.ozbargain.com.au/node/989765",
+   "url": "https://store.steampowered.com/app/12210/Grand_Theft_Auto_IV_The_Complete_Edition/",
+   "votes": 59,
+   "votes_neg": 0,
+   "comments": 12,
+   "expiry": "2027-01-05T05:00:00+11:00",
+   "categories": [
+    "Gaming",
+    "Grand Theft Auto IV",
+    "PC Game",
+    "Rockstar Games",
+    "Steam Game"
+   ],
+   "posted": "2026-12-20T09:33:42Z"
+  },
+  {
+   "node": "989763",
+   "title": "200x Trust Loratadine 10mg Hayfever Relief Medication $24.99 Delivered @ PharmacySavings",
+   "link": "https://www.ozbargain.com.au/node/989763",
+   "url": "https://pharmacysavings.com.au/products/200x-trust-loratadine-10mg-generic-claratyne-alternate-10mg-eofy",
+   "votes": 3,
+   "votes_neg": 0,
+   "comments": 0,
+   "expiry": "",
+   "categories": [
+    "Health & Beauty",
+    "Antihistamine",
+    "Loratadine",
+    "Trust",
+    "Trust Loratadine Antihistamine"
+   ],
+   "posted": "2026-12-20T09:06:33Z"
+  },
+  {
+   "node": "989762",
+   "title": "LeapFrog LeapGlobe Touch $15 + Delivery (Was $78.99) @ Kogan",
+   "link": "https://www.ozbargain.com.au/node/989762",
+   "url": "https://www.kogan.com/au/buy/leapfrog-leapglobe-touch-03417766159038/",
+   "votes": 2,
+   "votes_neg": 0,
+   "comments": 5,
+   "expiry": "",
+   "categories": [
+    "Toys & Kids",
+    "LeapFrog",
+    "LeapFrog LeapGlobe Touch",
+    "World Globe"
+   ],
+   "posted": "2026-12-20T08:52:06Z"
+  },
+  {
+   "node": "989761",
+   "title": "$4 Colonel Collectibles with $10 Minimum Spend - Pickup Only, Online or App Order Only @ KFC",
+   "link": "https://www.ozbargain.com.au/node/989761",
+   "url": "https://www.kfc.com.au/menu/fomo-wow/colonel-collectible",
+   "votes": 11,
+   "votes_neg": 8,
+   "comments": 35,
+   "expiry": "2027-01-05T00:00:00+11:00",
+   "categories": [
+    "Dining & Takeaway",
+    "Fast Food",
+    "Toy"
+   ],
+   "posted": "2026-12-20T08:06:52Z"
+  },
+  {
+   "node": "989760",
+   "title": "[NSW] Sungrow Home Solar 8kW Inverter + 30kWh Battery $6499 Installed Sydney Only @ Solar Battery & Solar Panel Group",
+   "link": "https://www.ozbargain.com.au/node/989760",
+   "url": "https://solarbattery.au/",
+   "votes": 1,
+   "votes_neg": 0,
+   "comments": 7,
+   "expiry": "",
+   "categories": [
+    "Electrical & Electronics",
+    "Solar Battery",
+    "Solar Inverter",
+    "Solar Rebate",
+    "Sungrow"
+   ],
+   "posted": "2026-12-20T08:06:16Z"
+  },
+  {
+   "node": "989758",
+   "title": "Apple AirTag 4-Pack (2nd Gen) + Bonus HyperX Cloud Mini Headset $119 Delivered @ Hub by Triforce",
+   "link": "https://www.ozbargain.com.au/node/989758",
+   "url": "https://hub.triforce.com.au/product/airtag-2nd-gen-4-pack/",
+   "votes": 17,
+   "votes_neg": 0,
+   "comments": 3,
+   "expiry": "2026-12-23T00:00:00+11:00",
+   "categories": [
+    "Electrical & Electronics",
+    "Apple",
+    "Apple AirTag 2nd Gen",
+    "Bluetooth Tracker",
+    "Headset"
+   ],
+   "posted": "2026-12-20T07:52:10Z"
+  },
+  {
+   "node": "989756",
+   "title": "Reolink Home Hub with 4x Argus 3 Pro Wireless Security System with Wi-Fi Solar $449 Delivered / C&C / In-Store @ Bunnings",
+   "link": "https://www.ozbargain.com.au/node/989756",
+   "url": "https://www.bunnings.com.au/reolink-home-hub-with-4x-argus-3-pro-wireless-security-system-with-wi-fi-solar-battery-standalone-camera_p1101637",
+   "votes": 13,
+   "votes_neg": 0,
+   "comments": 5,
+   "expiry": "",
+   "categories": [
+    "Electrical & Electronics",
+    "Reolink",
+    "Reolink Argus 3 Pro",
+    "Reolink Home Hub",
+    "Security Camera"
+   ],
+   "posted": "2026-12-20T07:04:18Z"
+  },
+  {
+   "node": "989753",
+   "title": "Thermaltake TH240 V2 ARGB 240mm AIO CPU Cooler $25 + Delivery ($0 NSW C&C / In-Store) @ Mwave",
+   "link": "https://www.ozbargain.com.au/node/989753",
+   "url": "https://www.mwave.com.au/products/thermaltake-th240-v2-argb-sync-edition-liquid-cpu-cooler-ac68939",
+   "votes": 56,
+   "votes_neg": 0,
+   "comments": 22,
+   "expiry": "2026-12-20T19:19:00+11:00",
+   "categories": [
+    "Computing",
+    "AIO Cooler",
+    "Computer Component",
+    "CPU Cooler",
+    "Thermaltake"
+   ],
+   "posted": "2026-12-20T06:38:16Z"
+  },
+  {
+   "node": "989752",
+   "title": "nbn 100/20 or 500/50 $68.90/Month for 12 Months (New Customers, $85.90/Month Ongoing) @ Kogan Internet",
+   "link": "https://www.ozbargain.com.au/node/989752",
+   "url": "https://www.koganinternet.com.au/",
+   "votes": 12,
+   "votes_neg": 0,
+   "comments": 11,
+   "expiry": "2027-01-18T00:00:00+11:00",
+   "categories": [
+    "Internet",
+    "Boxing Day",
+    "Broadband",
+    "nbn"
+   ],
+   "posted": "2026-12-20T06:32:29Z"
+  },
+  {
+   "node": "989744",
+   "title": "[SA] Australia vs New Zealand Test Day 5 $10 Tickets, Children Aged 15 & Under Free (Adelaide Oval) @ Cricket Australia Ticketek",
+   "link": "https://www.ozbargain.com.au/node/989744",
+   "url": "https://hotshow1.ticketek.com.au/shows/show.aspx?sh=TESADO0127",
+   "votes": 53,
+   "votes_neg": 0,
+   "comments": 12,
+   "expiry": "2026-12-22T00:00:00+11:00",
+   "categories": [
+    "Entertainment",
+    "Cricket",
+    "Sports Ticket",
+    "Test Cricket"
+   ],
+   "posted": "2026-12-20T06:15:10Z"
+  },
+  {
+   "node": "989738",
+   "title": "Etihad Business Class One Way Sydney to Munich $3,850 (27, 29, 31 Dec) @ Etihad",
+   "link": "https://www.ozbargain.com.au/node/989738",
+   "url": "https://www.etihad.com/en-au/",
+   "votes": 15,
+   "votes_neg": 0,
+   "comments": 8,
+   "expiry": "2027-01-01T00:00:00+11:00",
+   "categories": [
+    "Travel",
+    "Airfare",
+    "Business Class",
+    "Europe",
+    "Germany"
+   ],
+   "posted": "2026-12-20T05:47:18Z"
+  },
+  {
+   "node": "989734",
+   "title": "Belkin UltraCharge 10,000mAh 45W Power Bank w/ Integrated Cable $49.99 (RRP $89.95) + Delivery ($0 Prime/ $59 Spend) @ Amazon AU",
+   "link": "https://www.ozbargain.com.au/node/989734",
+   "url": "https://www.amazon.com.au/dp/B0FRFSBC9X",
+   "votes": 10,
+   "votes_neg": 0,
+   "comments": 0,
+   "expiry": "2027-01-01T00:00:00+11:00",
+   "categories": [
+    "Electrical & Electronics",
+    "10000mAh",
+    "Belkin",
+    "Belkin BPB035fqBK",
+    "Power Bank"
+   ],
+   "posted": "2026-12-20T05:32:00Z"
+  },
+  {
+   "node": "989732",
+   "title": "Gaming PC: AMD 9600X, Asus RTX 5060 Ti 16GB, B650M, 32GB RAM, 1TB SSD $2543 | RX 9060XT 16GB $2127 + Del ($0 NSW C&C) @ UMKLOGIX",
+   "link": "https://www.ozbargain.com.au/node/989732",
+   "url": "https://umklogix.com.au/product/gt-hyper-amd-am5-custom-gaming-pc/?configuration=0243e82772047b043e7460b37f4d9155",
+   "votes": 22,
+   "votes_neg": 0,
+   "comments": 16,
+   "expiry": "",
+   "categories": [
+    "Computing",
+    "Boxing Day",
+    "Computer",
+    "Desktop Computer"
+   ],
+   "posted": "2026-12-20T05:26:09Z"
+  },
+  {
+   "node": "989730",
+   "title": "[SUBS] The Take (2027) Movie Streaming @ Netflix",
+   "link": "https://www.ozbargain.com.au/node/989730",
+   "url": "https://www.netflix.com/au/title/81289270",
+   "votes": 10,
+   "votes_neg": 0,
+   "comments": 6,
+   "expiry": "",
+   "categories": [
+    "Entertainment",
+    "Movie",
+    "Streaming Service Addition",
+    "Video on Demand"
    ],
    "posted": "2026-12-20T05:02:34Z"
   },
@@ -22,9 +405,9 @@
    "title": "[PC, Steam, Switch, XSX, XB1, Epic] Dave The Diver - Ichiban's Holiday Pack $1.23 @ Steam, $1.56 @ Xbox, $1.65 @ Nintendo eShop",
    "link": "https://www.ozbargain.com.au/node/989729",
    "url": "https://store.steampowered.com/app/3543180/DAVE_THE_DIVER_Ichibans_Holiday_Content_Pack/",
-   "votes": 2,
+   "votes": 38,
    "votes_neg": 0,
-   "comments": 0,
+   "comments": 8,
    "expiry": "2027-01-01T00:00:00+11:00",
    "categories": [
     "Gaming",
@@ -40,30 +423,31 @@
    "title": "[PC, Steam, PS5​, XSX] Dune: Awakening from $37.47 (50% off PC, 30% off Console) @ Steam / Xbox / PlayStation Store",
    "link": "https://www.ozbargain.com.au/node/989728",
    "url": "https://play.duneawakening.com/",
-   "votes": 1,
+   "votes": 4,
    "votes_neg": 0,
    "comments": 1,
-   "expiry": "2027-01-05T00:00:00+11:00",
+   "expiry": "2027-01-05T05:00:00+11:00",
    "categories": [
     "Gaming",
+    "Dune: Awakening",
+    "Funcom",
     "PC Game",
-    "PS5 Game",
-    "Steam Game",
-    "Video Game"
+    "PS5 Game"
    ],
    "posted": "2026-12-20T04:37:55Z"
   },
   {
    "node": "989727",
-   "title": "Free Express Shipping on Orders over $49 @ Wild Earth",
+   "title": "Free \"WExpress\" Express Shipping on Orders over $49 @ Wild Earth",
    "link": "https://www.ozbargain.com.au/node/989727",
    "url": "https://www.wildearth.com.au/view/sale#/sort:ga_unique_purchases:desc",
-   "votes": 6,
+   "votes": 26,
    "votes_neg": 0,
-   "comments": 0,
+   "comments": 1,
    "expiry": "",
    "categories": [
-    "Sports & Outdoors"
+    "Sports & Outdoors",
+    "Free Shipping"
    ],
    "posted": "2026-12-20T04:30:59Z"
   },
@@ -72,9 +456,9 @@
    "title": "HP HyperX OMEN 35L Gaming PC: Intel Ultra 7 270K CPU, 32GB RAM, 1TB SSD, RTX 5070 Ti GPU $3699.20 Delivered @ HP eBay",
    "link": "https://www.ozbargain.com.au/node/989726",
    "url": "https://www.ebay.com.au/itm/366393706405",
-   "votes": 5,
+   "votes": 7,
    "votes_neg": 0,
-   "comments": 9,
+   "comments": 13,
    "expiry": "",
    "categories": [
     "Computing",
@@ -90,9 +474,9 @@
    "title": "Scrub Daddy or Scrub Mommy Kitchen Scourer $3.99 ea @ ALDI",
    "link": "https://www.ozbargain.com.au/node/989725",
    "url": "https://www.aldi.com.au/product/scrub-daddy-kitchen-scrub-000000000480252001",
-   "votes": 5,
+   "votes": 15,
    "votes_neg": 0,
-   "comments": 4,
+   "comments": 13,
    "expiry": "2027-01-09T00:00:00+11:00",
    "categories": [
     "Home & Garden",
@@ -108,13 +492,16 @@
    "title": "Samsung Odyssey G6 27\" QHD 350Hz IPS Gaming Monitor $397 In-Store @ Officeworks",
    "link": "https://www.ozbargain.com.au/node/989723",
    "url": "https://www.officeworks.com.au/shop/officeworks/p/samsung-odyssey-27-350hz-1ms-ips-gaming-monitor-sm27g60f",
-   "votes": 4,
+   "votes": 10,
    "votes_neg": 0,
-   "comments": 4,
+   "comments": 9,
    "expiry": "",
    "categories": [
     "Computing",
-    "Samsung Odyssey G6"
+    "27inch",
+    "Computer Peripheral",
+    "Gaming Monitor",
+    "IPS Monitor"
    ],
    "posted": "2026-12-20T04:04:06Z"
   },
@@ -123,9 +510,9 @@
    "title": "Anko Kingston Christmas Tree 1.8m $25 (Was $39) + Delivery ($0 C&C/ in-Store) @ Kmart & Target",
    "link": "https://www.ozbargain.com.au/node/989721",
    "url": "https://www.target.com.au/p/anko-1-82m-6ft-kingston-christmas-tree-c/72785539",
-   "votes": 6,
+   "votes": 14,
    "votes_neg": 0,
-   "comments": 1,
+   "comments": 2,
    "expiry": "",
    "categories": [
     "Home & Garden",
@@ -139,9 +526,9 @@
    "title": "[PC, Mac, Linux, Steam] Free - Tulpa @ Steam",
    "link": "https://www.ozbargain.com.au/node/989720",
    "url": "https://store.steampowered.com/app/331340/Tulpa/",
-   "votes": 27,
+   "votes": 67,
    "votes_neg": 0,
-   "comments": 1,
+   "comments": 2,
    "expiry": "",
    "categories": [
     "Gaming",
@@ -192,9 +579,9 @@
    "title": "50% off HOYTS Regular Combo $11.30 @ NAB Goodies (NAB Payment & App Required)",
    "link": "https://www.ozbargain.com.au/node/989717",
    "url": "https://www.hoyts.com.au/nabgoodies",
-   "votes": 31,
+   "votes": 72,
    "votes_neg": 0,
-   "comments": 12,
+   "comments": 21,
    "expiry": "2027-01-14T00:00:00+11:00",
    "categories": [
     "Dining & Takeaway",
@@ -209,7 +596,7 @@
    "title": "[PC, XB1, XSX] Free Game: Bebok Invasion @ Xbox",
    "link": "https://www.ozbargain.com.au/node/989716",
    "url": "https://www.xbox.com/en-US/games/store/bebok-invasion/9nmsm9fhgqx4",
-   "votes": 34,
+   "votes": 62,
    "votes_neg": 0,
    "comments": 0,
    "expiry": "",
@@ -243,9 +630,9 @@
    "title": "10% off Gift Cards: $100 Uber, UberEats / $50 Ultimate Students, Her, Baby & Mum, Beauty & Spa (Max 1 Per Brand) @ Afterpay App",
    "link": "https://www.ozbargain.com.au/node/989713",
    "url": "https://www.afterpay.com/en-AU",
-   "votes": 27,
+   "votes": 56,
    "votes_neg": 0,
-   "comments": 3,
+   "comments": 8,
    "expiry": "",
    "categories": [
     "Other",
@@ -261,9 +648,9 @@
    "title": "[Uber One] $20 off $40 Spend on Grocery Orders @ Uber Eats",
    "link": "https://www.ozbargain.com.au/node/989712",
    "url": "https://www.ubereats.com/au",
-   "votes": 18,
+   "votes": 29,
    "votes_neg": 0,
-   "comments": 10,
+   "comments": 11,
    "expiry": "",
    "categories": [
     "Groceries",
@@ -276,9 +663,9 @@
    "title": "[Switch] Hogwarts Legacy $8.99 (90% off) @ Nintendo eShop",
    "link": "https://www.ozbargain.com.au/node/989711",
    "url": "https://ec.nintendo.com/AU/en/titles/70010000062277",
-   "votes": 25,
+   "votes": 44,
    "votes_neg": 0,
-   "comments": 16,
+   "comments": 21,
    "expiry": "2027-01-01T00:00:00+11:00",
    "categories": [
     "Gaming",
@@ -294,9 +681,9 @@
    "title": "ToolPRO Christmas Advent Calendar 2026 Tool Kit $29 (Was $58.99) + Delivery ($0 C&C / in-Store) @ Supercheap Auto",
    "link": "https://www.ozbargain.com.au/node/989710",
    "url": "https://www.supercheapauto.com.au/p/toolpro-toolpro-christmas-advent-calendar-2026-tool-kit/740339.html",
-   "votes": 23,
+   "votes": 38,
    "votes_neg": 0,
-   "comments": 11,
+   "comments": 16,
    "expiry": "",
    "categories": [
     "Home & Garden",
@@ -362,9 +749,9 @@
    "title": "Bulknews EU Usenet Blocks 6TB €14.99 (~A$24.77), 12TB €30 (~A$49.53) @ Bulknews",
    "link": "https://www.ozbargain.com.au/node/989703",
    "url": "https://www.bulknews.eu/usenet-plans/",
-   "votes": 29,
+   "votes": 39,
    "votes_neg": 0,
-   "comments": 32,
+   "comments": 37,
    "expiry": "2026-12-27T00:00:00+11:00",
    "categories": [
     "Internet",
@@ -395,9 +782,9 @@
    "title": "20% off Tropical Pink & Wild Rose YETI Tumblers & Drink Bottles (Member's Price) + $12 Delivery ($0 with $100 Spend) @ Macpac",
    "link": "https://www.ozbargain.com.au/node/989699",
    "url": "https://www.macpac.com.au/brands/yeti?search_term=Yeti",
-   "votes": 24,
+   "votes": 28,
    "votes_neg": 0,
-   "comments": 10,
+   "comments": 13,
    "expiry": "",
    "categories": [
     "Home & Garden",
@@ -430,9 +817,9 @@
    "title": "Full Boar 40% Off: 9pc Recip Blades $24, 10pc Multi-Tool $45, 25pk 125mm Metal Discs $29.98 + Del ($0 C&C / in-Store) @ Bunnings",
    "link": "https://www.ozbargain.com.au/node/989694",
    "url": "https://www.bunnings.com.au/full-boar-230mm-reciprocation-saw-blades-assorted-set-9-piece_p1113440",
-   "votes": 52,
+   "votes": 58,
    "votes_neg": 0,
-   "comments": 21,
+   "comments": 24,
    "expiry": "",
    "categories": [
     "Home & Garden",
@@ -448,7 +835,7 @@
    "title": "Mercenary Day Slay Ride Local Flavor Weapon Skin for Borderlands 4 @ Gearbox Software",
    "link": "https://www.ozbargain.com.au/node/989692",
    "url": "https://shift.gearboxsoftware.com/rewards",
-   "votes": 43,
+   "votes": 57,
    "votes_neg": 0,
    "comments": 0,
    "expiry": "",
@@ -4707,377 +5094,6 @@
     "Android"
    ],
    "posted": "2026-12-16T01:45:31Z"
-  },
-  {
-   "node": "989145",
-   "title": "AMD Ryzen 7 5700x AM4 Processor Was $214 Now $244 (RRP $299) Delivered / VIC, SA C&C @ Centre Com",
-   "link": "https://www.ozbargain.com.au/node/989145",
-   "url": "https://www.centrecom.com.au/amd-ryzen-7-5700x-8c16t-46ghz-36mb-cache-am4-65w-without-cooler",
-   "votes": 38,
-   "votes_neg": 0,
-   "comments": 44,
-   "expiry": "2026-12-25T00:00:00+11:00",
-   "categories": [
-    "Computing",
-    "AM4",
-    "AMD",
-    "AMD Ryzen 7 5700X",
-    "Boxing Day"
-   ],
-   "posted": "2026-12-16T00:42:38Z"
-  },
-  {
-   "node": "989144",
-   "title": "15% off $50, $70, $100 and $250 Event Cinemas eGift Cards for Cinebuzz Members @ Event Cinemas (Free Membership Required)",
-   "link": "https://www.ozbargain.com.au/node/989144",
-   "url": "https://giftshop.eventcinemas.com.au/Category/2026GiftCardSale",
-   "votes": 15,
-   "votes_neg": 0,
-   "comments": 1,
-   "expiry": "2026-12-22T23:59:00+11:00",
-   "categories": [
-    "Entertainment",
-    "Gift Card"
-   ],
-   "posted": "2026-12-16T00:39:10Z"
-  },
-  {
-   "node": "989143",
-   "title": "Google Pixel 11 Pro XL 256GB $1439 Delivered @ OzMobiles (Price Beat $1367.05 @ Officeworks)",
-   "link": "https://www.ozbargain.com.au/node/989143",
-   "url": "https://ozmobiles.com.au/products/pixel-11-pro-xl-256gb?variant=46540448202902",
-   "votes": 26,
-   "votes_neg": 0,
-   "comments": 20,
-   "expiry": "",
-   "categories": [
-    "Mobile",
-    "Google",
-    "Google Pixel 11 Pro XL",
-    "Mobile Phone",
-    "Android"
-   ],
-   "posted": "2026-12-16T00:37:49Z"
-  },
-  {
-   "node": "989141",
-   "title": "Acer Aspire 7 15.6-inch i5-13420H, 16GB, 512GB SSD, RTX3050 6GB Gaming Laptop $898 + Delivery ($0 C&C/In-Store) @ Harvey Norman",
-   "link": "https://www.ozbargain.com.au/node/989141",
-   "url": "https://www.harveynorman.com.au/acer-aspire-7-15-6-inch-i5-13420h-16gb-512gb-ssd-rtx3050-6gb-gaming-laptop.html",
-   "votes": 50,
-   "votes_neg": 0,
-   "comments": 33,
-   "expiry": "2026-12-24T00:00:00+11:00",
-   "categories": [
-    "Computing",
-    "Acer",
-    "Computer",
-    "Gaming Laptop",
-    "Laptop"
-   ],
-   "posted": "2026-12-16T00:32:20Z"
-  },
-  {
-   "node": "989132",
-   "title": "[PS4, PS5] Resident Evil 4 (2023) $13.73 (75% Off) @ PlayStation",
-   "link": "https://www.ozbargain.com.au/node/989132",
-   "url": "https://store.playstation.com/en-au/product/EP0102-PPSA07412_00-RE4RMAINGAME0000",
-   "votes": 16,
-   "votes_neg": 0,
-   "comments": 16,
-   "expiry": "2027-01-09T10:59:00+11:00",
-   "categories": [
-    "Gaming",
-    "Capcom",
-    "PS4 Game",
-    "PS5 Game",
-    "Resident Evil 4 (2023)"
-   ],
-   "posted": "2026-12-15T23:28:19Z"
-  },
-  {
-   "node": "989128",
-   "title": "[PC, Epic] Free - Courier of the Dead @ Epic Games",
-   "link": "https://www.ozbargain.com.au/node/989128",
-   "url": "https://store.epicgames.com/p/courier-of-the-dead-a4dcd9",
-   "votes": 118,
-   "votes_neg": 0,
-   "comments": 7,
-   "expiry": "2027-01-04T10:00:00+11:00",
-   "categories": [
-    "Gaming",
-    "Courier of The Dead",
-    "Video Game",
-    "Yela Studios"
-   ],
-   "posted": "2026-12-15T23:02:58Z"
-  },
-  {
-   "node": "989121",
-   "title": "RENPHO Digital Bathroom Scale for Body Weight $25.99 (RRP $101.58) + Delivery ($0 Prime/$59 Spend) @ Renpho via Amazon AU",
-   "link": "https://www.ozbargain.com.au/node/989121",
-   "url": "https://www.amazon.com.au/dp/B07S9PTLNZ",
-   "votes": 16,
-   "votes_neg": 0,
-   "comments": 33,
-   "expiry": "",
-   "categories": [
-    "Electrical & Electronics",
-    "Bathroom Scale",
-    "RENPHO"
-   ],
-   "posted": "2026-12-15T21:35:19Z"
-  },
-  {
-   "node": "989112",
-   "title": "Coles Mobile 35GB (70GB First 3 Recharges) 28-Day Prepaid Starter Pack $10 Delivered or In-Store (Ongoing $30/28-Day) @ Coles",
-   "link": "https://www.ozbargain.com.au/node/989112",
-   "url": "https://colesmobile.com.au/home/left-image/product/82",
-   "votes": 35,
-   "votes_neg": 0,
-   "comments": 14,
-   "expiry": "2027-01-06T00:00:00+11:00",
-   "categories": [
-    "Mobile",
-    "eSIM",
-    "Prepaid Mobile Plan",
-    "SIM Card"
-   ],
-   "posted": "2026-12-15T20:11:23Z"
-  },
-  {
-   "node": "989111",
-   "title": "[Android] Star Wars: KOTOR $6.80 (Was $16.99), KOTOR II $10 (Was $24.99) @ Google Play",
-   "link": "https://www.ozbargain.com.au/node/989111",
-   "url": "https://play.google.com/store/apps/details?id=com.aspyr.swkotor",
-   "votes": 16,
-   "votes_neg": 0,
-   "comments": 16,
-   "expiry": "",
-   "categories": [
-    "Gaming",
-    "Android App",
-    "Android Game",
-    "Lucasfilm Games",
-    "Star Wars: Knights of The Old Republic"
-   ],
-   "posted": "2026-12-15T20:06:24Z"
-  },
-  {
-   "node": "989109",
-   "title": "50% off Single Origin Coffee Beans 1kg: Brazil $30.65, Guatemala $34.99 + Delivery ($0 VIC C&C/ $99 Order) @ Lime Blue Coffee",
-   "link": "https://www.ozbargain.com.au/node/989109",
-   "url": "https://limebluecoffee.com/collections/fresh-coffee",
-   "votes": 0,
-   "votes_neg": 0,
-   "comments": 0,
-   "expiry": "2027-01-06T00:00:00+11:00",
-   "categories": [
-    "Groceries",
-    "Boxing Day",
-    "Christmas",
-    "Coffee",
-    "Coffee Beans"
-   ],
-   "posted": "2026-12-15T19:26:13Z"
-  },
-  {
-   "node": "989101",
-   "title": "Nintendo Switch 2 $619.25 Delivered @ Mwave",
-   "link": "https://www.ozbargain.com.au/node/989101",
-   "url": "https://www.mwave.com.au/products/nintendo-switch-2-console-ac84415?currency=AUD&gad_campaignid=23844003814&gad_source=1&gbraid=0AAAABBfD37DsjL8wXX32-CrFyJ8OHyZ0G&gclid=CjwKCAiA54PZBhAqEiwAqaOYd5H_JXau5Wz-DcEDo9At9fesmT_J4dEklpglxxge&variant=47995994308739",
-   "votes": 19,
-   "votes_neg": 1,
-   "comments": 8,
-   "expiry": "",
-   "categories": [
-    "Gaming",
-    "Game Console",
-    "Nintendo",
-    "Nintendo Switch 2"
-   ],
-   "posted": "2026-12-15T12:55:20Z"
-  },
-  {
-   "node": "989093",
-   "title": "Nautica Voyage Eau de Toilette Spray 100ml $19.99 ($17.99 S&S) + Delivery ($0 Prime / $59 Spend) @ Amazon AU (Excl. TAS, NT)",
-   "link": "https://www.ozbargain.com.au/node/989093",
-   "url": "https://www.amazon.com.au/dp/B000P22TIY?smid=ANEGB3WVEVKZB",
-   "votes": 16,
-   "votes_neg": 0,
-   "comments": 9,
-   "expiry": "",
-   "categories": [
-    "Health & Beauty",
-    "Eau de Toilette",
-    "Fragrance",
-    "Nautica",
-    "Nautica Voyage"
-   ],
-   "posted": "2026-12-15T12:40:05Z"
-  },
-  {
-   "node": "989092",
-   "title": "6 x Moet & Chandon Brut Imperial Champagne $280.80 ($46.80/each) C&C @ Liquorland via Coles (Excludes QLD, TAS, NT)",
-   "link": "https://www.ozbargain.com.au/node/989092",
-   "url": "https://links.coles.com.au/aVQA6pCdT8b",
-   "votes": 5,
-   "votes_neg": 0,
-   "comments": 2,
-   "expiry": "2026-12-16T00:00:00+11:00",
-   "categories": [
-    "Alcohol",
-    "Champagne",
-    "Moët & Chandon",
-    "Moet & Chandon Imperial Brut",
-    "Wine"
-   ],
-   "posted": "2026-12-15T12:39:00Z"
-  },
-  {
-   "node": "989090",
-   "title": "Garmin Enduro 3 51mm DLC Titanium Sapphire GPS Smartwatch $1,049 (Was $1,549) Delivered @ Garmin Australia",
-   "link": "https://www.ozbargain.com.au/node/989090",
-   "url": "https://www.garmin.com/en-AU/p/851039/",
-   "votes": 3,
-   "votes_neg": 0,
-   "comments": 5,
-   "expiry": "",
-   "categories": [
-    "Electrical & Electronics",
-    "Garmin Enduro 3"
-   ],
-   "posted": "2026-12-15T12:34:53Z"
-  },
-  {
-   "node": "989083",
-   "title": "NBN: 25/10 $40, 500/50 $60, 750/50 $70, 1000/100 $80 for 4M, Eero7 $0 after 18M (New Only) @ ARCTEL",
-   "link": "https://www.ozbargain.com.au/node/989083",
-   "url": "https://arctel.com.au/",
-   "votes": 5,
-   "votes_neg": 0,
-   "comments": 22,
-   "expiry": "2027-01-01T00:00:00+11:00",
-   "categories": [
-    "Internet"
-   ],
-   "posted": "2026-12-15T12:21:55Z"
-  },
-  {
-   "node": "989079",
-   "title": "Kingdom Come: Deliverance II & Royal Edition PC Bundle $45.28 AUD (Was $200) @ G2A",
-   "link": "https://www.ozbargain.com.au/node/989079",
-   "url": "https://www.g2a.com/n/deliverance-pack",
-   "votes": 4,
-   "votes_neg": 0,
-   "comments": 4,
-   "expiry": "",
-   "categories": [
-    "Gaming"
-   ],
-   "posted": "2026-12-15T11:47:22Z"
-  },
-  {
-   "node": "989078",
-   "title": "Free Movies with Ads - Misery, Jeepers Creepers 2, The Expendables, Deep Water Horizon & More @ YouTube Movies & TV Channel",
-   "link": "https://www.ozbargain.com.au/node/989078",
-   "url": "https://www.youtube.com/feed/storefront?bp=ogUCKAY%3D",
-   "votes": 21,
-   "votes_neg": 0,
-   "comments": 11,
-   "expiry": "",
-   "categories": [
-    "Entertainment",
-    "Movie",
-    "Video on Demand"
-   ],
-   "posted": "2026-12-15T11:30:51Z"
-  },
-  {
-   "node": "989077",
-   "title": "GOOLOO GP4000 Pro 4000A Jump Starter US$49.86 (~A$77.27) AU Stock Delivered @ GOOLOO Global Warehouse Store AliExpress",
-   "link": "https://www.ozbargain.com.au/node/989077",
-   "url": "https://www.aliexpress.com/item/1005012466621189.html",
-   "votes": 6,
-   "votes_neg": 0,
-   "comments": 1,
-   "expiry": "2026-12-19T18:59:00+11:00",
-   "categories": [
-    "Automotive",
-    "GOOLOO",
-    "GOOLOO GP4000 Pro",
-    "Jump Starter"
-   ],
-   "posted": "2026-12-15T11:15:36Z"
-  },
-  {
-   "node": "989075",
-   "title": "Jimmy Choo Rose Passion Eau de Parfum 100ml $29.99 + Delivery ($0 Prime/$59 Spend) @ Amazon AU (Excl. TAS, NT)",
-   "link": "https://www.ozbargain.com.au/node/989075",
-   "url": "https://www.amazon.com.au/dp/B0BWGBQGZB?smid=ANEGB3WVEVKZB",
-   "votes": 45,
-   "votes_neg": 0,
-   "comments": 23,
-   "expiry": "2026-12-16T04:01:58+11:00",
-   "categories": [
-    "Health & Beauty",
-    "Eau de Parfum",
-    "Fragrance",
-    "Jimmy Choo"
-   ],
-   "posted": "2026-12-15T10:57:40Z"
-  },
-  {
-   "node": "989074",
-   "title": "Ray-Ban Meta (Gen 1) Glasses with Meta AI, Photo and Video Capture $170.70 Delivered @ Amazon AU",
-   "link": "https://www.ozbargain.com.au/node/989074",
-   "url": "https://www.amazon.com.au/dp/B0CL6HXJ97?smid=ANEGB3WVEVKZB",
-   "votes": 42,
-   "votes_neg": 0,
-   "comments": 70,
-   "expiry": "2026-12-16T00:06:19+11:00",
-   "categories": [
-    "Fashion & Apparel",
-    "Meta",
-    "Ray-Ban",
-    "Ray-Ban Meta",
-    "Smart Glasses"
-   ],
-   "posted": "2026-12-15T10:53:10Z"
-  },
-  {
-   "node": "989072",
-   "title": "Tesla Wall Connector Gen 3 $720 + Free Shipping @ ESQ Energy (Price Beat $648 @ Bunnings)",
-   "link": "https://www.ozbargain.com.au/node/989072",
-   "url": "https://esqenergy.com.au/product/tesla-gen-3-wall-connector-7-3m",
-   "votes": 34,
-   "votes_neg": 0,
-   "comments": 1,
-   "expiry": "",
-   "categories": [
-    "Automotive",
-    "Automotive Accessory",
-    "Car Accessory",
-    "Electric Vehicle Charger",
-    "Tesla Inc"
-   ],
-   "posted": "2026-12-15T10:39:42Z"
-  },
-  {
-   "node": "989071",
-   "title": "OUT OF STOCK Tommy Hilfiger Men's 1985 Slim Polo, Green $38.70 (RRP $129) + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
-   "link": "https://www.ozbargain.com.au/node/989071",
-   "url": "https://www.amazon.com.au/dp/B0GSW4T2C3",
-   "votes": 14,
-   "votes_neg": 0,
-   "comments": 3,
-   "expiry": "2026-12-16T06:26:03+11:00",
-   "categories": [
-    "Fashion & Apparel",
-    "Polo Shirt",
-    "Tommy Hilfiger"
-   ],
-   "posted": "2026-12-15T10:33:39Z"
   }
  ]
 }
