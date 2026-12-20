@@ -141,9 +141,9 @@
       "date": "2026-11-27"
     },
     "RTL_PAGE": {
-      "name": "Retailer product pages (Strikethrough price tracker, 20 Dec)",
+      "name": "Retailer product pages (Strikethrough price tracker, 21 Dec)",
       "url": "https://strikethrough.com.au/method/",
-      "date": "2026-12-20"
+      "date": "2026-12-21"
     },
     "CROCS_CM": {
       "name": "Crocs AU Cyber Sale (product pages, checked 30 Nov)",
@@ -1368,7 +1368,7 @@
       "none",
       "",
       "Ceramic Pink. The Good Guys' was-price ($898) is lower than Dyson's RRP ($999)",
-      "RTL_2112",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/dyson-airwrap-co-anda-2x-ceramic-pink-492472-01"
     ],
     [
@@ -1382,7 +1382,7 @@
       "none",
       "",
       "The Good Guys also has it for $3,295 (deal ends 1 Jan)",
-      "RTL_2112",
+      "RTL_PAGE",
       "https://www.jbhifi.com.au/products/samsung-65-s90h-oled-4k-smart-ai-tv-2026"
     ],
     [
@@ -1396,7 +1396,7 @@
       "none",
       "",
       "$19 cheaper than on Black Friday ($3,294)",
-      "RTL_2112",
+      "RTL_PAGE",
       "https://jbhifi.com.au/products/lg-65-oled-evo-ai-g6-4k-smart-tv-2026"
     ],
     [
@@ -1410,7 +1410,7 @@
       "none",
       "",
       "Deal ends 30 Dec. $21 cheaper than on Black Friday ($3,295)",
-      "RTL_2112",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/lg-65-inches-oled-evo-ai-g6-4k-smart-tv-2026-oled65g6psb"
     ],
     [
@@ -1424,7 +1424,7 @@
       "none",
       "",
       "Amazon AU had it for $279.99 on Black Friday. JB Hi-Fi is $318",
-      "RTL_2112",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/apple-airpods-pro-3-mfhp4xa"
     ],
     [
