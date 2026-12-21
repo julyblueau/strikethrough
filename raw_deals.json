@@ -194,6 +194,11 @@
       "name": "Retailer sale and product pages – Boxing Day (checked 21 Dec)",
       "url": "https://www.dyson.com.au/deals/boxing-day",
       "date": "2026-12-21"
+    },
+    "RTL_2212": {
+      "name": "Retailer sale and product pages – Boxing Day (checked 22 Dec)",
+      "url": "https://www.dyson.com.au/deals/boxing-day",
+      "date": "2026-12-22"
     }
   },
   "house_brands": {
@@ -300,7 +305,7 @@
       848.0,
       "none",
       "",
-      "Price Beat takes it to $888",
+      "Same price as Black Friday",
       "RTL_PAGE"
     ],
     [
@@ -337,9 +342,9 @@
       "JB Hi-Fi",
       1499,
       588.0,
-      "higher_before",
-      644.0,
-      "Was $644 on Black Friday",
+      "none",
+      "",
+      "$56 cheaper than on Black Friday ($644)",
       "RTL_PAGE"
     ],
     [
@@ -350,9 +355,9 @@
       "The Good Guys",
       2699,
       997.0,
-      "higher_before",
-      997.0,
-      "Was $997 on Black Friday",
+      "none",
+      "",
+      "Same price as Black Friday",
       "RTL_PAGE"
     ],
     [
@@ -402,9 +407,9 @@
       "The Good Guys",
       3995,
       2466.0,
-      "higher_before",
-      2466.0,
-      "Was $2,466 on Black Friday",
+      "none",
+      "",
+      "Same price as Black Friday",
       "RTL_PAGE"
     ],
     [
@@ -415,9 +420,9 @@
       "The Good Guys",
       2495,
       1273.0,
-      "higher_before",
-      1495.0,
-      "Was $1,495 on 3 Dec",
+      "none",
+      "",
+      "$72 cheaper than on Black Friday ($1,345)",
       "RTL_PAGE"
     ],
     [
@@ -467,9 +472,9 @@
       "JB Hi-Fi",
       1895,
       1274.0,
-      "higher_before",
-      1345.0,
-      "Was $1,345 on Black Friday",
+      "none",
+      "",
+      "$71 cheaper than on Black Friday ($1,345)",
       "RTL_PAGE"
     ],
     [
@@ -482,7 +487,7 @@
       995.0,
       "none",
       "",
-      "",
+      "$22 cheaper than on Black Friday ($1,017)",
       "RTL_PAGE"
     ],
     [
@@ -493,9 +498,9 @@
       "JB Hi-Fi",
       4995,
       2445.0,
-      "higher_before",
-      2495.0,
-      "Was $2,495 on Black Friday",
+      "none",
+      "",
+      "$50 cheaper than on Black Friday ($2,495). The Good Guys had it for $2,378 on Black Friday",
       "RTL_PAGE"
     ],
     [
@@ -597,9 +602,9 @@
       "The Good Guys",
       149,
       99.0,
-      "higher_before",
-      99.0,
-      "Was $99 on Black Friday",
+      "none",
+      "",
+      "Same price as Black Friday",
       "RTL_PAGE"
     ],
     [
@@ -611,8 +616,8 @@
       1295,
       1195.0,
       "higher_before",
-      1095.0,
-      "Was $1,095 on 9 Dec",
+      945.0,
+      "Was $945 on Black Friday",
       "RTL_PAGE"
     ],
     [
@@ -639,7 +644,7 @@
       688.0,
       "none",
       "",
-      "Brushed Stainless Steel; deal ends 13 Dec",
+      "Brushed Stainless Steel",
       "RTL_PAGE",
       "https://www.thegoodguys.com.au/breville-the-barista-express-impress-bes876bss4ian1"
     ],
@@ -653,7 +658,7 @@
       1099.0,
       "none",
       "",
-      "Black. Amazon had it for $1,380 on Black Friday",
+      "Black. Amazon AU had it for $1,380 on Black Friday. The Good Guys has it for $1,098 (deal ends 6 Jan)",
       "RTL_PAGE",
       "https://www.jbhifi.com.au/products/samsung-galaxy-s26-5g-256gb-black"
     ],
@@ -901,11 +906,11 @@
       "Samsung",
       "Phones & Wearables",
       "The Good Guys",
-      849,
       699,
+      584,
       "none",
       "",
-      "Awesome Navy; deal ends 1 Jan",
+      "Awesome Navy; deal ends 1 Jan. The Good Guys' ticket price is now $699",
       "RTL_PAGE",
       "https://www.thegoodguys.com.au/samsung-galaxy-a57-5g-128gb-navy-11901362222"
     ],
@@ -1224,11 +1229,11 @@
       "Vacuums & Floorcare",
       "Dyson AU",
       1299,
-      797,
+      795,
       "higher_before",
       745,
       "Was $745 on Black Friday",
-      "RTL_2112",
+      "RTL_2212",
       "https://www.dyson.com.au/dyson-v15-detect-absolute-dok-626412-01"
     ],
     [
@@ -1242,7 +1247,7 @@
       "none",
       "",
       "$53 cheaper than on Black Friday ($948). Amazon AU had it for $799.98 on Black Friday",
-      "RTL_2112",
+      "RTL_2212",
       "https://www.dyson.com.au/dyson-v16-piston-animal-496025-01-matte-black-copper-plus-dok"
     ],
     [
@@ -1256,7 +1261,7 @@
       "none",
       "",
       "$90 cheaper than on Black Friday ($1,077)",
-      "RTL_2112",
+      "RTL_2212",
       "https://www.dyson.com.au/spot-scrub-ai-218087-01-black"
     ],
     [
@@ -1266,11 +1271,11 @@
       "Vacuums & Floorcare",
       "Dyson AU",
       1449,
-      687,
+      685,
       "none",
       "",
-      "Light Grey/Vinca Blue. $112 cheaper than on Black Friday ($799)",
-      "RTL_2112",
+      "Light Grey/Vinca Blue. $114 cheaper than on Black Friday ($799)",
+      "RTL_2212",
       "https://www.dyson.com.au/r2-nurovi-wash-dry-664872-01-light-grey-vinca-blue"
     ],
     [
@@ -1284,7 +1289,7 @@
       "higher_before",
       268,
       "Was $268 on Black Friday",
-      "RTL_2112",
+      "RTL_2212",
       "https://www.dyson.com.au/dyson-v8-cyclone-626406-01"
     ],
     [
@@ -1298,7 +1303,7 @@
       "none",
       "",
       "Prussian Blue/Rich Copper. $5 cheaper than on Black Friday ($599, Ceramic Pink); Harvey Norman had it for $595",
-      "RTL_2112",
+      "RTL_2212",
       "https://www.dyson.com.au/airwrap-id-multi-styler-dryer-straight-wavy-107320-01-prussian-blue-rich-copper"
     ],
     [
@@ -1312,7 +1317,7 @@
       "none",
       "",
       "Ceramic Pink/Rose Gold. $97 under The Good Guys' Black Friday price ($594)",
-      "RTL_2112",
+      "RTL_2212",
       "https://www.dyson.com.au/airstrait-493316-01-ceramic-pink"
     ],
     [
@@ -1326,7 +1331,7 @@
       "higher_before",
       487,
       "Prussian Blue. Was $487 on Black Friday",
-      "RTL_2112",
+      "RTL_2212",
       "https://www.dyson.com.au/dyson-supersonic-nural-hair-dryer-122732-01-prussian-blue"
     ],
     [
@@ -1340,7 +1345,7 @@
       "none",
       "",
       "Prussian Blue/Rich Copper. $118 under Amazon AU's Black Friday price ($505.05)",
-      "RTL_2112",
+      "RTL_2212",
       "https://www.dyson.com.au/dyson-airwrap-origin-hair-styler-647669-01-prussian-blue-copper"
     ],
     [
@@ -1350,11 +1355,11 @@
       "Hair & Beauty Tools",
       "Dyson AU",
       999,
-      847,
+      825,
       "none",
       "",
-      "Ceramic Pink/Rose Gold",
-      "RTL_2112",
+      "Ceramic Pink/Rose Gold. Down from $847 on 21 Dec",
+      "RTL_2212",
       "https://www.dyson.com.au/airwrap-co-anda2x-straight-wavy-492472-01-ceramic-pink"
     ],
     [
@@ -1440,6 +1445,244 @@
       "16GB Black. Myer's was-price ($369) is higher than Amazon's list price ($299); Amazon AU had it for $227 on Black Friday",
       "RTL_2112",
       "https://www.myer.com.au/p/amazon-all-new-amazon-kindle-b0cfpl6cfy-paperwhite--16gb--b0cfpl6cfy"
+    ],
+    [
+      "samsung-55-s90h",
+      "Samsung 55\" S90H OLED",
+      "Samsung",
+      "TVs & Home Theatre",
+      "JB Hi-Fi",
+      2995,
+      2212,
+      "higher_before",
+      1895,
+      "Was $1,895 on Black Friday",
+      "RTL_2212",
+      "https://www.jbhifi.com.au/products/samsung-55-s90h-oled-4k-smart-ai-tv-2026"
+    ],
+    [
+      "samsung-77-s90h",
+      "Samsung 77\" S90H OLED",
+      "Samsung",
+      "TVs & Home Theatre",
+      "JB Hi-Fi",
+      5495,
+      4187,
+      "higher_before",
+      3592,
+      "Was $3,592 on Black Friday",
+      "RTL_2212",
+      "https://www.jbhifi.com.au/products/samsung-77-s90h-oled-4k-smart-ai-tv-2026"
+    ],
+    [
+      "samsung-75-qn80h",
+      "Samsung 75\" QN80H Neo QLED",
+      "Samsung",
+      "TVs & Home Theatre",
+      "JB Hi-Fi",
+      2995,
+      2495,
+      "higher_before",
+      1845,
+      "Was $1,845 on Black Friday",
+      "RTL_2212",
+      "https://www.jbhifi.com.au/products/samsung-75-qn80h-neo-qled-4k-mini-led-smart-ai-tv-2026"
+    ],
+    [
+      "sonos-arc-ultra",
+      "Sonos Arc Ultra",
+      "Sonos",
+      "TVs & Home Theatre",
+      "JB Hi-Fi",
+      1799,
+      1395,
+      "none",
+      "",
+      "Black. Same price as Black Friday",
+      "RTL_2212",
+      "https://www.jbhifi.com.au/products/sonos-arc-ultra-soundbar-black"
+    ],
+    [
+      "dreame-x2-stick",
+      "Dreame X2 cordless stick vacuum",
+      "Dreame",
+      "Vacuums & Floorcare",
+      "JB Hi-Fi",
+      799,
+      388,
+      "none",
+      "",
+      "Multi-Surface Cleaning model",
+      "RTL_2212",
+      "https://www.jbhifi.com.au/products/dreame-x2-cordless-stick-vacuum-with-multi-surface-cleaning"
+    ],
+    [
+      "sonos-arc-ultra",
+      "Sonos Arc Ultra",
+      "Sonos",
+      "TVs & Home Theatre",
+      "Sonos AU",
+      1799,
+      1399,
+      "none",
+      "",
+      "Same price as Black Friday",
+      "RTL_2212",
+      "https://www.sonos.com/en-au/shop/arc-ultra"
+    ],
+    [
+      "sonos-beam-2",
+      "Sonos Beam (Gen 2)",
+      "Sonos",
+      "TVs & Home Theatre",
+      "Sonos AU",
+      799,
+      549,
+      "none",
+      "",
+      "Same price as Black Friday",
+      "RTL_2212",
+      "https://www.sonos.com/en-au/shop/beam"
+    ],
+    [
+      "sonos-ace",
+      "Sonos Ace Noise Cancelling Headphones",
+      "Sonos",
+      "Headphones & Audio",
+      "Sonos AU",
+      599,
+      329,
+      "none",
+      "",
+      "",
+      "RTL_2212",
+      "https://www.sonos.com/en-au/shop/promotional-offers"
+    ],
+    [
+      "sonos-move-2",
+      "Sonos Move 2 portable speaker",
+      "Sonos",
+      "Headphones & Audio",
+      "Sonos AU",
+      799,
+      599,
+      "none",
+      "",
+      "",
+      "RTL_2212",
+      "https://www.sonos.com/en-au/shop/promotional-offers"
+    ],
+    [
+      "sonos-play",
+      "Sonos Play portable speaker",
+      "Sonos",
+      "Headphones & Audio",
+      "Sonos AU",
+      499,
+      399,
+      "none",
+      "",
+      "",
+      "RTL_2212",
+      "https://www.sonos.com/en-au/shop/promotional-offers"
+    ],
+    [
+      "dyson-supersonic",
+      "Dyson Supersonic hair dryer",
+      "Dyson",
+      "Hair & Beauty Tools",
+      "Dyson AU",
+      599,
+      394,
+      "none",
+      "",
+      "Prussian Blue/Rich Copper",
+      "RTL_2212",
+      "https://www.dyson.com.au/dyson-supersonic-hair-dryer-113297-01-prussian-blue-rich-copper"
+    ],
+    [
+      "dyson-clean-wash-hygiene",
+      "Dyson Clean+Wash Hygiene hard floor cleaner",
+      "Dyson",
+      "Vacuums & Floorcare",
+      "Dyson AU",
+      799,
+      478,
+      "none",
+      "",
+      "",
+      "RTL_2212",
+      "https://www.dyson.com.au/clean-wash-hygiene-wet-cleaner-664881-01-copper-prussian-blue"
+    ],
+    [
+      "dyson-v8-advanced-car",
+      "Dyson V8 Advanced + car cleaning kit",
+      "Dyson",
+      "Vacuums & Floorcare",
+      "Dyson AU",
+      699,
+      295,
+      "none",
+      "",
+      "Big W had the V8 Advanced without the car kit for $324 on Black Friday",
+      "RTL_2212",
+      "https://www.dyson.com.au/v8-advanced-car-cleaning-kit-626439-01"
+    ],
+    [
+      "dyson-pc1",
+      "Dyson Purifier Cool PC1",
+      "Dyson",
+      "Air & Climate",
+      "Dyson AU",
+      799,
+      577,
+      "none",
+      "",
+      "White",
+      "RTL_2212",
+      "https://www.dyson.com.au/dyson-purifier-cool-pc1-544929-01-white-white"
+    ],
+    [
+      "dyson-cool-tower",
+      "Dyson Cool tower fan",
+      "Dyson",
+      "Air & Climate",
+      "Dyson AU",
+      499,
+      398,
+      "none",
+      "",
+      "White/Silver",
+      "RTL_2212",
+      "https://www.dyson.com.au/dyson-cool-tower-fan-white-silver"
+    ],
+    [
+      "kitchenaid-artisan-ksm195",
+      "KitchenAid Artisan stand mixer (KSM195)",
+      "KitchenAid",
+      "Kitchen Appliances",
+      "Myer",
+      1099,
+      649,
+      "none",
+      "",
+      "Empire Red. The Good Guys also has it for $649",
+      "RTL_2212",
+      "https://www.myer.com.au/p/kitchenaid-artisan-stand-mixer-st-in-empire-red"
+    ],
+    [
+      "sony-wh1000xm6",
+      "Sony WH-1000XM6",
+      "Sony",
+      "Headphones & Audio",
+      "Kogan",
+      699.95,
+      444,
+      "none",
+      "",
+      "Kogan First price, $25 cheaper than on Black Friday ($469); $459 for non-members. Sony had it for $419.95 with a code on Black Friday. The was-price is another retailer's advertised price, quoted by Kogan",
+      "RTL_2212",
+      "https://www.kogan.com/au/buy/sony-wh-1000xm6-wireless-noise-cancelling-over-ear-headphones-black-sony/"
     ]
   ],
   "community": {
