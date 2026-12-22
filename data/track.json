@@ -182,9 +182,8 @@
   "tried": "2026-12-22"
  },
  "dyson-airstrait@The Good Guys": {
-  "auto": true,
-  "checked": "2026-11-29",
-  "url": "https://www.thegoodguys.com.au/dyson-airstrait-straightener-bright-nickel-copper-408204-01"
+  "url": "https://www.thegoodguys.com.au/dyson-airstrait-straightener-ceramic-pink-493316-01",
+  "checked": "2026-12-23"
  },
  "dyson-airwrap-coanda2x@Dyson AU": {
   "seen": null,
@@ -203,11 +202,8 @@
   "tried": "2026-11-30"
  },
  "dyson-airwrap-id@The Good Guys": {
-  "rejected": "https://www.thegoodguys.com.au/dyson-airwrap-co-anda-2x-ceramic-pink-492472-01",
-  "seen": [
-   "different variant/product (manual review)"
-  ],
-  "tried": "manual"
+  "url": "https://www.thegoodguys.com.au/dyson-airwrap-id-multi-styler-and-dryer-ceramic-pink-601887-01",
+  "checked": "2026-12-23"
  },
  "dyson-airwrap-origin@Dyson AU": {
   "seen": null,
@@ -861,11 +857,8 @@
   "url": "https://www.jbhifi.com.au/products/breville-nespresso-vertuo-next-capsule-coffee-machine-bundle-light-grey"
  },
  "nespresso-vertuo-pop@The Good Guys": {
-  "rejected": "https://www.thegoodguys.com.au/nespresso-vertuo-pop-capsule-coffee-machine-bundle-white-bnv150wht4jan1",
-  "seen": [
-   "different variant/product (manual review)"
-  ],
-  "tried": "manual"
+  "url": "https://www.thegoodguys.com.au/nespresso-vertuo-pop-capsule-coffee-machine-solo-black-env90b",
+  "checked": "2026-12-23"
  },
  "ninja-slushi@JB Hi-Fi": {
   "auto": true,
@@ -1228,9 +1221,8 @@
   "url": "https://www.jbhifi.com.au/products/sony-65-bravia-7-ii-true-rgb-mini-led-ai-4k-google-tv-2026"
  },
  "sony-65-bravia7ii@The Good Guys": {
-  "auto": true,
-  "checked": "2026-11-29",
-  "url": "https://www.thegoodguys.com.au/sony-65-inches-bravia-7-ii-true-rgb-4k-ai-google-tv-with-gemini-2026-k65xr70m2"
+  "url": "https://www.thegoodguys.com.au/sony-65-inches-bravia-7-ii-true-rgb-4k-ai-google-tv-with-gemini-2026-k65xr70m2",
+  "checked": "2026-12-23"
  },
  "sony-65-bravia8ii@The Good Guys": {
   "seen": [
@@ -1398,5 +1390,29 @@
  "westinghouse-600-oven@Harvey Norman": {
   "seen": null,
   "tried": "2026-11-30"
+ },
+ "galaxy-s26-256@The Good Guys": {
+  "url": "https://www.thegoodguys.com.au/samsung-galaxy-s26-256gb-black-11901357816",
+  "checked": "2026-12-23"
+ },
+ "samsung-hw-q990h@The Good Guys": {
+  "url": "https://www.thegoodguys.com.au/samsung-q-series-1114-ch-soundbar-with-subwoofer-and-rear-speaker-2026-hw-q990hxy",
+  "checked": "2026-12-23"
+ },
+ "garmin-vivoactive-5@The Good Guys": {
+  "url": "https://www.thegoodguys.com.au/garmin-vivoactive-5-ivorycream-gold-010-02862-11",
+  "checked": "2026-12-23"
+ },
+ "dyson-v15-detect-absolute@The Good Guys": {
+  "url": "https://www.thegoodguys.com.au/dyson-v15-detect-absolute-cordless-vacuum-626408-01",
+  "checked": "2026-12-23"
+ },
+ "dyson-v8-advanced-car@The Good Guys": {
+  "url": "https://www.thegoodguys.com.au/dyson-v8-advanced-plus-car-cleaning-kit-cordless-vacuum-626439-01",
+  "checked": "2026-12-23"
+ },
+ "dyson-supersonic-nural@The Good Guys": {
+  "url": "https://www.thegoodguys.com.au/dyson-supersonic-hair-dryer-nural-ceramic-pink-rose-gold-598979-01",
+  "checked": "2026-12-23"
  }
 }
