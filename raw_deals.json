@@ -141,9 +141,9 @@
       "date": "2026-11-27"
     },
     "RTL_PAGE": {
-      "name": "Retailer product pages (Strikethrough price tracker, 21 Dec)",
+      "name": "Retailer product pages (Strikethrough price tracker, 22 Dec)",
       "url": "https://strikethrough.com.au/method/",
-      "date": "2026-12-21"
+      "date": "2026-12-22"
     },
     "CROCS_CM": {
       "name": "Crocs AU Cyber Sale (product pages, checked 30 Nov)",
@@ -530,19 +530,6 @@
       "RTL_PAGE"
     ],
     [
-      "garmin-vivoactive-5",
-      "Garmin Vivoactive 5",
-      "Garmin",
-      "Phones & Wearables",
-      "JB Hi-Fi",
-      499,
-      248,
-      "none",
-      "",
-      "",
-      "RTL_PAGE"
-    ],
-    [
       "nespresso-vertuo-next-bundle",
       "Breville Nespresso Vertuo Next bundle",
       "Nespresso",
@@ -689,34 +676,6 @@
       "Graphite",
       "RTL_PAGE",
       "https://jbhifi.com.au/products/samsung-galaxy-watch9-40mm-graphite"
-    ],
-    [
-      "galaxy-watch-ultra2",
-      "Samsung Galaxy Watch Ultra2 47mm",
-      "Samsung",
-      "Phones & Wearables",
-      "JB Hi-Fi",
-      1299,
-      909,
-      "none",
-      "",
-      "Titanium Grey / Marine Black",
-      "RTL_PAGE",
-      "https://jbhifi.com.au/products/samsung-galaxy-watch-ultra2-47mm-titanium-grey-marine-black"
-    ],
-    [
-      "garmin-forerunner-265",
-      "Garmin Forerunner 265 (46mm)",
-      "Garmin",
-      "Phones & Wearables",
-      "JB Hi-Fi",
-      799,
-      397,
-      "none",
-      "",
-      "Black. Same price as Black Friday",
-      "RTL_PAGE",
-      "https://www.jbhifi.com.au/products/garmin-forerunner-265-sports-watch-black"
     ],
     [
       "pixel-buds-pro-2",
@@ -1457,7 +1416,7 @@
       "higher_before",
       1895,
       "Was $1,895 on Black Friday",
-      "RTL_2212",
+      "RTL_PAGE",
       "https://www.jbhifi.com.au/products/samsung-55-s90h-oled-4k-smart-ai-tv-2026"
     ],
     [
@@ -1471,7 +1430,7 @@
       "higher_before",
       3592,
       "Was $3,592 on Black Friday",
-      "RTL_2212",
+      "RTL_PAGE",
       "https://www.jbhifi.com.au/products/samsung-77-s90h-oled-4k-smart-ai-tv-2026"
     ],
     [
@@ -1485,7 +1444,7 @@
       "higher_before",
       1845,
       "Was $1,845 on Black Friday",
-      "RTL_2212",
+      "RTL_PAGE",
       "https://www.jbhifi.com.au/products/samsung-75-qn80h-neo-qled-4k-mini-led-smart-ai-tv-2026"
     ],
     [
@@ -1499,7 +1458,7 @@
       "none",
       "",
       "Black. Same price as Black Friday",
-      "RTL_2212",
+      "RTL_PAGE",
       "https://www.jbhifi.com.au/products/sonos-arc-ultra-soundbar-black"
     ],
     [
@@ -1513,7 +1472,7 @@
       "none",
       "",
       "Multi-Surface Cleaning model",
-      "RTL_2212",
+      "RTL_PAGE",
       "https://www.jbhifi.com.au/products/dreame-x2-cordless-stick-vacuum-with-multi-surface-cleaning"
     ],
     [

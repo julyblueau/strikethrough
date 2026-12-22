@@ -1002,5 +1002,29 @@
   "change": "down",
   "from": 699.0,
   "to": 587.0
+ },
+ {
+  "date": "2026-12-22",
+  "deal": "garmin-vivoactive-5@JB Hi-Fi",
+  "change": "ended",
+  "from": 248.0,
+  "to": 248.0,
+  "why": "sold out online"
+ },
+ {
+  "date": "2026-12-22",
+  "deal": "galaxy-watch-ultra2@JB Hi-Fi",
+  "change": "ended",
+  "from": 909.0,
+  "to": 909.0,
+  "why": "sold out online"
+ },
+ {
+  "date": "2026-12-22",
+  "deal": "garmin-forerunner-265@JB Hi-Fi",
+  "change": "ended",
+  "from": 397.0,
+  "to": 397.0,
+  "why": "sold out online"
  }
 ]
