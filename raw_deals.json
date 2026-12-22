@@ -141,9 +141,9 @@
       "date": "2026-11-27"
     },
     "RTL_PAGE": {
-      "name": "Retailer product pages (Strikethrough price tracker, 22 Dec)",
+      "name": "Retailer product pages (Strikethrough price tracker, 23 Dec)",
       "url": "https://strikethrough.com.au/method/",
-      "date": "2026-12-22"
+      "date": "2026-12-23"
     },
     "CROCS_CM": {
       "name": "Crocs AU Cyber Sale (product pages, checked 30 Nov)",
@@ -376,7 +376,7 @@
       "none",
       "",
       "Ceramic Pink. $95 under its Black Friday price ($594)",
-      "RTL_2312",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/dyson-airstrait-straightener-ceramic-pink-493316-01"
     ],
     [
@@ -1660,7 +1660,7 @@
       "none",
       "",
       "Black. Price Attack deal ends 6 Jan",
-      "RTL_2312",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/samsung-galaxy-s26-256gb-black-11901357816"
     ],
     [
@@ -1674,7 +1674,7 @@
       "none",
       "",
       "Solo Liquorice Black. Same price as Black Friday; deal ends 6 Jan",
-      "RTL_2312",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/nespresso-vertuo-pop-capsule-coffee-machine-solo-black-env90b"
     ],
     [
@@ -1688,7 +1688,7 @@
       "none",
       "",
       "Deal ends 1 Jan. JB Hi-Fi had it for $1,494 on Black Friday",
-      "RTL_2312",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/samsung-q-series-1114-ch-soundbar-with-subwoofer-and-rear-speaker-2026-hw-q990hxy"
     ],
     [
@@ -1702,7 +1702,7 @@
       "none",
       "",
       "$3 under its Black Friday price ($2,634); deal ends 6 Jan",
-      "RTL_2312",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/sony-65-inches-bravia-7-ii-true-rgb-4k-ai-google-tv-with-gemini-2026-k65xr70m2"
     ],
     [
@@ -1716,7 +1716,7 @@
       "none",
       "",
       "Ivory/Cream Gold. JB Hi-Fi had it for $248 on Black Friday",
-      "RTL_2312",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/garmin-vivoactive-5-ivorycream-gold-010-02862-11"
     ],
     [
@@ -1730,7 +1730,7 @@
       "none",
       "",
       "Without the Dok (Dyson sells the V15 + Dok for $795)",
-      "RTL_2312",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/dyson-v15-detect-absolute-cordless-vacuum-626408-01"
     ],
     [
@@ -1744,7 +1744,7 @@
       "none",
       "",
       "Same price as Dyson",
-      "RTL_2312",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/dyson-v8-advanced-plus-car-cleaning-kit-cordless-vacuum-626439-01"
     ],
     [
@@ -1758,7 +1758,7 @@
       "higher_before",
       598.0,
       "Ceramic Pink. Was $598 on Black Friday",
-      "RTL_2312",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/dyson-airwrap-id-multi-styler-and-dryer-ceramic-pink-601887-01"
     ],
     [
@@ -1772,7 +1772,7 @@
       "none",
       "",
       "Ceramic Pink/Rose Gold",
-      "RTL_2312",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/dyson-supersonic-hair-dryer-nural-ceramic-pink-rose-gold-598979-01"
     ],
     [
