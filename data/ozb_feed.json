@@ -1,20 +1,192 @@
 {
- "fetched": "2026-12-23T11:39:42Z",
+ "fetched": "2026-12-23T19:10:08Z",
  "source": "OzBargain deals RSS",
  "items": [
   {
-   "node": "990170",
-   "title": "Toto Washlet C5 Bidet Round Toilet Seat $799.99 In-Store Only @ Costco (Membership Required)",
-   "link": "https://www.ozbargain.com.au/node/990170",
-   "url": "https://files.ozbargain.com.au/upload/278772/133912/costco_toto_c5.png",
+   "node": "990187",
+   "title": "New Customers: nbn FTTP/HFC 500/50, $79.99/M, $84.99/M (eero) for 24-M + 30% off for 3-M + free 750/50 to 31/1 @ ARCTEL",
+   "link": "https://www.ozbargain.com.au/node/990187",
+   "url": "https://www.arctel.com.au/",
+   "votes": 0,
+   "votes_neg": 0,
+   "comments": 0,
+   "expiry": "2027-01-01T00:00:00+11:00",
+   "categories": [
+    "Internet",
+    "Amazon",
+    "Broadband",
+    "eero 7",
+    "Mesh Network"
+   ],
+   "posted": "2026-12-23T19:05:34Z"
+  },
+  {
+   "node": "990186",
+   "title": "Biodance Bio-Collagen Face Mask 4pack $14 ($12.60 S&S), 4x4pack $42 ($36.40 S&S)+Delivery ($0 Prime/$59 Spend) @ Biodance Amazon",
+   "link": "https://www.ozbargain.com.au/node/990186",
+   "url": "https://www.amazon.com.au/dp/B0B2RM68G2?smid=A1UMUY5WCBCJMP",
+   "votes": 1,
+   "votes_neg": 0,
+   "comments": 0,
+   "expiry": "",
+   "categories": [
+    "Health & Beauty",
+    "Biodance"
+   ],
+   "posted": "2026-12-23T18:10:29Z"
+  },
+  {
+   "node": "990184",
+   "title": "ASUS ZenWiFi BD4 Outdoor BE3600 Dual-Band Wi-Fi 7 Mesh Router $119 Delivered @ Amazon AU",
+   "link": "https://www.ozbargain.com.au/node/990184",
+   "url": "https://www.amazon.com.au/dp/B0F839RJL7",
+   "votes": 2,
+   "votes_neg": 0,
+   "comments": 2,
+   "expiry": "",
+   "categories": [
+    "Computing",
+    "Asus Zenwifi BD4 Outdoor",
+    "Mesh Network",
+    "Router"
+   ],
+   "posted": "2026-12-23T16:58:10Z"
+  },
+  {
+   "node": "990183",
+   "title": "[PC, Epic] Free - Fortune Seller @ Epic Games",
+   "link": "https://www.ozbargain.com.au/node/990183",
+   "url": "https://store.epicgames.com/en-US/free-games",
+   "votes": 12,
+   "votes_neg": 0,
+   "comments": 0,
+   "expiry": "2026-12-25T03:00:00+11:00",
+   "categories": [
+    "Gaming",
+    "Epic Store Game",
+    "Fortune Seller",
+    "PC Game",
+    "Video Game"
+   ],
+   "posted": "2026-12-23T15:06:14Z"
+  },
+  {
+   "node": "990182",
+   "title": "[Switch] Hades $9.37, Hades II $27 @ Nintendo eShop",
+   "link": "https://www.ozbargain.com.au/node/990182",
+   "url": "https://ec.nintendo.com/AU/en/titles/70010000033132",
+   "votes": 5,
+   "votes_neg": 0,
+   "comments": 0,
+   "expiry": "2027-01-11T00:00:00+11:00",
+   "categories": [
+    "Gaming",
+    "Hades",
+    "Hades II",
+    "Supergiant Games",
+    "Switch Game"
+   ],
+   "posted": "2026-12-23T14:26:35Z"
+  },
+  {
+   "node": "990181",
+   "title": "DeWalt 18V XR Brushless Hammer Drill (DCD796N-XE) + Bonus 5.0Ah Battery & Charger $149 (Was $299) Delivered / C&C @ Sydney Tools",
+   "link": "https://www.ozbargain.com.au/node/990181",
+   "url": "https://sydneytools.com.au/product/dewalt-dcd796n-xe-18v-xr-brushless-compact-lithium-ion-skin-only",
+   "votes": 9,
+   "votes_neg": 0,
+   "comments": 0,
+   "expiry": "",
+   "categories": [
+    "Home & Garden",
+    "Boxing Day",
+    "DeWALT",
+    "Drill",
+    "Hammer Drill"
+   ],
+   "posted": "2026-12-23T14:21:23Z"
+  },
+  {
+   "node": "990178",
+   "title": "Harmonies Board Game $40 + Delivery ($0 C&C/In-Store) @ JB Hi-Fi",
+   "link": "https://www.ozbargain.com.au/node/990178",
+   "url": "https://www.jbhifi.com.au/products/harmonies-board-game",
    "votes": 2,
    "votes_neg": 0,
    "comments": 0,
+   "expiry": "",
+   "categories": [
+    "Gaming",
+    "Board Game",
+    "Harmonies (Board Game)",
+    "Libellud"
+   ],
+   "posted": "2026-12-23T13:59:45Z"
+  },
+  {
+   "node": "990177",
+   "title": "ID Cooling Frozn A620 Pro SE ARGB Dual Tower CPU Cooler, 6 Heatpipe + PWM Fans $25 + Delivery (C&C WA, VIC) @ PLE",
+   "link": "https://www.ozbargain.com.au/node/990177",
+   "url": "https://www.ple.com.au/products/672433/id-cooling-frozn-a620-pro-se-argb-dual-tower-cpu-cooler-white",
+   "votes": 7,
+   "votes_neg": 0,
+   "comments": 0,
+   "expiry": "",
+   "categories": [
+    "Computing",
+    "AIO Cooler",
+    "Computer Component",
+    "CPU Cooler"
+   ],
+   "posted": "2026-12-23T13:29:42Z"
+  },
+  {
+   "node": "990176",
+   "title": "[Switch 2] Cyberpunk 2077: Ultimate Edition $48 (60% off) @ Nintendo eShop",
+   "link": "https://www.ozbargain.com.au/node/990176",
+   "url": "https://ec.nintendo.com/AU/en/titles/70010000095548",
+   "votes": 17,
+   "votes_neg": 0,
+   "comments": 2,
+   "expiry": "",
+   "categories": [
+    "Gaming",
+    "CD Projekt Red",
+    "Cyberpunk 2077",
+    "Cyberpunk 2077: Phantom Liberty",
+    "Cyberpunk 2077: Ultimate Edition"
+   ],
+   "posted": "2026-12-23T12:48:49Z"
+  },
+  {
+   "node": "990174",
+   "title": "Cuisinart Multiclad Pro Stainless Steel 12-Piece Set $274.49 (RRP $549) Delivered @ Amazon AU",
+   "link": "https://www.ozbargain.com.au/node/990174",
+   "url": "https://www.amazon.com.au/dp/B009JXPS6U",
+   "votes": 10,
+   "votes_neg": 0,
+   "comments": 3,
+   "expiry": "",
+   "categories": [
+    "Home & Garden",
+    "Cookware",
+    "Cuisinart",
+    "Cuisinart MCP12N"
+   ],
+   "posted": "2026-12-23T12:41:59Z"
+  },
+  {
+   "node": "990170",
+   "title": "TOTO Washlet C5 Bidet Round Toilet Seat $799.99 In-Store Only @ Costco (Membership Required)",
+   "link": "https://www.ozbargain.com.au/node/990170",
+   "url": "https://www.costco.com.au/Home-Improvement/Bathroom/Toilets-Bidets/TOTO-Washlet-Bidet-C5-Round-Toilet-Seat/p/206002",
+   "votes": 13,
+   "votes_neg": 0,
+   "comments": 31,
    "expiry": "2027-01-18T00:00:00+11:00",
    "categories": [
     "Home & Garden",
     "Bidet",
-    "Toilet Bidet Seat",
     "Toilet Seat",
     "TOTO"
    ],
@@ -22,15 +194,17 @@
   },
   {
    "node": "990169",
-   "title": "Jayo 3D Printer Filament Petg Black 5x 1.1kg $49.12AUD Delivered ($8.93/kg) @ Awtech Store AliExpress",
+   "title": "JAYO 3D Printer Filament PETG Black 5x 1.1kg A$49.12 Delivered ($8.93/kg) @ AWTECH Store AliExpress",
    "link": "https://www.ozbargain.com.au/node/990169",
    "url": "https://www.aliexpress.com/item/1005008530646853.html",
-   "votes": 6,
+   "votes": 32,
    "votes_neg": 0,
-   "comments": 0,
+   "comments": 19,
    "expiry": "",
    "categories": [
-    "Home & Garden"
+    "Electrical & Electronics",
+    "3D Printer Filament",
+    "JAYO"
    ],
    "posted": "2026-12-23T11:19:10Z"
   },
@@ -41,7 +215,7 @@
    "url": "https://www.sanity.com.au/products/2851259/American-Football---Clear-With-Blue-Smoke-Vinyl",
    "votes": 6,
    "votes_neg": 0,
-   "comments": 7,
+   "comments": 10,
    "expiry": "2026-12-23T21:19:00+11:00",
    "categories": [
     "Entertainment",
@@ -55,9 +229,9 @@
    "title": "Mbeat 11-in-1 Multi-Port USB-C Docking Station $79.99 Delivered (Was $149.99) @ Costco Wholesale (Membership Required)",
    "link": "https://www.ozbargain.com.au/node/990164",
    "url": "https://www.costco.com.au/Computers/Computer-Accessories/Cables-Accessories/mbeat-11-in-1-Multi-Port-USB-C-Docking-Station/p/124660",
-   "votes": 4,
+   "votes": 6,
    "votes_neg": 0,
-   "comments": 0,
+   "comments": 1,
    "expiry": "2027-01-04T00:00:00+11:00",
    "categories": [
     "Computing",
@@ -73,9 +247,9 @@
    "title": "[NSW] Red Star Erguotou Baijiu 56% 500ml $19.59 ($0.89/Std Drink) + $2.50 Service Fee + Delivery ($0 to Sydney over $69) @ Umall",
    "link": "https://www.ozbargain.com.au/node/990163",
    "url": "https://www.umall.com.au/products/red-star-erguotou-qingxiang-baijiu-56-500ml",
-   "votes": 8,
+   "votes": 9,
    "votes_neg": 0,
-   "comments": 5,
+   "comments": 7,
    "expiry": "",
    "categories": [
     "Alcohol",
@@ -90,9 +264,9 @@
    "title": "Razer Viper V3 Pro Wireless Gaming Mouse - Black (AP Packaging) $99 (Was $279) + Delivery ($0 C&C/ in-Store) @ Centre Com",
    "link": "https://www.ozbargain.com.au/node/990160",
    "url": "https://www.centrecom.com.au/razer-viper-v3-pro-ultra-lightweight-wireless-symmetrical-esports-mouse-black-ap-packaging",
-   "votes": 29,
+   "votes": 49,
    "votes_neg": 0,
-   "comments": 14,
+   "comments": 17,
    "expiry": "2026-12-27T10:00:00+11:00",
    "categories": [
     "Computing",
@@ -108,9 +282,9 @@
    "title": "[NSW] Whole Watermelon for $9.60 @ Woolworths, CircaRetail Shopping Centre, Norwest",
    "link": "https://www.ozbargain.com.au/node/990158",
    "url": "https://www.woolworths.com.au/",
-   "votes": 7,
+   "votes": 10,
    "votes_neg": 0,
-   "comments": 10,
+   "comments": 11,
    "expiry": "",
    "categories": [
     "Groceries",
@@ -139,9 +313,9 @@
    "title": "Nothing over $30 Sitewide + $10 Delivery ($0 C&C/$145 Order) @ General Pants Co",
    "link": "https://www.ozbargain.com.au/node/990155",
    "url": "https://www.generalpants.com/?PPC=Y&gad_campaignid=13007128039&gad_source=1&gclid=Cj0KCQiA3KjZBhDWARIsAKJESt9UT7w1fdZvszu8brkLjad60C7INiA5AmzFOpHdkVxcdcD3ClJ-5ksaAhD2EALw_wcB&gclsrc=aw.ds&keyword_k=general+pants+co",
-   "votes": 48,
+   "votes": 60,
    "votes_neg": 0,
-   "comments": 32,
+   "comments": 36,
    "expiry": "",
    "categories": [
     "Fashion & Apparel",
@@ -173,7 +347,7 @@
    "title": "Up to 50% off selected Bosch Home & Garden Hand Tools, Hand Tools & Shredders @ Bosch DIY Tools via eBay",
    "link": "https://www.ozbargain.com.au/node/990150",
    "url": "https://www.ebay.com.au/str/boschdiypowertoolsaustralia",
-   "votes": 14,
+   "votes": 23,
    "votes_neg": 0,
    "comments": 6,
    "expiry": "2027-01-01T00:00:00+11:00",
@@ -193,7 +367,7 @@
    "url": "https://www.jbhifi.com.au/products/hp-omnibook-3-14-wuxga-ai-pc-laptop-ryzen-ai-5512gb-16gb",
    "votes": 4,
    "votes_neg": 0,
-   "comments": 7,
+   "comments": 12,
    "expiry": "",
    "categories": [
     "Computing",
@@ -209,7 +383,7 @@
    "title": "Ecovacs Deebot T50 PRO Omni Robot Vacuum $477 via Price Check & Click & Collect Only @ The Good Guys",
    "link": "https://www.ozbargain.com.au/node/990148",
    "url": "https://www.thegoodguys.com.au/ecovacs-deebot-t50-pro-omni-robotic-vacuum-deebot-t50-pro-omni-b",
-   "votes": 3,
+   "votes": 4,
    "votes_neg": 0,
    "comments": 3,
    "expiry": "2026-12-24T15:00:00+11:00",
@@ -228,7 +402,7 @@
    "link": "https://www.ozbargain.com.au/node/990146",
    "url": "https://www.kogan.com/au/buy/roborock-qrevo-curv-2-flow-robot-vacuum-excellent-roborock-certified-refurbished/",
    "votes": 4,
-   "votes_neg": 2,
+   "votes_neg": 3,
    "comments": 3,
    "expiry": "2027-01-04T23:59:00+11:00",
    "categories": [
@@ -245,9 +419,9 @@
    "title": "Free US$0.70 (~A$1.08) Cashback for Search & Click-through at Trivago (1 Transaction Per Day Per Member) @ TopCashback US",
    "link": "https://www.ozbargain.com.au/node/990145",
    "url": "https://www.topcashback.com/trivago/",
-   "votes": 28,
+   "votes": 37,
    "votes_neg": 0,
-   "comments": 8,
+   "comments": 9,
    "expiry": "",
    "categories": [
     "Travel",
@@ -261,9 +435,9 @@
    "title": "Free $0.30 Cashback for Hotel Click at Trivago (1 Transaction Every 7 Days Per Member) @ TopCashback AU",
    "link": "https://www.ozbargain.com.au/node/990144",
    "url": "https://www.topcashback.com.au/trivago/",
-   "votes": 97,
+   "votes": 118,
    "votes_neg": 0,
-   "comments": 11,
+   "comments": 13,
    "expiry": "2026-12-23T23:59:00+11:00",
    "categories": [
     "Travel",
@@ -277,7 +451,7 @@
    "title": "The Riverina Dairy Haloumi Truffle 160g $1.75, Cheer Mozzarella Cheese Slices 250g $1.75 @ Coles",
    "link": "https://www.ozbargain.com.au/node/990143",
    "url": "https://www.coles.com.au/product/the-riverina-dairy-haloumi-truffle-160g-2031785",
-   "votes": 2,
+   "votes": 3,
    "votes_neg": 0,
    "comments": 2,
    "expiry": "",
@@ -293,7 +467,7 @@
    "title": "Artist AJB5APro Natural Active/Passive Bass Guitar & Padded Bag $649 Delivered @ Artist Guitars",
    "link": "https://www.ozbargain.com.au/node/990142",
    "url": "https://www.artistguitars.com.au/buy/artist-ajb5apro-natural-active-passive-hybrid-bass-guitar-padded-bag",
-   "votes": 1,
+   "votes": 3,
    "votes_neg": 0,
    "comments": 0,
    "expiry": "",
@@ -310,9 +484,9 @@
    "title": "TP-Link Tapo P100 Smart Plug 4-Pack $49, Blink Outdoor 2K+ 5-Pack $119 + Delivery ($0 C&C/In-Store) @ JB Hi-Fi & Bunnings",
    "link": "https://www.ozbargain.com.au/node/990138",
    "url": "https://www.jbhifi.com.au/products/tp-link-tapo-mini-smart-plug-4-pack",
-   "votes": 13,
+   "votes": 18,
    "votes_neg": 0,
-   "comments": 15,
+   "comments": 16,
    "expiry": "",
    "categories": [
     "Electrical & Electronics",
@@ -328,7 +502,7 @@
    "title": "Belkin 1-Outlet Surge Protector 1800 Joule Rating $18.90 + Delivery ($0 with Prime / $59 Spend) @ Amazon AU",
    "link": "https://www.ozbargain.com.au/node/990137",
    "url": "https://www.amazon.com.au/dp/B0D2KDZDF8",
-   "votes": 8,
+   "votes": 11,
    "votes_neg": 0,
    "comments": 7,
    "expiry": "",
@@ -362,7 +536,7 @@
    "title": "[PC, Mac, Steam] Hades $9.12, Hades II $26.37 @ Steam",
    "link": "https://www.ozbargain.com.au/node/990135",
    "url": "https://store.steampowered.com/app/1145360/Hades/",
-   "votes": 44,
+   "votes": 47,
    "votes_neg": 0,
    "comments": 2,
    "expiry": "2027-01-05T05:00:00+11:00",
@@ -380,9 +554,9 @@
    "title": "ASUS TUF BE6500 Dual-Band WiFi 7 Router $219, ASUS TUF BE9400 Tri-Band WIFI7 Router $349 Shipped @ Amazon AU & Computer Alliance",
    "link": "https://www.ozbargain.com.au/node/990134",
    "url": "https://www.amazon.com.au/dp/B09T9BF6HN?m=ANEGB3WVEVKZB",
-   "votes": 27,
+   "votes": 31,
    "votes_neg": 0,
-   "comments": 15,
+   "comments": 17,
    "expiry": "2026-12-31T23:59:00+11:00",
    "categories": [
     "Computing",
@@ -398,7 +572,7 @@
    "title": "[PC, Steam] Free - CyberArena @ Steam",
    "link": "https://www.ozbargain.com.au/node/990133",
    "url": "https://store.steampowered.com/app/3751810/CyberArena/",
-   "votes": 78,
+   "votes": 92,
    "votes_neg": 0,
    "comments": 0,
    "expiry": "2026-12-30T05:00:00+11:00",
@@ -433,9 +607,9 @@
    "title": "Ozito 1000W 1160psi High Pressure Washer HPW-1160 $49.89 + Delivery ($0 C&C/ in-Store/ OnePass) @ Bunnings",
    "link": "https://www.ozbargain.com.au/node/990131",
    "url": "https://www.bunnings.com.au/ozito-1000w-1160psi-high-pressure-washer-hpw-1160_p0620787",
-   "votes": 57,
+   "votes": 65,
    "votes_neg": 0,
-   "comments": 20,
+   "comments": 24,
    "expiry": "",
    "categories": [
     "Home & Garden",
@@ -513,13 +687,30 @@
    "posted": "2026-12-23T02:32:13Z"
   },
   {
+   "node": "990119",
+   "title": "[NSW] Corona Extra Case of 24 330ml Bottles $40 + Shipping ($0 C&C) @ Super Cellars (Bardwell Park)",
+   "link": "https://www.ozbargain.com.au/node/990119",
+   "url": "https://bardwellpark.shop.supercellars.com.au/lines/corona-extra-beer-bottle-24-x-355ml",
+   "votes": 12,
+   "votes_neg": 0,
+   "comments": 11,
+   "expiry": "",
+   "categories": [
+    "Alcohol",
+    "Beer",
+    "Corona",
+    "Corona Extra"
+   ],
+   "posted": "2026-12-23T02:01:54Z"
+  },
+  {
    "node": "990118",
    "title": "Custom Black T-Shirt A$11.30 Shipped @ Sticker Mule",
    "link": "https://www.ozbargain.com.au/node/990118",
    "url": "https://www.stickermule.com/deals",
-   "votes": 90,
+   "votes": 105,
    "votes_neg": 0,
-   "comments": 46,
+   "comments": 50,
    "expiry": "2026-12-26T00:00:00+11:00",
    "categories": [
     "Fashion & Apparel",
@@ -569,9 +760,9 @@
    "title": "Board Games: Buy 2 Get 20% off, Buy 3 Get 30% off, Buy 4 Get 40% off @ EB Games/Zing (In-Store Only)",
    "link": "https://www.ozbargain.com.au/node/990097",
    "url": "https://www.ebgames.com.au/boxing-day-sale",
-   "votes": 30,
+   "votes": 31,
    "votes_neg": 0,
-   "comments": 19,
+   "comments": 20,
    "expiry": "",
    "categories": [
     "Gaming",
@@ -600,9 +791,9 @@
    "title": "10% off TCN Dad, Mum, Love, Shop, Active and Holiday & Hotel Gift Cards (Digital or Physical) + $2.95 Physical Del @ Card.Gift",
    "link": "https://www.ozbargain.com.au/node/990094",
    "url": "https://card.gift/",
-   "votes": 8,
+   "votes": 15,
    "votes_neg": 0,
-   "comments": 12,
+   "comments": 15,
    "expiry": "2026-12-27T23:59:00+11:00",
    "categories": [
     "Other",
@@ -681,7 +872,7 @@
    "title": "10% off Mitre 10 eGift Cards (Requires Free Mighty Rewards Membership) @ Mitre 10",
    "link": "https://www.ozbargain.com.au/node/990088",
    "url": "https://www.mitre10.com.au/gift-card-6328785",
-   "votes": 12,
+   "votes": 14,
    "votes_neg": 0,
    "comments": 2,
    "expiry": "2026-12-25T00:00:00+11:00",
@@ -4917,190 +5108,6 @@
     "Prepaid Mobile Plan"
    ],
    "posted": "2026-12-19T00:58:35Z"
-  },
-  {
-   "node": "989592",
-   "title": "[VIC] 1/4 Charcoal Chicken Quarter Meal $5 @ El Jannah (Fountain Gate, Narre Warren)",
-   "link": "https://www.ozbargain.com.au/node/989592",
-   "url": "https://www.instagram.com/p/Dg9EpOzTxY6/?dmpr=cDB1czM3d2luNno%3D",
-   "votes": 8,
-   "votes_neg": 0,
-   "comments": 15,
-   "expiry": "",
-   "categories": [
-    "Dining & Takeaway",
-    "Fast Food"
-   ],
-   "posted": "2026-12-18T23:58:53Z"
-  },
-  {
-   "node": "989591",
-   "title": "EcoFlow Delta 3 Max Plus 3000W Portable Power Station Black $2,599 (C&C/In-Store Only) @ Anaconda",
-   "link": "https://www.ozbargain.com.au/node/989591",
-   "url": "https://www.anacondastores.com/en-au/p/ecoflow-delta-3-max-plus-3000w-portable-power-station/BP90266076-black",
-   "votes": 1,
-   "votes_neg": 0,
-   "comments": 7,
-   "expiry": "",
-   "categories": [
-    "Electrical & Electronics",
-    "Battery",
-    "Lithium Battery"
-   ],
-   "posted": "2026-12-18T23:46:58Z"
-  },
-  {
-   "node": "989588",
-   "title": "[PC, Steam] Mirror's Edge Catalyst $1.49 @ Steam",
-   "link": "https://www.ozbargain.com.au/node/989588",
-   "url": "https://store.steampowered.com/app/1233570/Mirrors_Edge_Catalyst/",
-   "votes": 46,
-   "votes_neg": 0,
-   "comments": 9,
-   "expiry": "2027-01-05T05:00:00+11:00",
-   "categories": [
-    "Gaming",
-    "Electronic Arts",
-    "Mirror's Edge Catalyst",
-    "PC Game",
-    "Steam Game"
-   ],
-   "posted": "2026-12-18T23:29:56Z"
-  },
-  {
-   "node": "989587",
-   "title": "ASICS Novablast 6 $175 Delivered @ Shoe Grab",
-   "link": "https://www.ozbargain.com.au/node/989587",
-   "url": "https://shoegrab.com.au/products/mens-asics-novablast-6-triple-white",
-   "votes": 19,
-   "votes_neg": 0,
-   "comments": 4,
-   "expiry": "",
-   "categories": [
-    "Sports & Outdoors",
-    "ASICS",
-    "ASICS Novablast 6",
-    "Running Shoes"
-   ],
-   "posted": "2026-12-18T23:28:28Z"
-  },
-  {
-   "node": "989586",
-   "title": "10% off Sitewide (Free Membership Required) + Delivery ($0 C&C/ $199 Order) @ Dan Murphy's Online & App (Excl. SA, NT)",
-   "link": "https://www.ozbargain.com.au/node/989586",
-   "url": "https://www.danmurphys.com.au/dm/home",
-   "votes": 52,
-   "votes_neg": 0,
-   "comments": 22,
-   "expiry": "2026-12-21T00:00:00+11:00",
-   "categories": [
-    "Alcohol",
-    "Beer",
-    "Liquor",
-    "Pre-Mixed Drink",
-    "Wine"
-   ],
-   "posted": "2026-12-18T23:18:19Z"
-  },
-  {
-   "node": "989579",
-   "title": "10% off $25, $50, $75 & $100 DoorDash eGift Cards (Max 2 Per Account) @ Google Play",
-   "link": "https://www.ozbargain.com.au/node/989579",
-   "url": "https://play.google.com/store/giftcards/details?id=R0NfQVVfQkxBQ0tIQVdLX05FVFdPUktfUEwwMDIwNjE2Ng%3D%3D",
-   "votes": 11,
-   "votes_neg": 0,
-   "comments": 3,
-   "expiry": "2027-01-02T00:00:00+11:00",
-   "categories": [
-    "Dining & Takeaway",
-    "DoorDash Gift Card",
-    "Gift Card"
-   ],
-   "posted": "2026-12-18T22:13:04Z"
-  },
-  {
-   "node": "989578",
-   "title": "McLaren Vale Cabernet Sauvignon 2024 12-Bottles $99 Delivered (RRP $264, $0 SA C&C) @ Bec Hardy Wines",
-   "link": "https://www.ozbargain.com.au/node/989578",
-   "url": "https://bechardy.com.au/products/lakeside-cabernet-sauvignon-2024-12-pack?variant=48766626169049",
-   "votes": 6,
-   "votes_neg": 0,
-   "comments": 0,
-   "expiry": "",
-   "categories": [
-    "Alcohol",
-    "Cabernet Sauvignon",
-    "Free Shipping",
-    "Wine"
-   ],
-   "posted": "2026-12-18T21:53:24Z"
-  },
-  {
-   "node": "989577",
-   "title": "20% Cashback on HOYTS (and Expired: Event Cinemas) eGift Cards @ ShopBack",
-   "link": "https://www.ozbargain.com.au/node/989577",
-   "url": "https://www.shopback.com.au/ecommerce/checkout/sboc_HOYTS_50.00_2026-12-19_Promo",
-   "votes": 34,
-   "votes_neg": 0,
-   "comments": 7,
-   "expiry": "",
-   "categories": [
-    "Entertainment",
-    "Cashback",
-    "Gift Card",
-    "Movie Ticket"
-   ],
-   "posted": "2026-12-18T21:46:56Z"
-  },
-  {
-   "node": "989573",
-   "title": "Full Boar 70 Pc Impact Bit Set $24 + Shipping ($0 with One Pass) @ Bunnings Warehouse",
-   "link": "https://www.ozbargain.com.au/node/989573",
-   "url": "https://www.bunnings.com.au/full-boar-70-piece-impact-torsion-bit-set-fibs-70_p1113441?gad_campaignid=20298036952&gad_source=1&gbraid=0AAAAADtbEB8TwY4gDWZhWeJ8k3aa_pz-9&gclid=Cj0KCQiA0JPZBhDlARIsABD51_HJN_i7hy5StpX7pRPDrxuBV1e2C-1q5&gclsrc=aw.ds&store=5212",
-   "votes": 114,
-   "votes_neg": 0,
-   "comments": 44,
-   "expiry": "",
-   "categories": [
-    "Home & Garden",
-    "Full Boar",
-    "Impact Driver Bits"
-   ],
-   "posted": "2026-12-18T21:27:55Z"
-  },
-  {
-   "node": "989570",
-   "title": "HP OmniDesk Desktop AMD Ryzen 5 8500G, 1x16GB DDR5, 256GB SSD $639.20 Delivered @ HP eBay",
-   "link": "https://www.ozbargain.com.au/node/989570",
-   "url": "https://www.ebay.com.au/itm/366364223077?_skw=omnidesk&hash=item554d026665%3Ag%3AzZQAAeSwP8ZrJOVa&itmmeta=01MA5DSCYZ9QGG5P73WKDQMSSQ",
-   "votes": 45,
-   "votes_neg": 0,
-   "comments": 47,
-   "expiry": "",
-   "categories": [
-    "Computing",
-    "Computer",
-    "Desktop Computer",
-    "HP",
-    "HP OmniDesk Desktop PC M02"
-   ],
-   "posted": "2026-12-18T20:49:36Z"
-  },
-  {
-   "node": "989567",
-   "title": "[NSW] 200 Free 2 Original Tenders, 2 Wings, 1 Drink from 12pm Sunday (20/12) @ Nashville Fried Chicken (Minto, Instagram Req.)",
-   "link": "https://www.ozbargain.com.au/node/989567",
-   "url": "https://www.instagram.com/reels/DhCs3rCToEe/",
-   "votes": 1,
-   "votes_neg": 0,
-   "comments": 1,
-   "expiry": "2026-12-21T00:00:00+11:00",
-   "categories": [
-    "Dining & Takeaway",
-    "Chicken Tenders",
-    "Chicken Wings"
-   ],
-   "posted": "2026-12-18T19:58:14Z"
   }
  ]
 }
