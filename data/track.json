@@ -155,7 +155,7 @@
  },
  "delonghi-rivelia@Kogan": {
   "seen": null,
-  "tried": "2026-12-22"
+  "tried": "2026-12-23"
  },
  "dreame-aero-straight-pro@JB Hi-Fi": {
   "auto": true,
@@ -179,7 +179,7 @@
  },
  "dyson-airstrait@Dyson AU": {
   "seen": null,
-  "tried": "2026-12-22"
+  "tried": "2026-12-23"
  },
  "dyson-airstrait@The Good Guys": {
   "checked": "2026-12-23",
@@ -187,7 +187,7 @@
  },
  "dyson-airwrap-coanda2x@Dyson AU": {
   "seen": null,
-  "tried": "2026-12-22"
+  "tried": "2026-12-23"
  },
  "dyson-airwrap-coanda2x@The Good Guys": {
   "checked": "2026-12-21",
@@ -195,7 +195,7 @@
  },
  "dyson-airwrap-id@Dyson AU": {
   "seen": null,
-  "tried": "2026-12-22"
+  "tried": "2026-12-23"
  },
  "dyson-airwrap-id@Harvey Norman": {
   "seen": null,
@@ -207,15 +207,15 @@
  },
  "dyson-airwrap-origin@Dyson AU": {
   "seen": null,
-  "tried": "2026-12-22"
+  "tried": "2026-12-23"
  },
  "dyson-clean-wash-hygiene@Dyson AU": {
   "seen": null,
-  "tried": "2026-12-22"
+  "tried": "2026-12-23"
  },
  "dyson-cool-tower@Dyson AU": {
   "seen": null,
-  "tried": "2026-12-22"
+  "tried": "2026-12-23"
  },
  "dyson-hp2@Kogan": {
   "seen": null,
@@ -227,7 +227,7 @@
  },
  "dyson-pc1@Dyson AU": {
   "seen": null,
-  "tried": "2026-12-22"
+  "tried": "2026-12-23"
  },
  "dyson-pencilwash@Dyson AU": {
   "seen": null,
@@ -235,11 +235,11 @@
  },
  "dyson-r2-nurovi@Dyson AU": {
   "seen": null,
-  "tried": "2026-12-22"
+  "tried": "2026-12-23"
  },
  "dyson-spot-scrub@Dyson AU": {
   "seen": null,
-  "tried": "2026-12-22"
+  "tried": "2026-12-23"
  },
  "dyson-spot-scrub@JB Hi-Fi": {
   "checked": "2026-12-20",
@@ -247,7 +247,7 @@
  },
  "dyson-supersonic-nural@Dyson AU": {
   "seen": null,
-  "tried": "2026-12-22"
+  "tried": "2026-12-23"
  },
  "dyson-supersonic-nural@The Good Guys": {
   "checked": "2026-12-23",
@@ -255,11 +255,11 @@
  },
  "dyson-supersonic@Dyson AU": {
   "seen": null,
-  "tried": "2026-12-22"
+  "tried": "2026-12-23"
  },
  "dyson-v15-detect-abs-dok@Dyson AU": {
   "seen": null,
-  "tried": "2026-12-22"
+  "tried": "2026-12-23"
  },
  "dyson-v15-detect-absolute@The Good Guys": {
   "checked": "2026-12-23",
@@ -267,7 +267,7 @@
  },
  "dyson-v16-piston@Dyson AU": {
   "seen": null,
-  "tried": "2026-12-22"
+  "tried": "2026-12-23"
  },
  "dyson-v16-piston@The Good Guys": {
   "auto": true,
@@ -276,7 +276,7 @@
  },
  "dyson-v8-advanced-car@Dyson AU": {
   "seen": null,
-  "tried": "2026-12-22"
+  "tried": "2026-12-23"
  },
  "dyson-v8-advanced-car@The Good Guys": {
   "checked": "2026-12-23",
@@ -290,7 +290,7 @@
  },
  "dyson-v8-cyclone@Dyson AU": {
   "seen": null,
-  "tried": "2026-12-22"
+  "tried": "2026-12-23"
  },
  "dyson-v8-cyclone@The Good Guys": {
   "auto": true,
@@ -437,6 +437,10 @@
  "galaxy-tab-s10-fe@The Good Guys": {
   "url": "https://www.thegoodguys.com.au/samsung-tab-s10-fe-wi-fi-8gb-128gb-grey-sm-x520nzaaxsa"
  },
+ "galaxy-tab-s10-ultra@JB Hi-Fi": {
+  "checked": "2026-12-24",
+  "url": "https://www.jbhifi.com.au/products/samsung-galaxy-tab-s10-ultra-14-6-wi-fi-256gb-grey"
+ },
  "galaxy-watch-ultra2@JB Hi-Fi": {
   "url": "https://jbhifi.com.au/products/samsung-galaxy-watch-ultra2-47mm-titanium-grey-marine-black"
  },
@@ -520,6 +524,10 @@
    "(no sitemap match in 108056 urls)"
   ],
   "tried": "2026-11-30"
+ },
+ "hisense-85-q6sau@The Good Guys": {
+  "checked": "2026-12-24",
+  "url": "https://www.thegoodguys.com.au/hisense-85-inches-q6sau-4k-hi-qled-smart-tv-2026-85q6sau"
  },
  "honor-600@The Good Guys": {
   "auto": true,
@@ -610,7 +618,7 @@
   "seen": [
    "(no sitemap match in 0 urls)"
   ],
-  "tried": "2026-12-22"
+  "tried": "2026-12-23"
  },
  "kingston-fury-renegade-2tb@Scorptec": {
   "seen": null,
@@ -620,7 +628,7 @@
   "seen": [
    "(no sitemap match in 0 urls)"
   ],
-  "tried": "2026-12-22"
+  "tried": "2026-12-23"
  },
  "kitchenaid-ksm45@KitchenAid AU": {
   "seen": null,
@@ -826,6 +834,14 @@
  "lg-83-c6@The Good Guys": {
   "url": "https://www.thegoodguys.com.au/lg-83-inches-oled-evo-ai-c6-4k-smart-tv-2026-oled83c6psa"
  },
+ "lg-85-qned70b@JB Hi-Fi": {
+  "checked": "2026-12-24",
+  "url": "https://www.jbhifi.com.au/products/lg-85-qned70b-ai-mini-led-4k-smart-tv-2026"
+ },
+ "lg-85-qned70b@The Good Guys": {
+  "checked": "2026-12-24",
+  "url": "https://www.thegoodguys.com.au/lg-85-inches-qned70b-ai-mini-led-4k-smart-tv-2026-85qned70bsa"
+ },
  "lg-stanbyme-2@The Good Guys": {
   "url": "https://www.thegoodguys.com.au/lg-27-inches-stanbyme-2-portable-smart-touch-screen-tv-27lx6tdga"
  },
@@ -983,7 +999,7 @@
  },
  "pixel-11@Kogan": {
   "seen": null,
-  "tried": "2026-12-22"
+  "tried": "2026-12-23"
  },
  "pixel-buds-pro-2@JB Hi-Fi": {
   "url": "https://jbhifi.com.au/products/google-pixel-buds-pro-2-hazel"
@@ -1204,7 +1220,7 @@
  },
  "sonos-ace@Sonos AU": {
   "seen": null,
-  "tried": "2026-12-22"
+  "tried": "2026-12-23"
  },
  "sonos-ace@The Good Guys": {
   "url": "https://www.thegoodguys.com.au/sonos-ace-noise-cancelling-headphones-aceg1r21blk"
@@ -1215,7 +1231,7 @@
  },
  "sonos-arc-ultra@Sonos AU": {
   "seen": null,
-  "tried": "2026-12-22"
+  "tried": "2026-12-23"
  },
  "sonos-beam-2@JB Hi-Fi": {
   "auto": true,
@@ -1224,15 +1240,15 @@
  },
  "sonos-beam-2@Sonos AU": {
   "seen": null,
-  "tried": "2026-12-22"
+  "tried": "2026-12-23"
  },
  "sonos-move-2@Sonos AU": {
   "seen": null,
-  "tried": "2026-12-22"
+  "tried": "2026-12-23"
  },
  "sonos-play@Sonos AU": {
   "seen": null,
-  "tried": "2026-12-22"
+  "tried": "2026-12-23"
  },
  "sony-65-bravia5@The Good Guys": {
   "auto": true,
@@ -1276,7 +1292,7 @@
  },
  "sony-wh1000xm6@Kogan": {
   "seen": null,
-  "tried": "2026-12-22"
+  "tried": "2026-12-23"
  },
  "sony-wh1000xm6@Sony AU": {
   "seen": null,
@@ -1296,7 +1312,7 @@
  },
  "surface-laptop-7@Kogan": {
   "seen": null,
-  "tried": "2026-12-22"
+  "tried": "2026-12-23"
  },
  "switch-2-camera@Big W": {
   "seen": [
@@ -1381,6 +1397,14 @@
   "checked": "2026-12-20",
   "url": "https://www.thegoodguys.com.au/tcl-85-inches-c8l-premium-sqd-mini-led-google-tv-with-gemini-2026-85c8l"
  },
+ "tcl-98-c7l@JB Hi-Fi": {
+  "checked": "2026-12-24",
+  "url": "https://www.jbhifi.com.au/products/tcl-98-c7l-sqd-mini-led-4k-uhd-google-tv-with-gemini-2026"
+ },
+ "tcl-98-c7l@The Good Guys": {
+  "checked": "2026-12-24",
+  "url": "https://www.thegoodguys.com.au/tcl-98-inches-c7l-premium-sqd-mini-led-google-tv-with-gemini-2026-98c7l"
+ },
  "tcl-98-p8ls@The Good Guys": {
   "auto": true,
   "checked": "2026-11-29",
@@ -1414,29 +1438,5 @@
  "westinghouse-600-oven@Harvey Norman": {
   "seen": null,
   "tried": "2026-11-30"
- },
- "galaxy-tab-s10-ultra@JB Hi-Fi": {
-  "checked": "2026-12-24",
-  "url": "https://www.jbhifi.com.au/products/samsung-galaxy-tab-s10-ultra-14-6-wi-fi-256gb-grey"
- },
- "lg-85-qned70b@The Good Guys": {
-  "checked": "2026-12-24",
-  "url": "https://www.thegoodguys.com.au/lg-85-inches-qned70b-ai-mini-led-4k-smart-tv-2026-85qned70bsa"
- },
- "lg-85-qned70b@JB Hi-Fi": {
-  "checked": "2026-12-24",
-  "url": "https://www.jbhifi.com.au/products/lg-85-qned70b-ai-mini-led-4k-smart-tv-2026"
- },
- "tcl-98-c7l@The Good Guys": {
-  "checked": "2026-12-24",
-  "url": "https://www.thegoodguys.com.au/tcl-98-inches-c7l-premium-sqd-mini-led-google-tv-with-gemini-2026-98c7l"
- },
- "tcl-98-c7l@JB Hi-Fi": {
-  "checked": "2026-12-24",
-  "url": "https://www.jbhifi.com.au/products/tcl-98-c7l-sqd-mini-led-4k-uhd-google-tv-with-gemini-2026"
- },
- "hisense-85-q6sau@The Good Guys": {
-  "checked": "2026-12-24",
-  "url": "https://www.thegoodguys.com.au/hisense-85-inches-q6sau-4k-hi-qled-smart-tv-2026-85q6sau"
  }
 }

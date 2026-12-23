@@ -141,9 +141,9 @@
       "date": "2026-11-27"
     },
     "RTL_PAGE": {
-      "name": "Retailer product pages (Strikethrough price tracker, 23 Dec)",
+      "name": "Retailer product pages (Strikethrough price tracker, 24 Dec)",
       "url": "https://strikethrough.com.au/method/",
-      "date": "2026-12-23"
+      "date": "2026-12-24"
     },
     "CROCS_CM": {
       "name": "Crocs AU Cyber Sale (product pages, checked 30 Nov)",
@@ -338,7 +338,7 @@
       "Vacuums & Floorcare",
       "The Good Guys",
       1349,
-      885.0,
+      845.0,
       "higher_before",
       845.0,
       "Was $845 on Black Friday",
@@ -534,7 +534,7 @@
       "TVs & Home Theatre",
       "The Good Guys",
       4995,
-      4495.0,
+      2995.0,
       "higher_before",
       2888.0,
       "Was $2,888 on Black Friday",
@@ -612,7 +612,7 @@
       "TVs & Home Theatre",
       "The Good Guys",
       1295,
-      1195.0,
+      945.0,
       "higher_before",
       945.0,
       "Was $945 on Black Friday",
@@ -1833,7 +1833,7 @@
       "none",
       "",
       "Grey",
-      "RTL_2412",
+      "RTL_PAGE",
       "https://www.jbhifi.com.au/products/samsung-galaxy-tab-s10-ultra-14-6-wi-fi-256gb-grey"
     ],
     [
@@ -1847,7 +1847,7 @@
       "none",
       "",
       "85QNED70BSA; deal ends 30 Dec. JB Hi-Fi has the same price",
-      "RTL_2412",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/lg-85-inches-qned70b-ai-mini-led-4k-smart-tv-2026-85qned70bsa"
     ],
     [
@@ -1861,7 +1861,7 @@
       "none",
       "",
       "85QNED70BSA. The Good Guys has the same price",
-      "RTL_2412",
+      "RTL_PAGE",
       "https://www.jbhifi.com.au/products/lg-85-qned70b-ai-mini-led-4k-smart-tv-2026"
     ],
     [
@@ -1875,7 +1875,7 @@
       "none",
       "",
       "98C7L; deal ends 30 Dec. JB Hi-Fi has the same price",
-      "RTL_2412",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/tcl-98-inches-c7l-premium-sqd-mini-led-google-tv-with-gemini-2026-98c7l"
     ],
     [
@@ -1889,7 +1889,7 @@
       "none",
       "",
       "98C7L. The Good Guys has the same price",
-      "RTL_2412",
+      "RTL_PAGE",
       "https://www.jbhifi.com.au/products/tcl-98-c7l-sqd-mini-led-4k-uhd-google-tv-with-gemini-2026"
     ],
     [
@@ -1903,7 +1903,7 @@
       "none",
       "",
       "85Q6SAU; deal ends 30 Dec. JB Hi-Fi is $1,344 without a was-price",
-      "RTL_2412",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/hisense-85-inches-q6sau-4k-hi-qled-smart-tv-2026-85q6sau"
     ]
   ],

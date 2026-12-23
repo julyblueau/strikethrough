@@ -1026,5 +1026,26 @@
   "from": 397.0,
   "to": 397.0,
   "why": "sold out online"
+ },
+ {
+  "date": "2026-12-24",
+  "deal": "dyson-v16-piston@The Good Guys",
+  "change": "down",
+  "from": 885.0,
+  "to": 845.0
+ },
+ {
+  "date": "2026-12-24",
+  "deal": "tcl-98-p8ls@The Good Guys",
+  "change": "down",
+  "from": 4495.0,
+  "to": 2995.0
+ },
+ {
+  "date": "2026-12-24",
+  "deal": "hisense-75-q6sau@The Good Guys",
+  "change": "down",
+  "from": 1195.0,
+  "to": 945.0
  }
 ]
