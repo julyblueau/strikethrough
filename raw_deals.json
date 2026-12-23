@@ -204,6 +204,11 @@
       "name": "Retailer sale and product pages – Boxing Day (checked 23 Dec)",
       "url": "https://www.thegoodguys.com.au/deals/boxing-day-dyson",
       "date": "2026-12-23"
+    },
+    "RTL_2412": {
+      "name": "Retailer sale and product pages – Boxing Day (checked 24 Dec)",
+      "url": "https://www.thegoodguys.com.au/deals/boxing-day-tvs",
+      "date": "2026-12-24"
     }
   },
   "house_brands": {
@@ -293,7 +298,7 @@
       "Hisense",
       "TVs & Home Theatre",
       "The Good Guys",
-      4995,
+      3977,
       2445.0,
       "higher_before",
       2378.0,
@@ -345,11 +350,11 @@
       "Ecovacs",
       "Vacuums & Floorcare",
       "JB Hi-Fi",
-      1499,
+      1299,
       588.0,
       "none",
       "",
-      "$56 cheaper than on Black Friday ($644)",
+      "$56 cheaper than on Black Friday ($644). The Good Guys has it for $497 (deal ends 24 Dec)",
       "RTL_PAGE"
     ],
     [
@@ -665,7 +670,7 @@
       1387,
       "none",
       "",
-      "Titanium Black. Harvey Norman had it for $1,735 on Black Friday",
+      "Titanium Black. Harvey Norman had it for $1,735 on Black Friday. Deal ends 24 Dec",
       "RTL_PAGE",
       "https://www.jbhifi.com.au/products/samsung-galaxy-s25-ultra-256gb-titanium-black"
     ],
@@ -1816,6 +1821,90 @@
       "Platinum or Graphite. $30 under its Black Friday price ($1,779). The was-price is another retailer's advertised price, quoted by Kogan",
       "RTL_2312",
       "https://www.kogan.com/au/buy/microsoft-surface-7-138-snapdragon-x-plus-touchscreen-copilot-laptop-16gb-512gb-platinum-microsoft/"
+    ],
+    [
+      "galaxy-tab-s10-ultra",
+      "Samsung Galaxy Tab S10 Ultra 14.6\" Wi-Fi (256GB)",
+      "Samsung",
+      "Tablets & eReaders",
+      "JB Hi-Fi",
+      1599,
+      1199,
+      "none",
+      "",
+      "Grey",
+      "RTL_2412",
+      "https://www.jbhifi.com.au/products/samsung-galaxy-tab-s10-ultra-14-6-wi-fi-256gb-grey"
+    ],
+    [
+      "lg-85-qned70b",
+      "LG 85\" QNED70B Mini LED 4K TV (2026)",
+      "LG",
+      "TVs & Home Theatre",
+      "The Good Guys",
+      2495,
+      1566,
+      "none",
+      "",
+      "85QNED70BSA; deal ends 30 Dec. JB Hi-Fi has the same price",
+      "RTL_2412",
+      "https://www.thegoodguys.com.au/lg-85-inches-qned70b-ai-mini-led-4k-smart-tv-2026-85qned70bsa"
+    ],
+    [
+      "lg-85-qned70b",
+      "LG 85\" QNED70B Mini LED 4K TV (2026)",
+      "LG",
+      "TVs & Home Theatre",
+      "JB Hi-Fi",
+      2495,
+      1566,
+      "none",
+      "",
+      "85QNED70BSA. The Good Guys has the same price",
+      "RTL_2412",
+      "https://www.jbhifi.com.au/products/lg-85-qned70b-ai-mini-led-4k-smart-tv-2026"
+    ],
+    [
+      "tcl-98-c7l",
+      "TCL 98\" C7L SQD-Mini LED Google TV (2026)",
+      "TCL",
+      "TVs & Home Theatre",
+      "The Good Guys",
+      5995,
+      3977,
+      "none",
+      "",
+      "98C7L; deal ends 30 Dec. JB Hi-Fi has the same price",
+      "RTL_2412",
+      "https://www.thegoodguys.com.au/tcl-98-inches-c7l-premium-sqd-mini-led-google-tv-with-gemini-2026-98c7l"
+    ],
+    [
+      "tcl-98-c7l",
+      "TCL 98\" C7L SQD-Mini LED Google TV (2026)",
+      "TCL",
+      "TVs & Home Theatre",
+      "JB Hi-Fi",
+      5995,
+      3977,
+      "none",
+      "",
+      "98C7L. The Good Guys has the same price",
+      "RTL_2412",
+      "https://www.jbhifi.com.au/products/tcl-98-c7l-sqd-mini-led-4k-uhd-google-tv-with-gemini-2026"
+    ],
+    [
+      "hisense-85-q6sau",
+      "Hisense 85\" Q6SAU 4K Hi-QLED TV (2026)",
+      "Hisense",
+      "TVs & Home Theatre",
+      "The Good Guys",
+      1695,
+      1345,
+      "none",
+      "",
+      "85Q6SAU; deal ends 30 Dec. JB Hi-Fi is $1,344 without a was-price",
+      "RTL_2412",
+      "https://www.thegoodguys.com.au/hisense-85-inches-q6sau-4k-hi-qled-smart-tv-2026-85q6sau"
     ]
   ],
   "community": {
