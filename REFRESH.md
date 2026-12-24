@@ -1,5 +1,7 @@
 > **Year-round mode (from 1 Dec 2026).** The daily GitHub Action (`.github/workflows/prices.yml`) now reads retailer pages, applies the results to raw_deals.json (`scripts/apply_tracker.py`: ended deals removed, price changes applied, unchecked deals retired after 3 days), rebuilds and pushes. Manual refreshes are only needed when adding new deals (e.g. for Boxing Day). Sale dates for the countdown live in `build_calendar.py`: when a TBC sale is announced, set its dates and `fixed=True`. Black Friday 2026 is archived in `data/season-2026/` with its report at /report/black-friday-2026/ (`build_report.py`).
 
+> **Boxing Day copy (added 25 Dec 2026, revert from 7 Jan 2027).** index.html has a Boxing Day banner ("Boxing Day vs Black Friday", count filled live from 'Cheaper before' deals; dismiss key st-bd-x), a Boxing Day <title>/meta description/og tags, and og:image og/boxing-day.jpg. After the sale, restore the generic title ("Australian Deals, Checked: Is That Discount Real? | Strikethrough"), description, og tags, og/home.jpg?v=4, and replace the banner.
+
 # Twice-daily deal refresh (runbook)
 
 Run from the Strikethrough working session (repo at /home/claude/strikethrough, push access already set up).

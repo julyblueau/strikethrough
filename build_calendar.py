@@ -10,7 +10,7 @@ import json, pathlib, sys
 
 rows = [
     # event, start, end, when (shown), what usually drops, fixed date?
-    ("Boxing Day sales", "2026-12-26", "2027-01-03", "Sat 26 Dec, into early January",
+    ("Boxing Day sales", "2026-12-26", "2027-01-06", "Sat 26 Dec – early January",
      "TVs, appliances, furniture, fashion, last year's models", True),
     ("Click Frenzy Mayhem", None, None, "Usually mid-May",
      "Tech, beauty, fashion, travel", False),

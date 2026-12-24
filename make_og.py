@@ -53,6 +53,9 @@ async def main():
     n_rets = len({r["retailer"] for r in rows})
     jobs = [("home", card("Is that discount actually real?",
                           f"{n_deals}+ deals checked against price history and {n_rets} Australian retailers. Free, re-checked daily.", None, "#ff453a"))]
+    # Seasonal card used by index.html during the Boxing Day sale (swap back to og/home.jpg afterwards)
+    jobs.append(("boxing-day", card("Boxing Day: cheaper than Black Friday?",
+                                    "Deals checked against Black Friday prices, price history and other Australian retailers.", None, "#ff453a")))
     for c in cats:
         s = slugify(c)
         jobs.append((s, card(f"{c} deals, checked",
