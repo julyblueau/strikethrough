@@ -141,9 +141,9 @@
       "date": "2026-11-27"
     },
     "RTL_PAGE": {
-      "name": "Retailer product pages (Strikethrough price tracker, 24 Dec)",
+      "name": "Retailer product pages (Strikethrough price tracker, 25 Dec)",
       "url": "https://strikethrough.com.au/method/",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     "CROCS_CM": {
       "name": "Crocs AU Cyber Sale (product pages, checked 30 Nov)",
@@ -539,7 +539,7 @@
       "TVs & Home Theatre",
       "The Good Guys",
       4995,
-      2995.0,
+      2745.0,
       "higher_before",
       2888.0,
       "Was $2,888 on Black Friday",
@@ -621,7 +621,7 @@
       "none",
       "",
       "75Q6SAU; deal ends 6 Jan. $57 cheaper than on Black Friday ($945). The Good Guys' ticket price is now $945 (it was $1,295 over Black Friday)",
-      "RTL_2512",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/hisense-75-inches-q6sau-4k-hi-qled-smart-tv-2026-75q6sau"
     ],
     [
@@ -667,48 +667,6 @@
       "https://www.jbhifi.com.au/products/samsung-galaxy-s26-5g-256gb-black"
     ],
     [
-      "galaxy-watch9-40",
-      "Samsung Galaxy Watch9 40mm (Bluetooth)",
-      "Samsung",
-      "Phones & Wearables",
-      "JB Hi-Fi",
-      649,
-      454,
-      "none",
-      "",
-      "Graphite",
-      "RTL_PAGE",
-      "https://jbhifi.com.au/products/samsung-galaxy-watch9-40mm-graphite"
-    ],
-    [
-      "pixel-buds-pro-2",
-      "Google Pixel Buds Pro 2",
-      "Google",
-      "Headphones & Audio",
-      "JB Hi-Fi",
-      379,
-      224,
-      "none",
-      "",
-      "Hazel",
-      "RTL_PAGE",
-      "https://jbhifi.com.au/products/google-pixel-buds-pro-2-hazel"
-    ],
-    [
-      "galaxy-buds4",
-      "Samsung Galaxy Buds4",
-      "Samsung",
-      "Headphones & Audio",
-      "JB Hi-Fi",
-      299,
-      194,
-      "none",
-      "",
-      "Black",
-      "RTL_PAGE",
-      "https://www.jbhifi.com.au/products/samsung-galaxy-buds4-black"
-    ],
-    [
       "ue-boom-4",
       "Ultimate Ears Boom 4",
       "Ultimate Ears",
@@ -721,34 +679,6 @@
       "Black",
       "RTL_PAGE",
       "https://www.jbhifi.com.au/products/ultimate-ears-boom-4-portable-bluetooth-speaker-black"
-    ],
-    [
-      "fire-tv-stick-4k-select",
-      "Amazon Fire TV Stick 4K Select",
-      "Amazon",
-      "TVs & Home Theatre",
-      "JB Hi-Fi",
-      109,
-      39,
-      "none",
-      "",
-      "2025 model",
-      "RTL_PAGE",
-      "https://www.jbhifi.com.au/products/amazon-fire-tv-stick-4k-select-2025"
-    ],
-    [
-      "sennheiser-accentum-plus",
-      "Sennheiser Accentum Plus Wireless Headphones",
-      "Sennheiser",
-      "Headphones & Audio",
-      "JB Hi-Fi",
-      399,
-      199,
-      "none",
-      "",
-      "Black",
-      "RTL_PAGE",
-      "https://jbhifi.com.au/products/sennheiser-accentum-plus-adaptive-nc-wireless-over-ear-headphones-black"
     ],
     [
       "sonos-ace",
@@ -779,20 +709,6 @@
       "https://www.thegoodguys.com.au/sonos-ace-noise-cancelling-headphones-aceg1r21blk"
     ],
     [
-      "marshall-kilburn-3",
-      "Marshall Kilburn III Portable Speaker",
-      "Marshall",
-      "Headphones & Audio",
-      "JB Hi-Fi",
-      449,
-      399,
-      "none",
-      "",
-      "Black & Brass",
-      "RTL_PAGE",
-      "https://www.jbhifi.com.au/products/marshall-kilburn-iii-portable-speaker-black-brass"
-    ],
-    [
       "jbl-flip-7",
       "JBL Flip 7 Portable Speaker",
       "JBL",
@@ -819,20 +735,6 @@
       "Black, with EasySing mics; deal runs to 30 Dec",
       "RTL_PAGE",
       "https://www.jbhifi.com.au/products/jbl-partybox-on-the-go-2-plus-with-easysing-ai-karaoke-mics-black"
-    ],
-    [
-      "at-lp120xbt",
-      "Audio-Technica AT-LP120XBT Turntable",
-      "Audio-Technica",
-      "Headphones & Audio",
-      "JB Hi-Fi",
-      829,
-      599,
-      "none",
-      "",
-      "Black",
-      "RTL_PAGE",
-      "https://jbhifi.com.au/products/audio-technica-lp120xbt-fully-manual-direct-drive-turntable-black"
     ],
     [
       "galaxy-a57-128",
@@ -877,48 +779,6 @@
       "https://www.thegoodguys.com.au/samsung-galaxy-a57-5g-256gb-awesome-lilac-11901362223"
     ],
     [
-      "galaxy-fit3",
-      "Samsung Galaxy Fit3 Fitness Band",
-      "Samsung",
-      "Phones & Wearables",
-      "The Good Guys",
-      149,
-      99,
-      "none",
-      "",
-      "Grey",
-      "RTL_PAGE",
-      "https://www.thegoodguys.com.au/samsung-galaxy-fit3-watch-grey-bt-sm-r390nzaaxsa"
-    ],
-    [
-      "galaxy-tab-s10-fe",
-      "Samsung Galaxy Tab S10 FE (128GB, Wi-Fi)",
-      "Samsung",
-      "Tablets & eReaders",
-      "The Good Guys",
-      849,
-      649,
-      "none",
-      "",
-      "Grey, 8GB RAM",
-      "RTL_PAGE",
-      "https://www.thegoodguys.com.au/samsung-tab-s10-fe-wi-fi-8gb-128gb-grey-sm-x520nzaaxsa"
-    ],
-    [
-      "galaxy-buds4",
-      "Samsung Galaxy Buds4",
-      "Samsung",
-      "Headphones & Audio",
-      "The Good Guys",
-      299,
-      194,
-      "none",
-      "",
-      "Black or White",
-      "RTL_PAGE",
-      "https://www.thegoodguys.com.au/samsung-galaxy-buds4-sm-r540nzkaxsa"
-    ],
-    [
       "sony-wh-ch530",
       "Sony WH-CH530",
       "Sony",
@@ -931,20 +791,6 @@
       "Black. Amazon AU had it for $68 over Black Friday",
       "RTL_PAGE",
       "https://www.thegoodguys.com.au/sony-wh-ch530-wireless-on-ear-headphones-black-whch530b"
-    ],
-    [
-      "at-ath-s300bt",
-      "Audio-Technica ATH-S300BT Noise Cancelling Headphones",
-      "Audio-Technica",
-      "Headphones & Audio",
-      "The Good Guys",
-      249,
-      149,
-      "none",
-      "",
-      "Black or Beige",
-      "RTL_PAGE",
-      "https://www.thegoodguys.com.au/audio-technica-noise-cancelling-headphones-atath-s300btbk"
     ],
     [
       "lg-77-c6",
@@ -1367,20 +1213,6 @@
       "https://www.thegoodguys.com.au/apple-airpods-pro-3-mfhp4xa"
     ],
     [
-      "kindle-paperwhite",
-      "Kindle Paperwhite (2024)",
-      "Amazon",
-      "Tablets & eReaders",
-      "Myer",
-      369,
-      249,
-      "none",
-      "",
-      "16GB Black. Myer's was-price ($369) is higher than Amazon's list price ($299); Amazon AU had it for $227 on Black Friday",
-      "RTL_2112",
-      "https://www.myer.com.au/p/amazon-all-new-amazon-kindle-b0cfpl6cfy-paperwhite--16gb--b0cfpl6cfy"
-    ],
-    [
       "samsung-55-s90h",
       "Samsung 55\" S90H OLED",
       "Samsung",
@@ -1675,20 +1507,6 @@
       "https://www.thegoodguys.com.au/sony-65-inches-bravia-7-ii-true-rgb-4k-ai-google-tv-with-gemini-2026-k65xr70m2"
     ],
     [
-      "garmin-vivoactive-5",
-      "Garmin Vivoactive 5",
-      "Garmin",
-      "Phones & Wearables",
-      "The Good Guys",
-      499,
-      249,
-      "none",
-      "",
-      "Ivory/Cream Gold. JB Hi-Fi had it for $248 on Black Friday",
-      "RTL_PAGE",
-      "https://www.thegoodguys.com.au/garmin-vivoactive-5-ivorycream-gold-010-02862-11"
-    ],
-    [
       "dyson-v15-detect-absolute",
       "Dyson V15 Detect Absolute",
       "Dyson",
@@ -1881,7 +1699,7 @@
       "higher_before",
       997.0,
       "Obsidian. Was $997 on Black Friday. Kogan has it for $1,089 with Kogan First",
-      "RTL_2512",
+      "RTL_PAGE",
       "https://www.jbhifi.com.au/products/google-pixel-11-5g-256gb-obsidian"
     ],
     [
@@ -1895,7 +1713,7 @@
       "higher_before",
       1347.0,
       "Obsidian. Was $1,347 on Black Friday",
-      "RTL_2512",
+      "RTL_PAGE",
       "https://www.jbhifi.com.au/products/google-pixel-11-pro-5g-256gb-obsidian"
     ],
     [
@@ -1909,7 +1727,7 @@
       "none",
       "",
       "Stone. Same price as Black Friday; deal ends 7 Jan",
-      "RTL_2512",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/shark-flexstyle-air-styling-and-drying-system-stone-hd421sl"
     ],
     [
@@ -1923,7 +1741,7 @@
       "none",
       "",
       "Deal ends 13 Jan",
-      "RTL_2512",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/dell-27-qhd-144hz-monitor-se2726d"
     ]
   ],

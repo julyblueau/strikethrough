@@ -1047,5 +1047,114 @@
   "change": "down",
   "from": 1195.0,
   "to": 945.0
+ },
+ {
+  "date": "2026-12-25",
+  "deal": "tcl-98-p8ls@The Good Guys",
+  "change": "down",
+  "from": 2995.0,
+  "to": 2745.0
+ },
+ {
+  "date": "2026-12-25",
+  "deal": "galaxy-watch9-40@JB Hi-Fi",
+  "change": "ended",
+  "from": 454.0,
+  "to": 649.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-25",
+  "deal": "pixel-buds-pro-2@JB Hi-Fi",
+  "change": "ended",
+  "from": 224.0,
+  "to": 379.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-25",
+  "deal": "galaxy-buds4@JB Hi-Fi",
+  "change": "ended",
+  "from": 194.0,
+  "to": 299.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-25",
+  "deal": "fire-tv-stick-4k-select@JB Hi-Fi",
+  "change": "ended",
+  "from": 39.0,
+  "to": 109.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-25",
+  "deal": "sennheiser-accentum-plus@JB Hi-Fi",
+  "change": "ended",
+  "from": 199.0,
+  "to": 399.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-25",
+  "deal": "marshall-kilburn-3@JB Hi-Fi",
+  "change": "ended",
+  "from": 399.0,
+  "to": 599.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-25",
+  "deal": "at-lp120xbt@JB Hi-Fi",
+  "change": "ended",
+  "from": 599.0,
+  "to": 829.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-25",
+  "deal": "galaxy-fit3@The Good Guys",
+  "change": "ended",
+  "from": 99.0,
+  "to": 149.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-25",
+  "deal": "galaxy-tab-s10-fe@The Good Guys",
+  "change": "ended",
+  "from": 649.0,
+  "to": 849.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-25",
+  "deal": "galaxy-buds4@The Good Guys",
+  "change": "ended",
+  "from": 194.0,
+  "to": 299.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-25",
+  "deal": "at-ath-s300bt@The Good Guys",
+  "change": "ended",
+  "from": 149.0,
+  "to": 249.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-25",
+  "deal": "kindle-paperwhite@Myer",
+  "change": "retired",
+  "why": "not re-checked since 2026-12-21"
+ },
+ {
+  "date": "2026-12-25",
+  "deal": "garmin-vivoactive-5@The Good Guys",
+  "change": "ended",
+  "from": 249.0,
+  "to": 499.0,
+  "why": "back to was-price"
  }
 ]
