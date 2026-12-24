@@ -988,14 +988,12 @@
   "url": "https://www.jbhifi.com.au/products/google-pixel-11-pro-fold-5g-256gb-obsidian"
  },
  "pixel-11-pro@JB Hi-Fi": {
-  "auto": true,
-  "checked": "2026-11-29",
-  "url": "https://www.jbhifi.com.au/products/google-pixel-11-pro-5g-256gb-canyon"
+  "checked": "2026-12-25",
+  "url": "https://www.jbhifi.com.au/products/google-pixel-11-pro-5g-256gb-obsidian"
  },
  "pixel-11@JB Hi-Fi": {
-  "auto": true,
-  "checked": "2026-11-29",
-  "url": "https://www.jbhifi.com.au/products/google-pixel-11-5g-256gb-pistachio"
+  "checked": "2026-12-25",
+  "url": "https://www.jbhifi.com.au/products/google-pixel-11-5g-256gb-obsidian"
  },
  "pixel-11@Kogan": {
   "seen": null,
@@ -1438,5 +1436,9 @@
  "westinghouse-600-oven@Harvey Norman": {
   "seen": null,
   "tried": "2026-11-30"
+ },
+ "dell-se2726d@The Good Guys": {
+  "checked": "2026-12-25",
+  "url": "https://www.thegoodguys.com.au/dell-27-qhd-144hz-monitor-se2726d"
  }
 }

@@ -209,6 +209,11 @@
       "name": "Retailer sale and product pages – Boxing Day (checked 24 Dec)",
       "url": "https://www.thegoodguys.com.au/deals/boxing-day-tvs",
       "date": "2026-12-24"
+    },
+    "RTL_2512": {
+      "name": "Retailer sale and product pages – Boxing Day (checked 25 Dec)",
+      "url": "https://www.thegoodguys.com.au/buy/popular-boxing-day-deals",
+      "date": "2026-12-25"
     }
   },
   "house_brands": {
@@ -354,7 +359,7 @@
       588.0,
       "none",
       "",
-      "$56 cheaper than on Black Friday ($644). The Good Guys has it for $497 (deal ends 24 Dec)",
+      "$56 cheaper than on Black Friday ($644)",
       "RTL_PAGE"
     ],
     [
@@ -611,12 +616,13 @@
       "Hisense",
       "TVs & Home Theatre",
       "The Good Guys",
-      1295,
-      945.0,
-      "higher_before",
-      945.0,
-      "Was $945 on Black Friday",
-      "RTL_PAGE"
+      945,
+      888,
+      "none",
+      "",
+      "75Q6SAU; deal ends 6 Jan. $57 cheaper than on Black Friday ($945). The Good Guys' ticket price is now $945 (it was $1,295 over Black Friday)",
+      "RTL_2512",
+      "https://www.thegoodguys.com.au/hisense-75-inches-q6sau-4k-hi-qled-smart-tv-2026-75q6sau"
     ],
     [
       "nutribullet-8l-air-fryer",
@@ -659,20 +665,6 @@
       "Black. Amazon AU had it for $1,380 on Black Friday. The Good Guys has it for $1,098 (deal ends 6 Jan)",
       "RTL_PAGE",
       "https://www.jbhifi.com.au/products/samsung-galaxy-s26-5g-256gb-black"
-    ],
-    [
-      "galaxy-s25-ultra",
-      "Samsung Galaxy S25 Ultra (256GB)",
-      "Samsung",
-      "Phones & Wearables",
-      "JB Hi-Fi",
-      2137,
-      1387,
-      "none",
-      "",
-      "Titanium Black. Harvey Norman had it for $1,735 on Black Friday. Deal ends 24 Dec",
-      "RTL_PAGE",
-      "https://www.jbhifi.com.au/products/samsung-galaxy-s25-ultra-256gb-titanium-black"
     ],
     [
       "galaxy-watch9-40",
@@ -743,20 +735,6 @@
       "2025 model",
       "RTL_PAGE",
       "https://www.jbhifi.com.au/products/amazon-fire-tv-stick-4k-select-2025"
-    ],
-    [
-      "galaxy-watch9-40",
-      "Samsung Galaxy Watch9 40mm (Bluetooth)",
-      "Samsung",
-      "Phones & Wearables",
-      "The Good Guys",
-      649,
-      454,
-      "none",
-      "",
-      "Cream; deal ends 24 Dec",
-      "RTL_PAGE",
-      "https://www.thegoodguys.com.au/samsung-galaxy-watch-9-bt-cream-40mm-sm-l340nzeaxsa"
     ],
     [
       "sennheiser-accentum-plus",
@@ -883,20 +861,6 @@
       "Awesome Navy; deal ends 1 Jan. The Good Guys' ticket price is now $699",
       "RTL_PAGE",
       "https://www.thegoodguys.com.au/samsung-galaxy-a57-5g-128gb-navy-11901362222"
-    ],
-    [
-      "pixel-buds-pro-2",
-      "Google Pixel Buds Pro 2",
-      "Google",
-      "Headphones & Audio",
-      "The Good Guys",
-      379,
-      228,
-      "none",
-      "",
-      "Olive; deal ends 24 Dec",
-      "RTL_PAGE",
-      "https://www.thegoodguys.com.au/google-pixel-buds-pro-2-olive-ga12449-tw"
     ],
     [
       "galaxy-a57-256",
@@ -1905,6 +1869,62 @@
       "85Q6SAU; deal ends 30 Dec. JB Hi-Fi is $1,344 without a was-price",
       "RTL_PAGE",
       "https://www.thegoodguys.com.au/hisense-85-inches-q6sau-4k-hi-qled-smart-tv-2026-85q6sau"
+    ],
+    [
+      "pixel-11",
+      "Google Pixel 11 (256GB)",
+      "Google",
+      "Phones & Wearables",
+      "JB Hi-Fi",
+      1499,
+      1097,
+      "higher_before",
+      997.0,
+      "Obsidian. Was $997 on Black Friday. Kogan has it for $1,089 with Kogan First",
+      "RTL_2512",
+      "https://www.jbhifi.com.au/products/google-pixel-11-5g-256gb-obsidian"
+    ],
+    [
+      "pixel-11-pro",
+      "Google Pixel 11 Pro (256GB)",
+      "Google",
+      "Phones & Wearables",
+      "JB Hi-Fi",
+      1849,
+      1447,
+      "higher_before",
+      1347.0,
+      "Obsidian. Was $1,347 on Black Friday",
+      "RTL_2512",
+      "https://www.jbhifi.com.au/products/google-pixel-11-pro-5g-256gb-obsidian"
+    ],
+    [
+      "shark-flexstyle",
+      "Shark FlexStyle (Stone)",
+      "Shark",
+      "Hair & Beauty Tools",
+      "The Good Guys",
+      399,
+      248,
+      "none",
+      "",
+      "Stone. Same price as Black Friday; deal ends 7 Jan",
+      "RTL_2512",
+      "https://www.thegoodguys.com.au/shark-flexstyle-air-styling-and-drying-system-stone-hd421sl"
+    ],
+    [
+      "dell-se2726d",
+      "Dell 27\" QHD 144Hz Monitor (SE2726D)",
+      "Dell",
+      "Computing & Gaming",
+      "The Good Guys",
+      299,
+      179,
+      "none",
+      "",
+      "Deal ends 13 Jan",
+      "RTL_2512",
+      "https://www.thegoodguys.com.au/dell-27-qhd-144hz-monitor-se2726d"
     ]
   ],
   "community": {

@@ -1,9 +1,9 @@
 {
  "note": "Editor's picks for 'Today's best 3'. Use deal ids (product_key@Retailer). Picks that stop being a good deal are skipped automatically; empty slots fill from the ranking.",
- "updated": "2026-12-21",
+ "updated": "2026-12-25",
  "ids": [
   "lg-75-qned86b@The Good Guys",
   "dyson-spot-scrub@Dyson AU",
-  "pixel-buds-pro-2@JB Hi-Fi"
+  "galaxy-buds4@JB Hi-Fi"
  ]
 }
