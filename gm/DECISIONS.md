@@ -1,9 +1,26 @@
 # Decisions for Cameron
 Newest first. Status: OPEN, ANSWERED (with his answer, dated) or DROPPED.
 
-## 2026-12-25 ANSWERED: Traffic visibility
-Cameron (25 Dec): "Use Cloudflare for this." He connected the Cloudflare connector (account julyblueau@gmail.com). On 25 Dec its sign-in lacked permissions: even listing zones was refused. He needs to reconnect it with read access to zones, zone analytics, account analytics (Web Analytics) and Workers. Once it works: read daily requests, page views and unique visitors for strikethrough.com.au (GraphQL httpRequests1dGroups), and turn on Cloudflare Web Analytics for the site if it isn't on (Cameron approved this), then read page-level visits from it. Until permissions are fixed, remind him once in the daily summary.
-Update 25 Dec: Cameron reconnected with full permissions. Zone analytics, Web Analytics (already on since 27 Nov, auto-installed) and Workers all readable. Done.
+## 2026-12-25 OPEN: Footer says "isn't paid by the retailers listed"
+Every category, price and report page (build_pages.py lines ~180, 310, 372) says "Strikethrough is independent and isn't paid by the retailers listed." Once the first non-Amazon affiliate link goes live that sentence stops being true. The homepage already shows the disclosure line from affiliates.json automatically; these generated pages don't.
+Recommendation: approve this replacement, which the GM will ship the same day an affiliate template appears in affiliates.json (or now, if you prefer):
+"Strikethrough is independent. Some links are affiliate links, so we may earn a commission if you buy; commissions never change a verdict or a score."
+Reply "approve footer" (or give your wording).
 
-## 2026-12-25 OPEN: Affiliate applications
-Only Amazon is set up, and no live deal is at Amazon, so the site earns nothing today. Cameron to apply to programs (the GM will prepare the list and application text).
+## 2026-12-25 OPEN: Affiliate applications (ranked, ready to submit)
+Only Amazon is set up, and no live deal is at Amazon, so the site earns nothing. Of 105 live deals: The Good Guys 43, JB Hi-Fi 37, Dyson AU 15, Sonos AU 5, Kogan 4, Myer 1. Researched 25 Dec. Recommendation: apply to 1 and 2 today (one Partnerize account covers both), then 3.
+
+1. **The Good Guys: Partnerize.** 3% default commission, 14-day cookie. Excluded: Apple, PS5, Xbox, Asko, Miele, Loewe, gift cards, Gold Service Extras, Home Services, "Shipped by Supplier". 42 of our 43 live TGG deals are eligible; the average live TGG deal is ~$1,290, so roughly $39 a sale. Join: https://join.partnerize.com/thegoodguys/en (source: https://www.thegoodguys.com.au/affiliates).
+2. **JB Hi-Fi: Partnerize** (program since Apr 2026, per affilitizer.com; rate and cookie not published). No public join link: after the Partnerize account from step 1 exists, search "JB Hi-Fi" in Partnerize's brand marketplace and apply.
+3. **Dyson AU: Rakuten Advertising** (also listed on FlexOffers with a 10-day cookie; AU rate not published). Sign up as a Rakuten Advertising publisher and apply to Dyson Australia.
+4. **impact.com (one account):** Myer (impact.com only), Sonos (moved to impact.com May 2025; AU coverage unconfirmed), Kogan (also on impact.com). Lower priority: 10 live deals between them.
+
+When approved: copy the tracking link into that retailer's "template" in affiliates.json with {url} where the product link goes. For Partnerize it looks like https://prf.hn/click/camref:XXXX/destination:{url}. The site URL-encodes {url}, which Partnerize accepts.
+
+**Application text (paste into the "about your site" / promotional-methods fields):**
+> Strikethrough (https://strikethrough.com.au) is an Australian deal-checking site. For each sale price it tracks, it compares the retailer's was-price with what that product actually sold for at other Australian stores and over time, then gives a plain verdict (for example "Record low" or "Cheaper before"). It runs a daily price tracker over retailer product pages and keeps ~375 product price-history pages and category pages written for product searches. Visitors click through to the retailer from each checked deal. Promotional methods: content/editorial site with product price pages, a deal list, price-drop email alerts and a sale calendar. No paid search on brand terms, no coupon or cashback, no incentivised traffic. Operator: Cameron Gibbens.
+
+Note: traffic is still very low (single-digit human visits a week in December), so a program may decline or ask to reapply later. If a form asks for monthly visitors, give the real figure rather than an estimate.
+
+## 2026-12-25 ANSWERED: Traffic visibility
+Cameron (25 Dec): "Use Cloudflare for this." Reconnected with full permissions the same day. Web Analytics was already on (since 27 Nov). Done.
