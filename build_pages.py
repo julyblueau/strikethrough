@@ -180,7 +180,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 {faq_html(qas)}
 <div class="cats">{other}</div>
 {disc}
-<p class="fine">Prices come from retailer pages and dated deal reports, change through the day, and may be member-only or colour-specific. Always confirm the price at checkout. Strikethrough is independent and isn't paid by the retailers listed. <a href="/method/">Method</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/contact/">Contact &amp; corrections</a></p>
+<p class="fine">Prices come from retailer pages and dated deal reports, change through the day, and may be member-only or colour-specific. Always confirm the price at checkout. Strikethrough is independent. Some links are affiliate links, so we may earn a commission if you buy; commissions never change a verdict or a score. <a href="/method/">Method</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/contact/">Contact &amp; corrections</a></p>
 </div>{CLICK_JS}</body></html>"""
     out = HERE / "deals" / slug
     out.mkdir(parents=True, exist_ok=True)
@@ -310,7 +310,7 @@ for key, rs in by_key.items():
 <p class="m">We compare the same product across Australian retailers and against its recent price history. A price more than 2% above the cheapest store is marked "Lower elsewhere". If one store's was-price is more than 10% above another's, we measure the discount from the lower one. <a href="/method/">More on our method</a>.</p>
 {f'<h2 class="s">More {e(cat)} price checks</h2><div class="rel">{rel_html}</div>' if rel_html else ''}
 {disc}
-<p class="fine">Prices change through the day and may be member-only or colour-specific. Always confirm the price at checkout. Strikethrough is independent and isn't paid by the retailers listed. <a href="/method/">Method</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/contact/">Contact &amp; corrections</a></p>
+<p class="fine">Prices change through the day and may be member-only or colour-specific. Always confirm the price at checkout. Strikethrough is independent. Some links are affiliate links, so we may earn a commission if you buy; commissions never change a verdict or a score. <a href="/method/">Method</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/contact/">Contact &amp; corrections</a></p>
 </div>{CLICK_JS}</body></html>"""
     d = price_dir / key
     d.mkdir(exist_ok=True)
@@ -386,7 +386,7 @@ for key, rs in arch_by_key.items():
 {faq_html(qas)}
 {f'<h2 class="s">{e(cat)} deals still on sale</h2><div class="rel">{rel_html}</div>' if rel_html else ''}
 {disc}
-<p class="fine">Prices are as last checked during the sale and are no longer current. Strikethrough is independent and isn't paid by the retailers listed. <a href="/method/">Method</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/contact/">Contact &amp; corrections</a></p>
+<p class="fine">Prices are as last checked during the sale and are no longer current. Strikethrough is independent. Some links are affiliate links, so we may earn a commission if you buy; commissions never change a verdict or a score. <a href="/method/">Method</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/contact/">Contact &amp; corrections</a></p>
 </div>{CLICK_JS}</body></html>"""
     d = price_dir / key
     d.mkdir(exist_ok=True)

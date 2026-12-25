@@ -1,7 +1,9 @@
 # Decisions for Cameron
 Newest first. Status: OPEN, ANSWERED (with his answer, dated) or DROPPED.
 
-## 2026-12-25 OPEN: Footer says "isn't paid by the retailers listed"
+## 2026-12-25 ANSWERED: Footer says "isn't paid by the retailers listed"
+Cameron (26 Dec): "Approve footer". Shipped 26 Dec on price, category and report pages, the homepage (both spots) and llms.txt.
+
 Every category, price and report page (build_pages.py lines ~180, 310, 372) says "Strikethrough is independent and isn't paid by the retailers listed." Once the first non-Amazon affiliate link goes live that sentence stops being true. The homepage already shows the disclosure line from affiliates.json automatically; these generated pages don't.
 Recommendation: approve this replacement, which the GM will ship the same day an affiliate template appears in affiliates.json (or now, if you prefer):
 "Strikethrough is independent. Some links are affiliate links, so we may earn a commission if you buy; commissions never change a verdict or a score."

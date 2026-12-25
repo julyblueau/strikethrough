@@ -15,7 +15,7 @@ Revenue for Cameron. Revenue = visitors × share who click out to a retailer × 
 
 ## Ranked backlog
 1. Affiliate coverage: list and application text ready (DECISIONS.md). Cameron applies; GM swaps footer wording once approved. Amazon AU links now live on 181 ended-deal pages.
-2. Footer line "isn't paid by the retailers listed" sits next to the Amazon disclosure on those 181 pages: needs Cameron's "approve footer" (DECISIONS.md).
+2. Done 26 Dec: footer now carries the approved affiliate wording sitewide.
 3. Search traffic on ended pages: retitle them for "<product> price" searches (the title still reads "Black Friday 2026 price record"); test on a handful, measure Google landings.
 4. Return visitors: price alerts on /price/ pages (ended pages have no alert path yet; alerts tie to live deals).
 5. Outbound-click measurement: GA4 retailer_click now fires from price pages too; ask Cameron for GA4 read access or a weekly export.

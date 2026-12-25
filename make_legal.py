@@ -191,7 +191,7 @@ for slug, title, desc, body in (
     open(f"{slug}/index.html", "w").write(page(slug, title, desc, body))
 open("llms.txt", "w").write(f"""# Strikethrough
 
-> Strikethrough (strikethrough.com.au) is an independent Australian deal checker. It checks advertised deals from Australian retailers against the same product at other stores and against price history, and gives each deal a verdict (such as Record low, Best price tracked, Lower elsewhere or Was-price unconfirmed) and a score out of 100. It is run by {OPERATOR} and is not paid by retailers.
+> Strikethrough (strikethrough.com.au) is an independent Australian deal checker. It checks advertised deals from Australian retailers against the same product at other stores and against price history, and gives each deal a verdict (such as Record low, Best price tracked, Lower elsewhere or Was-price unconfirmed) and a score out of 100. It is run by {OPERATOR}. Some links are affiliate links; commissions never change a verdict or a score.
 
 ## Key pages
 - [Home: today's checked deals]({SITE}/): all tracked deals with verdicts, Today's best 3, a discount map by retailer and category, watch-outs and sale dates.

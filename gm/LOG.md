@@ -6,6 +6,7 @@ Newest first.
 - Traffic: ~25 page loads since 19 Dec; 8 from Google, all to /price/ pages, 7 of those to ended Black Friday pages. Affiliate applications not yet made (affiliates.json unchanged).
 - Did: ended-deal price pages had no retailer link at all, so search visitors couldn't click out. Added a "Check today's price at <store>" button and per-store links (same affiliate rules as the homepage), the disclosure when a paid link shows, and a GA4 retailer_click event on all price pages. 181 pages now carry tagged Amazon AU links, the first pages where a visit can earn.
 - Learned: 191 of 421 ended rows are Amazon AU; most links are store search links, not product pages.
+- Later the same day: Cameron approved the footer; replaced "isn't paid by the retailers listed" with the approved affiliate wording on every page and in llms.txt.
 - Next: retitle ended pages for "<product> price" searches; footer decision now matters on 181 pages.
 
 ## 2026-12-25 (run 1)

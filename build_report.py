@@ -169,7 +169,7 @@ page = f"""<!DOCTYPE html>
 <h2 class="s">Use the data</h2>
 <p class="m">Download every deal with its prices and verdict: <a href="/data/season-2026/deals.csv">deals.csv</a> ({n_all} rows, CC BY 4.0: credit Strikethrough). Journalists: <a href="mailto:hello@strikethrough.com.au">hello@strikethrough.com.au</a> for breakdowns by retailer or category.</p>
 <a class="cta" href="/#deals">See deals still on sale</a>
-<p class="fine">Strikethrough is an independent project and isn't paid by the retailers listed. Corrections: <a href="/contact/">contact &amp; corrections</a>. <a href="/method/">Method</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></p>
+<p class="fine">Strikethrough is independent. Some links are affiliate links, so we may earn a commission if you buy; commissions never change a verdict or a score. Corrections: <a href="/contact/">contact &amp; corrections</a>. <a href="/method/">Method</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></p>
 </div></body></html>"""
 
 out = HERE / "report" / "black-friday-2026"
