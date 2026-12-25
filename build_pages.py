@@ -45,6 +45,9 @@ def affiliate(r):
     return url, False
 
 
+CLICK_JS = ("<script>document.addEventListener('click',function(ev){var a=ev.target.closest('a.buy');if(!a||typeof gtag!=='function')return;"
+            "gtag('event','retailer_click',{retailer:a.dataset.retailer||'',product:a.dataset.product||'',affiliate:a.rel.indexOf('sponsored')>-1?'yes':'no',page_type:'price'});});</script>")
+
 e = html.escape
 
 
@@ -75,7 +78,7 @@ CSS = """:root{color-scheme:dark;--bg:#0a0a0b;--ink:#f5f5f7;--mute:#a1a1a6;--lin
 a{color:inherit}.w{max-width:1000px;margin:0 auto;padding:24px max(4vw,16px) 64px}
 .logo{font-family:"Inter Tight",Inter,sans-serif;font-weight:700;letter-spacing:-.03em;font-size:24px;text-decoration:none}.logo s{text-decoration:none;position:relative}.logo s::after{content:"";position:absolute;left:-2px;right:-2px;top:52%;height:3px;background:var(--red);transform:rotate(-4deg)}
 h1{font-family:"Inter Tight",Inter,sans-serif;font-weight:700;font-size:clamp(34px,5vw,54px);line-height:1.04;letter-spacing:-.03em;margin:28px 0 10px}
-.lede{color:var(--mute);font-size:17px;max-width:62ch}.cta{display:inline-block;margin:14px 0 26px;padding:11px 20px;border-radius:999px;background:linear-gradient(180deg,#ff5a4f,#e0362c);color:#fff;text-decoration:none;font-weight:600}
+.lede{color:var(--mute);font-size:17px;max-width:62ch}.cta{display:inline-block;margin:14px 0 26px;padding:11px 20px;border-radius:999px;background:linear-gradient(180deg,#ff5a4f,#e0362c);color:#fff;text-decoration:none;font-weight:600}.cta.ghost{background:none;border:1px solid var(--line);color:inherit;margin-left:6px}
 .d{border:1px solid var(--line);background:var(--card);border-radius:20px;padding:12px;margin-bottom:12px;display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:6px 16px;align-items:start}
 .pic{width:96px;height:72px;border-radius:12px;background:radial-gradient(ellipse 60% 55% at 50% 42%,#2e2e40,transparent 70%),#18181b;display:grid;place-items:center}.pic img{width:84%}
 .d h2{font-size:17px;margin:0;font-weight:600}.p{font-family:"Inter Tight",Inter,sans-serif;font-weight:700;font-size:26px;white-space:nowrap;text-align:right}
@@ -178,7 +181,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <div class="cats">{other}</div>
 {disc}
 <p class="fine">Prices come from retailer pages and dated deal reports, change through the day, and may be member-only or colour-specific. Always confirm the price at checkout. Strikethrough is independent and isn't paid by the retailers listed. <a href="/method/">Method</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/contact/">Contact &amp; corrections</a></p>
-</div></body></html>"""
+</div>{CLICK_JS}</body></html>"""
     out = HERE / "deals" / slug
     out.mkdir(parents=True, exist_ok=True)
     (out / "index.html").write_text(page)
@@ -235,7 +238,7 @@ for key, rs in by_key.items():
         l2, g2 = LABEL.get(r["verdict"], (r["verdict"], "mid"))
         href, is_aff = affiliate(r)
         rel = "sponsored nofollow noopener" if is_aff else "nofollow noopener"
-        go = f'<a href="{e(href)}" rel="{rel}" target="_blank">Shop</a>' if href else ""
+        go = f'<a class="buy" href="{e(href)}" rel="{rel}" target="_blank" data-retailer="{e(r["retailer"])}" data-product="{e(name)}">Shop</a>' if href else ""
         trs.append(f'<tr><td>{e(r["retailer"])}</td><td class="n"><b>{money(r["now"])}</b></td><td class="n">{money(r["was"])}</td>'
                    f'<td class="n">{round(r["real_pct"])}%</td><td><span class="v {g2}">{e(l2)}</span></td><td>{go}</td></tr>')
     # price history summary from the tracked series for the cheapest store
@@ -308,7 +311,7 @@ for key, rs in by_key.items():
 {f'<h2 class="s">More {e(cat)} price checks</h2><div class="rel">{rel_html}</div>' if rel_html else ''}
 {disc}
 <p class="fine">Prices change through the day and may be member-only or colour-specific. Always confirm the price at checkout. Strikethrough is independent and isn't paid by the retailers listed. <a href="/method/">Method</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/contact/">Contact &amp; corrections</a></p>
-</div></body></html>"""
+</div>{CLICK_JS}</body></html>"""
     d = price_dir / key
     d.mkdir(exist_ok=True)
     (d / "index.html").write_text(page)
@@ -337,8 +340,20 @@ for key, rs in arch_by_key.items():
         title = f"{name} price record | Strikethrough"
     desc = clip(f"{name} sold for {money(best['now'])} at {best['retailer']} in Black Friday 2026 (last checked {seen_h}). "
                 f"The sale has ended; use this as a benchmark for the next sale.")
+    def golink(r, text):
+        href, is_aff = affiliate(r)
+        if not href:
+            return ""
+        rel = "sponsored nofollow noopener" if is_aff else "nofollow noopener"
+        return f'<a class="buy" href="{e(href)}" rel="{rel}" target="_blank" data-retailer="{e(r["retailer"])}" data-product="{e(name)}">{text}</a>'
     trs = "".join(f'<tr><td>{e(r["retailer"])}</td><td class="n"><b>{money(r["now"])}</b></td><td class="n">{money(r["was"])}</td>'
-                  f'<td><span class="v {LABEL.get(r["verdict"], (r["verdict"], "mid"))[1]}">{e(LABEL.get(r["verdict"], (r["verdict"], "mid"))[0])}</span></td></tr>' for r in rs)
+                  f'<td><span class="v {LABEL.get(r["verdict"], (r["verdict"], "mid"))[1]}">{e(LABEL.get(r["verdict"], (r["verdict"], "mid"))[0])}</span></td>'
+                  f'<td>{golink(r, "Today&rsquo;s price")}</td></tr>' for r in rs)
+    first_link = next((r for r in rs if r.get("link")), None)
+    main_cta = (golink(first_link, f"Check today&rsquo;s price at {e(first_link['retailer'])}").replace('class="buy"', 'class="buy cta"', 1)
+                if first_link else "")
+    has_aff = any(affiliate(r)[1] for r in rs)
+    disc = f'<p class="fine">{e(aff.get("disclosure", ""))}</p>' if has_aff else ""
     live = sorted(keys_by_cat.get(cat, []), key=lambda k: -max(x["score"] for x in by_key[k]))[:6]
     rel_html = "".join(f'<a href="/price/{e(k)}/">{e(by_key[k][0]["product"])}<b>{money(min(x["now"] for x in by_key[k]))}</b></a>' for k in live)
     crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -364,13 +379,15 @@ for key, rs in arch_by_key.items():
 <nav class="bc" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/deals/{cslug}/">{e(cat)}</a> › <span>{e(name)}</span></nav>
 <h1>{e(name)}: Black Friday 2026 price</h1>
 <div class="sum"><div class="big">{money(best['now'])}</div><p class="m" style="margin-top:4px">The lowest price we tracked was <b>{money(best['now'])} at {e(best['retailer'])}</b> (last checked {e(seen_h)}). <b>This deal has ended.</b> Use this price as a benchmark for the next sale.</p></div>
-<a class="cta" href="/#deals">See deals still on sale</a>
+{main_cta} <a class="cta ghost" href="/#deals">See deals still on sale</a>
 <h2 class="s">Black Friday 2026 prices</h2>
-<table><thead><tr><th>Store</th><th>Sale price</th><th>Was</th><th>Our verdict then</th></tr></thead><tbody>{trs}</tbody></table>
+<table><thead><tr><th>Store</th><th>Sale price</th><th>Was</th><th>Our verdict then</th><th></th></tr></thead><tbody>{trs}</tbody></table>
+<p class="m">Compare today&rsquo;s price with the Black Friday price above: if it&rsquo;s higher, the next big sale may be worth waiting for.</p>
 {faq_html(qas)}
 {f'<h2 class="s">{e(cat)} deals still on sale</h2><div class="rel">{rel_html}</div>' if rel_html else ''}
+{disc}
 <p class="fine">Prices are as last checked during the sale and are no longer current. Strikethrough is independent and isn't paid by the retailers listed. <a href="/method/">Method</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/contact/">Contact &amp; corrections</a></p>
-</div></body></html>"""
+</div>{CLICK_JS}</body></html>"""
     d = price_dir / key
     d.mkdir(exist_ok=True)
     (d / "index.html").write_text(page)
@@ -398,7 +415,7 @@ for cat, items in ended_by_cat.items():
 <a class="cta" href="/#deals">See deals still on sale</a>
 <div class="rel">{lis}</div>
 <p class="fine">Prices are as last checked during the sale and are no longer current. <a href="/method/">Method</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/contact/">Contact &amp; corrections</a></p>
-</div></body></html>"""
+</div>{CLICK_JS}</body></html>"""
     out = HERE / "deals" / cslug
     out.mkdir(parents=True, exist_ok=True)
     (out / "index.html").write_text(page)
