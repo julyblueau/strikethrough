@@ -5,6 +5,7 @@ Newest first. Status: OPEN, ANSWERED (with his answer, dated) or DROPPED.
 Every category, price and report page (build_pages.py lines ~180, 310, 372) says "Strikethrough is independent and isn't paid by the retailers listed." Once the first non-Amazon affiliate link goes live that sentence stops being true. The homepage already shows the disclosure line from affiliates.json automatically; these generated pages don't.
 Recommendation: approve this replacement, which the GM will ship the same day an affiliate template appears in affiliates.json (or now, if you prefer):
 "Strikethrough is independent. Some links are affiliate links, so we may earn a commission if you buy; commissions never change a verdict or a score."
+Update 26 Dec: 181 ended-deal price pages now show tagged Amazon AU links with the Amazon disclosure, directly above this footer line, so the two now sit side by side. More urgent than before.
 Reply "approve footer" (or give your wording).
 
 ## 2026-12-25 OPEN: Affiliate applications (ranked, ready to submit)
