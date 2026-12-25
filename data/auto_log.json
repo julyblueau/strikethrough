@@ -1156,5 +1156,172 @@
   "from": 249.0,
   "to": 499.0,
   "why": "back to was-price"
+ },
+ {
+  "date": "2026-12-26",
+  "deal": "sonos-ace@The Good Guys",
+  "change": "down",
+  "from": 299.0,
+  "to": 249.0
+ },
+ {
+  "date": "2026-12-26",
+  "deal": "jbl-partybox-otg2-plus@JB Hi-Fi",
+  "change": "down",
+  "from": 449.0,
+  "to": 399.0
+ },
+ {
+  "date": "2026-12-26",
+  "deal": "dyson-v15-detect-abs-dok@Dyson AU",
+  "change": "retired",
+  "why": "not re-checked since 2026-12-22"
+ },
+ {
+  "date": "2026-12-26",
+  "deal": "dyson-v16-piston@Dyson AU",
+  "change": "retired",
+  "why": "not re-checked since 2026-12-22"
+ },
+ {
+  "date": "2026-12-26",
+  "deal": "dyson-spot-scrub@Dyson AU",
+  "change": "retired",
+  "why": "not re-checked since 2026-12-22"
+ },
+ {
+  "date": "2026-12-26",
+  "deal": "dyson-r2-nurovi@Dyson AU",
+  "change": "retired",
+  "why": "not re-checked since 2026-12-22"
+ },
+ {
+  "date": "2026-12-26",
+  "deal": "dyson-v8-cyclone@Dyson AU",
+  "change": "retired",
+  "why": "not re-checked since 2026-12-22"
+ },
+ {
+  "date": "2026-12-26",
+  "deal": "dyson-airwrap-id@Dyson AU",
+  "change": "retired",
+  "why": "not re-checked since 2026-12-22"
+ },
+ {
+  "date": "2026-12-26",
+  "deal": "dyson-airstrait@Dyson AU",
+  "change": "retired",
+  "why": "not re-checked since 2026-12-22"
+ },
+ {
+  "date": "2026-12-26",
+  "deal": "dyson-supersonic-nural@Dyson AU",
+  "change": "retired",
+  "why": "not re-checked since 2026-12-22"
+ },
+ {
+  "date": "2026-12-26",
+  "deal": "dyson-airwrap-origin@Dyson AU",
+  "change": "retired",
+  "why": "not re-checked since 2026-12-22"
+ },
+ {
+  "date": "2026-12-26",
+  "deal": "dyson-airwrap-coanda2x@Dyson AU",
+  "change": "retired",
+  "why": "not re-checked since 2026-12-22"
+ },
+ {
+  "date": "2026-12-26",
+  "deal": "samsung-65-s90h@JB Hi-Fi",
+  "change": "down",
+  "from": 3295.0,
+  "to": 2712.0
+ },
+ {
+  "date": "2026-12-26",
+  "deal": "samsung-77-s90h@JB Hi-Fi",
+  "change": "down",
+  "from": 4187.0,
+  "to": 3644.0
+ },
+ {
+  "date": "2026-12-26",
+  "deal": "sonos-arc-ultra@Sonos AU",
+  "change": "retired",
+  "why": "not re-checked since 2026-12-22"
+ },
+ {
+  "date": "2026-12-26",
+  "deal": "sonos-beam-2@Sonos AU",
+  "change": "retired",
+  "why": "not re-checked since 2026-12-22"
+ },
+ {
+  "date": "2026-12-26",
+  "deal": "sonos-ace@Sonos AU",
+  "change": "retired",
+  "why": "not re-checked since 2026-12-22"
+ },
+ {
+  "date": "2026-12-26",
+  "deal": "sonos-move-2@Sonos AU",
+  "change": "retired",
+  "why": "not re-checked since 2026-12-22"
+ },
+ {
+  "date": "2026-12-26",
+  "deal": "sonos-play@Sonos AU",
+  "change": "retired",
+  "why": "not re-checked since 2026-12-22"
+ },
+ {
+  "date": "2026-12-26",
+  "deal": "dyson-supersonic@Dyson AU",
+  "change": "retired",
+  "why": "not re-checked since 2026-12-22"
+ },
+ {
+  "date": "2026-12-26",
+  "deal": "dyson-clean-wash-hygiene@Dyson AU",
+  "change": "retired",
+  "why": "not re-checked since 2026-12-22"
+ },
+ {
+  "date": "2026-12-26",
+  "deal": "dyson-v8-advanced-car@Dyson AU",
+  "change": "retired",
+  "why": "not re-checked since 2026-12-22"
+ },
+ {
+  "date": "2026-12-26",
+  "deal": "dyson-pc1@Dyson AU",
+  "change": "retired",
+  "why": "not re-checked since 2026-12-22"
+ },
+ {
+  "date": "2026-12-26",
+  "deal": "dyson-cool-tower@Dyson AU",
+  "change": "retired",
+  "why": "not re-checked since 2026-12-22"
+ },
+ {
+  "date": "2026-12-26",
+  "deal": "kitchenaid-artisan-ksm195@Myer",
+  "change": "retired",
+  "why": "not re-checked since 2026-12-22"
+ },
+ {
+  "date": "2026-12-26",
+  "deal": "sony-wh1000xm6@Kogan",
+  "change": "retired",
+  "why": "not re-checked since 2026-12-22"
+ },
+ {
+  "date": "2026-12-26",
+  "deal": "galaxy-s25-256@The Good Guys",
+  "change": "down",
+  "from": 999.0,
+  "to": 887.0
  }
 ]

@@ -14,7 +14,7 @@
   "ok": true,
   "price": 319.0,
   "title": "Apple AirPods Pro 3",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.thegoodguys.com.au/apple-airpods-pro-3-mfhp4xa"
  },
  "at-ath-s300bt@The Good Guys": {
@@ -50,7 +50,7 @@
   "ok": true,
   "price": 95.0,
   "title": "Blink Outdoor 4 Security Camera (Black) [5 Pack]",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.jbhifi.com.au/products/blink-outdoor-4-security-camera-black-5-pack"
  },
  "bose-tv-speaker@JB Hi-Fi": {
@@ -77,7 +77,7 @@
   "ok": true,
   "price": 688.0,
   "title": "Breville the Barista Express Impress",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.thegoodguys.com.au/breville-the-barista-express-impress-bes876bss4ian1"
  },
  "breville-barista-pro@The Good Guys": {
@@ -86,7 +86,7 @@
   "ok": true,
   "price": 848.0,
   "title": "Breville The Barista Pro - Brushed Stainless",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.thegoodguys.com.au/breville-the-barista-pro-brushed-stainless-bes878bss4jan1"
  },
  "breville-barista-touch@JB Hi-Fi": {
@@ -104,7 +104,7 @@
   "ok": true,
   "price": 198.0,
   "title": "Breville The Fresh And Furious Blender Black Truffle",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.thegoodguys.com.au/breville-the-fresh-and-furious-blender-black-truffle-bbl620btr4ian1"
  },
  "breville-pizzaiolo@The Good Guys": {
@@ -113,7 +113,7 @@
   "ok": true,
   "price": 798.0,
   "title": "Breville The Smart Oven Pizzaiolo",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.thegoodguys.com.au/breville-the-smart-oven-pizzaiolo-bpz820bss"
  },
  "bw-px7-s3@JB Hi-Fi": {
@@ -131,8 +131,17 @@
   "ok": true,
   "price": 179.0,
   "title": "Dell 27 QHD 144hz Monitor",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.thegoodguys.com.au/dell-27-qhd-144hz-monitor-se2726d"
+ },
+ "dell-xps-13-2026@The Good Guys": {
+  "available": true,
+  "method": "jsonld",
+  "ok": true,
+  "price": 1249.0,
+  "title": "Dell XPS 13 13.4\" Core 5 16GB 512GB Laptop",
+  "ts": "2026-12-25T23:12",
+  "url": "https://www.thegoodguys.com.au/dell-xps-13-134-inches-core-5-16gb-512gb-laptop-sdx13260wcl02rauh"
  },
  "dreame-aero-straight-pro@JB Hi-Fi": {
   "available": true,
@@ -149,7 +158,7 @@
   "ok": true,
   "price": 997.0,
   "title": "Dreame Aqua10 Roller Robot Vacuum",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.thegoodguys.com.au/dreame-aqua10-roller-robot-vacuum-rlh31ce"
  },
  "dreame-x2-stick@JB Hi-Fi": {
@@ -158,7 +167,7 @@
   "ok": true,
   "price": 388.0,
   "title": "Dreame X2 Cordless Stick Vacuum with Multi-Surface Cleaning",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.jbhifi.com.au/products/dreame-x2-cordless-stick-vacuum-with-multi-surface-cleaning"
  },
  "dyson-airstrait@The Good Guys": {
@@ -167,7 +176,7 @@
   "ok": true,
   "price": 499.0,
   "title": "Dyson Airstrait Straightener Ceramic Pink",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.thegoodguys.com.au/dyson-airstrait-straightener-ceramic-pink-493316-01"
  },
  "dyson-airwrap-coanda2x@The Good Guys": {
@@ -176,7 +185,7 @@
   "ok": true,
   "price": 849.0,
   "title": "Dyson Airwrap Co-anda 2x Ceramic Pink",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.thegoodguys.com.au/dyson-airwrap-co-anda-2x-ceramic-pink-492472-01"
  },
  "dyson-airwrap-id@The Good Guys": {
@@ -185,7 +194,7 @@
   "ok": true,
   "price": 599.0,
   "title": "Dyson Airwrap I.D. Multi-Styler and Dryer Ceramic Pink",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.thegoodguys.com.au/dyson-airwrap-id-multi-styler-and-dryer-ceramic-pink-601887-01"
  },
  "dyson-spot-scrub@JB Hi-Fi": {
@@ -194,7 +203,7 @@
   "ok": true,
   "price": 988.0,
   "title": "Dyson Spot+Scrub\u2122Ai Wet and Dry Robot Vacuum",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.jbhifi.com.au/products/dyson-spotscrubai-wet-and-dry-robot-vacuum"
  },
  "dyson-supersonic-nural@The Good Guys": {
@@ -203,7 +212,7 @@
   "ok": true,
   "price": 499.0,
   "title": "Dyson Supersonic Hair Dryer Nural Ceramic Pink / Rose Gold",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.thegoodguys.com.au/dyson-supersonic-hair-dryer-nural-ceramic-pink-rose-gold-598979-01"
  },
  "dyson-v15-detect-absolute@The Good Guys": {
@@ -212,7 +221,7 @@
   "ok": true,
   "price": 745.0,
   "title": "Dyson V15 Detect Absolute Cordless Vacuum",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.thegoodguys.com.au/dyson-v15-detect-absolute-cordless-vacuum-626408-01"
  },
  "dyson-v16-piston@The Good Guys": {
@@ -221,7 +230,7 @@
   "ok": true,
   "price": 845.0,
   "title": "Dyson V16 Piston Animal Cordless Vacuum",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.thegoodguys.com.au/dyson-v16-piston-animal-cordless-vacuum-496018-01"
  },
  "dyson-v8-advanced-car@The Good Guys": {
@@ -230,7 +239,7 @@
   "ok": true,
   "price": 295.0,
   "title": "Dyson V8 Advanced + Car Cleaning Kit Cordless Vacuum",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.thegoodguys.com.au/dyson-v8-advanced-plus-car-cleaning-kit-cordless-vacuum-626439-01"
  },
  "dyson-v8-cyclone@The Good Guys": {
@@ -257,7 +266,7 @@
   "ok": true,
   "price": 588.0,
   "title": "ECOVACS DEEBOT T50 Pro Omni Robot Vacuum (Black)",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.jbhifi.com.au/products/ecovacs-deebot-t50-pro-omni-robot-vacuum-black"
  },
  "eufy-c30-doorbell@The Good Guys": {
@@ -266,7 +275,7 @@
   "ok": true,
   "price": 99.0,
   "title": "eufy 2K Wireless Video Doorbell C30 (V2)",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.thegoodguys.com.au/eufy-2k-wireless-video-doorbell-c30-v2-t8224311"
  },
  "eufy-omni-c28@JB Hi-Fi": {
@@ -311,7 +320,7 @@
   "ok": true,
   "price": 587.0,
   "title": "Samsung Galaxy A57 5G 128GB (Awesome Navy)",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://jbhifi.com.au/products/samsung-galaxy-a57-5g-128gb-awesome-navy"
  },
  "galaxy-a57-128@The Good Guys": {
@@ -320,7 +329,7 @@
   "ok": true,
   "price": 584.0,
   "title": "Samsung Galaxy A57 5G 128GB Awesome Navy",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.thegoodguys.com.au/samsung-galaxy-a57-5g-128gb-navy-11901362222"
  },
  "galaxy-a57-256@The Good Guys": {
@@ -329,7 +338,7 @@
   "ok": true,
   "price": 799.0,
   "title": "Samsung Galaxy A57 5G 256GB Awesome Lilac",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.thegoodguys.com.au/samsung-galaxy-a57-5g-256gb-awesome-lilac-11901362223"
  },
  "galaxy-buds4@JB Hi-Fi": {
@@ -365,6 +374,15 @@
   "ts": "2026-12-17T22:28",
   "url": "https://www.jbhifi.com.au/products/samsung-galaxy-ring-size-8-titanium-black"
  },
+ "galaxy-s25-256@The Good Guys": {
+  "available": true,
+  "method": "jsonld",
+  "ok": true,
+  "price": 887.0,
+  "title": "Samsung Galaxy S25 256GB Navy",
+  "ts": "2026-12-25T23:12",
+  "url": "https://www.thegoodguys.com.au/samsung-galaxy-s25-256gb-navy-11901334136"
+ },
  "galaxy-s25-ultra@JB Hi-Fi": {
   "available": true,
   "method": "shopify",
@@ -380,7 +398,7 @@
   "ok": true,
   "price": 1099.0,
   "title": "Samsung Galaxy S26 5G 256GB (Black)",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.jbhifi.com.au/products/samsung-galaxy-s26-5g-256gb-black"
  },
  "galaxy-s26-256@The Good Guys": {
@@ -389,7 +407,7 @@
   "ok": true,
   "price": 1098.0,
   "title": "Samsung Galaxy S26 256GB Black",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.thegoodguys.com.au/samsung-galaxy-s26-256gb-black-11901357816"
  },
  "galaxy-s26-fe-128@JB Hi-Fi": {
@@ -425,7 +443,7 @@
   "ok": true,
   "price": 1199.0,
   "title": "Samsung Galaxy Tab S10 Ultra 14.6\" Wi-Fi 256GB (Grey)",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.jbhifi.com.au/products/samsung-galaxy-tab-s10-ultra-14-6-wi-fi-256gb-grey"
  },
  "galaxy-watch-ultra2@JB Hi-Fi": {
@@ -524,7 +542,7 @@
   "ok": true,
   "price": 2444.0,
   "title": "Hisense 100\" Q7SAU 4K Hi-QLED Smart TV [2026]",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.jbhifi.com.au/products/hisense-100-q7sau-4k-hi-qled-smart-tv-2026"
  },
  "hisense-100-q7sau@The Good Guys": {
@@ -533,7 +551,7 @@
   "ok": true,
   "price": 2445.0,
   "title": "Hisense 100\" Q7SAU 4K Hi-QLED 144Hz Smart TV 2026",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.thegoodguys.com.au/hisense-100-inches-q7sau-4k-hi-qled-144hz-smart-tv-2026-100q7sau"
  },
  "hisense-75-q6sau@The Good Guys": {
@@ -542,7 +560,7 @@
   "ok": true,
   "price": 888.0,
   "title": "Hisense 75\" Q6SAU 4K Hi-QLED Smart TV 2026",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.thegoodguys.com.au/hisense-75-inches-q6sau-4k-hi-qled-smart-tv-2026-75q6sau"
  },
  "hisense-85-q6sau@The Good Guys": {
@@ -551,7 +569,7 @@
   "ok": true,
   "price": 1345.0,
   "title": "Hisense 85\" Q6SAU 4K Hi-QLED Smart TV 2026",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.thegoodguys.com.au/hisense-85-inches-q6sau-4k-hi-qled-smart-tv-2026-85q6sau"
  },
  "honor-600@The Good Guys": {
@@ -611,16 +629,16 @@
   "ok": true,
   "price": 129.0,
   "title": "JBL Flip 7 Portable Waterproof Bluetooth Speaker (Black)",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.jbhifi.com.au/products/jbl-flip-7-portable-waterproof-bluetooth-speaker-black"
  },
  "jbl-partybox-otg2-plus@JB Hi-Fi": {
   "available": true,
   "method": "shopify",
   "ok": true,
-  "price": 449.0,
+  "price": 399.0,
   "title": "JBL PartyBox On The Go 2 Plus with EasySing AI Karaoke Mics (Black)",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.jbhifi.com.au/products/jbl-partybox-on-the-go-2-plus-with-easysing-ai-karaoke-mics-black"
  },
  "jlab-jbuds-lux-anc@JB Hi-Fi": {
@@ -674,7 +692,7 @@
   "ok": true,
   "price": 1288.0,
   "title": "LG 48\" OLED AI B6 4K Smart TV [2026]",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.jbhifi.com.au/products/lg-48-oled-ai-b6-4k-smart-tv-2026"
  },
  "lg-55-b6@JB Hi-Fi": {
@@ -701,7 +719,7 @@
   "ok": true,
   "price": 1891.0,
   "title": "LG 55\" OLED EVO AI C6 4K Smart TV [2026]",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.jbhifi.com.au/products/lg-55-oled-evo-ai-c6-4k-smart-tv-2026"
  },
  "lg-55-c6@The Good Guys": {
@@ -710,7 +728,7 @@
   "ok": true,
   "price": 1891.0,
   "title": "LG 55\" OLED EVO AI C6 4K Smart TV 2026",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.thegoodguys.com.au/lg-55-inches-oled-evo-ai-c6-4k-smart-tv-2026-oled55c6psa"
  },
  "lg-55-qned70b@The Good Guys": {
@@ -737,7 +755,7 @@
   "ok": true,
   "price": 2741.0,
   "title": "LG 65\" OLED EVO AI C6 4K Smart TV [2026]",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.jbhifi.com.au/products/lg-65-oled-evo-ai-c6-4k-smart-tv-2026"
  },
  "lg-65-c6@The Good Guys": {
@@ -746,7 +764,7 @@
   "ok": true,
   "price": 2733.0,
   "title": "LG 65\" OLED EVO AI C6 4K Smart TV 2026",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.thegoodguys.com.au/lg-65-inches-oled-evo-ai-c6-4k-smart-tv-2026-oled65c6psa"
  },
  "lg-65-g6@JB Hi-Fi": {
@@ -755,7 +773,7 @@
   "ok": true,
   "price": 3275.0,
   "title": "LG 65\" OLED EVO AI G6 4K Smart TV [2026]",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.jbhifi.com.au/products/lg-65-oled-evo-ai-g6-4k-smart-tv-2026"
  },
  "lg-65-g6@The Good Guys": {
@@ -764,7 +782,7 @@
   "ok": true,
   "price": 3274.0,
   "title": "LG 65\" OLED EVO AI G6 4K Smart TV 2026",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.thegoodguys.com.au/lg-65-inches-oled-evo-ai-g6-4k-smart-tv-2026-oled65g6psb"
  },
  "lg-65-qned70b@The Good Guys": {
@@ -773,7 +791,7 @@
   "ok": true,
   "price": 895.0,
   "title": "LG 65\" QNED70B AI Mini LED 4K Smart TV 2026",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.thegoodguys.com.au/lg-65-inches-qned70b-ai-mini-led-4k-smart-tv-2026-65qned70bsa"
  },
  "lg-65-qned86@JB Hi-Fi": {
@@ -782,7 +800,7 @@
   "ok": true,
   "price": 1284.0,
   "title": "LG 65\" QNED86B EVO AI Mini-LED 4K Smart TV [2026]",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.jbhifi.com.au/products/lg-65-qned86b-evo-ai-mini-led-4k-smart-tv-2026"
  },
  "lg-65-qned86@The Good Guys": {
@@ -791,7 +809,7 @@
   "ok": true,
   "price": 1283.0,
   "title": "LG 65\" QNED86B EVO AI Mini LED 4K Smart TV 2026",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.thegoodguys.com.au/lg-65-inches-qned86b-evo-ai-mini-led-4k-smart-tv-2026-65qned86bsa"
  },
  "lg-65-qned90b@JB Hi-Fi": {
@@ -818,7 +836,7 @@
   "ok": true,
   "price": 1486.0,
   "title": "LG 75\" QNED86B EVO AI Mini-LED 4K Smart TV [2026]",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.jbhifi.com.au/products/lg-75-qned86b-evo-ai-mini-led-4k-smart-tv-2026"
  },
  "lg-75-qned86b@The Good Guys": {
@@ -827,7 +845,7 @@
   "ok": true,
   "price": 1484.0,
   "title": "LG 75\" QNED86B EVO AI Mini LED 4K Smart TV 2026",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.thegoodguys.com.au/lg-75-inches-qned86b-evo-ai-mini-led-4k-smart-tv-2026-75qned86bsa"
  },
  "lg-77-c6@JB Hi-Fi": {
@@ -836,7 +854,7 @@
   "ok": true,
   "price": 3595.0,
   "title": "LG 77\" OLED EVO AI C6 4K Smart TV [2026]",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.jbhifi.com.au/products/lg-77-oled-evo-ai-c6-4k-smart-tv-2026"
  },
  "lg-77-c6@The Good Guys": {
@@ -845,7 +863,7 @@
   "ok": true,
   "price": 3595.0,
   "title": "LG 77\" OLED EVO AI C6 4K Smart TV 2026",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.thegoodguys.com.au/lg-77-inches-oled-evo-ai-c6-4k-smart-tv-2026-oled77c6psa"
  },
  "lg-83-c6@The Good Guys": {
@@ -863,7 +881,7 @@
   "ok": true,
   "price": 1566.0,
   "title": "LG 85\" QNED70B AI Mini-LED 4K Smart TV [2026]",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.jbhifi.com.au/products/lg-85-qned70b-ai-mini-led-4k-smart-tv-2026"
  },
  "lg-85-qned70b@The Good Guys": {
@@ -872,7 +890,7 @@
   "ok": true,
   "price": 1566.0,
   "title": "LG 85\" QNED70B AI Mini LED 4K Smart TV 2026",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.thegoodguys.com.au/lg-85-inches-qned70b-ai-mini-led-4k-smart-tv-2026-85qned70bsa"
  },
  "lg-stanbyme-2@The Good Guys": {
@@ -893,6 +911,15 @@
   "ts": "2026-12-02T15:18",
   "url": "https://www.jbhifi.com.au/products/logitech-g305-lightspeed-wireless-gaming-mouse-black"
  },
+ "macbook-neo-13@The Good Guys": {
+  "available": true,
+  "method": "jsonld",
+  "ok": true,
+  "price": 997.0,
+  "title": "Apple MacBook Neo 13\" A18 Pro chip 8GB 256GB - Silver",
+  "ts": "2026-12-25T23:12",
+  "url": "https://www.thegoodguys.com.au/apple-macbook-neo-13-inches-a18-pro-chip-8gb-256gb-silver-mhfa4xa"
+ },
  "marley-revolution@The Good Guys": {
   "error": "redirected - product page gone: https://www.thegoodguys.com.au/audio/home-audio/turntables",
   "ok": false,
@@ -907,6 +934,12 @@
   "title": "Marshall Kilburn III Portable Speaker (Black & Brass)",
   "ts": "2026-12-24T23:15",
   "url": "https://www.jbhifi.com.au/products/marshall-kilburn-iii-portable-speaker-black-brass"
+ },
+ "moto-edge-70-256@The Good Guys": {
+  "error": "no price on page",
+  "ok": false,
+  "ts": "2026-12-25T23:12",
+  "url": "https://www.thegoodguys.com.au/motorola-edge-70-5g-256gb-bronze-green-11901361284"
  },
  "moto-edge-70-fusion-128@JB Hi-Fi": {
   "available": true,
@@ -941,7 +974,7 @@
   "ok": true,
   "price": 148.0,
   "title": "Breville Nespresso Vertuo Next Capsule Coffee Machine Bundle (Light Grey)",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.jbhifi.com.au/products/breville-nespresso-vertuo-next-capsule-coffee-machine-bundle-light-grey"
  },
  "nespresso-vertuo-pop@The Good Guys": {
@@ -950,7 +983,7 @@
   "ok": true,
   "price": 88.0,
   "title": "Nespresso Vertuo Pop Capsule Coffee Machine Solo Black",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.thegoodguys.com.au/nespresso-vertuo-pop-capsule-coffee-machine-solo-black-env90b"
  },
  "ninja-slushi@JB Hi-Fi": {
@@ -968,7 +1001,7 @@
   "ok": true,
   "price": 994.0,
   "title": "Nothing Phone (3) 256GB Black",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.thegoodguys.com.au/nothing-phone-3-256gb-black-a10000018"
  },
  "nothing-phone-3a-pro@JB Hi-Fi": {
@@ -986,7 +1019,7 @@
   "ok": true,
   "price": 97.0,
   "title": "Nutribullet NBA07350 8L Air Fryer",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.jbhifi.com.au/products/nutribullet-nba07350-8l-air-fryer"
  },
  "nutribullet-portable@JB Hi-Fi": {
@@ -1022,7 +1055,7 @@
   "ok": true,
   "price": 1497.0,
   "title": "Google Pixel 10 Pro Fold 5G 256GB (Moonstone)",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.jbhifi.com.au/products/google-pixel-10-pro-fold-5g-256gb-moonstone"
  },
  "pixel-10a@JB Hi-Fi": {
@@ -1049,7 +1082,7 @@
   "ok": true,
   "price": 1447.0,
   "title": "Google Pixel 11 Pro 5G 256GB (Obsidian)",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.jbhifi.com.au/products/google-pixel-11-pro-5g-256gb-obsidian"
  },
  "pixel-11@JB Hi-Fi": {
@@ -1058,7 +1091,7 @@
   "ok": true,
   "price": 1097.0,
   "title": "Google Pixel 11 5G 256GB (Obsidian)",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.jbhifi.com.au/products/google-pixel-11-5g-256gb-obsidian"
  },
  "pixel-buds-pro-2@JB Hi-Fi": {
@@ -1078,6 +1111,15 @@
   "title": "Google Pixel Buds Pro 2 Olive",
   "ts": "2026-12-23T23:30",
   "url": "https://www.thegoodguys.com.au/google-pixel-buds-pro-2-olive-ga12449-tw"
+ },
+ "pixel-watch-4-41@JB Hi-Fi": {
+  "available": true,
+  "method": "shopify",
+  "ok": true,
+  "price": 347.0,
+  "title": "Google Pixel Watch 4 Wi-Fi 41mm (Matte Black with Obsidian Active Band)",
+  "ts": "2026-12-25T23:12",
+  "url": "https://www.jbhifi.com.au/products/google-pixel-watch-4-wi-fi-41mm-matte-black-with-obsidian-active-band"
  },
  "razr-70-ultra@JB Hi-Fi": {
   "available": true,
@@ -1112,7 +1154,7 @@
   "ok": true,
   "price": 74.0,
   "title": "Ring Battery Video Doorbell 2K (Matte Mocha)",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.jbhifi.com.au/products/ring-battery-video-doorbell-2k-matte-mocha"
  },
  "samsung-100-m90h@The Good Guys": {
@@ -1157,7 +1199,7 @@
   "ok": true,
   "price": 2212.0,
   "title": "Samsung 55\" S90H OLED 4K Smart AI TV [2026]",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.jbhifi.com.au/products/samsung-55-s90h-oled-4k-smart-ai-tv-2026"
  },
  "samsung-65-frame-ls03h@The Good Guys": {
@@ -1182,9 +1224,9 @@
   "available": true,
   "method": "shopify",
   "ok": true,
-  "price": 3295.0,
+  "price": 2712.0,
   "title": "Samsung 65\" S90H OLED 4K Smart AI TV [2026]",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.jbhifi.com.au/products/samsung-65-s90h-oled-4k-smart-ai-tv-2026"
  },
  "samsung-75-frame-ls03h@JB Hi-Fi": {
@@ -1211,7 +1253,7 @@
   "ok": true,
   "price": 2495.0,
   "title": "Samsung 75\" QN80H NEO QLED 4K Mini LED Smart AI TV [2026]",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.jbhifi.com.au/products/samsung-75-qn80h-neo-qled-4k-mini-led-smart-ai-tv-2026"
  },
  "samsung-77-s85h@The Good Guys": {
@@ -1227,9 +1269,9 @@
   "available": true,
   "method": "shopify",
   "ok": true,
-  "price": 4187.0,
+  "price": 3644.0,
   "title": "Samsung 77\" S90H OLED 4K Smart AI TV [2026]",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.jbhifi.com.au/products/samsung-77-s90h-oled-4k-smart-ai-tv-2026"
  },
  "samsung-77-s90h@The Good Guys": {
@@ -1263,9 +1305,9 @@
   "available": true,
   "method": "shopify",
   "ok": true,
-  "price": 3895.0,
+  "price": 1945.0,
   "title": "Samsung 85\" QN70H NEO QLED 4K Mini LED Smart AI TV [2026]",
-  "ts": "2026-12-02T15:18",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.jbhifi.com.au/products/samsung-85-qn70h-neo-qled-4k-mini-led-smart-ai-tv-2026"
  },
  "samsung-98-frame-ls03h@The Good Guys": {
@@ -1292,7 +1334,7 @@
   "ok": true,
   "price": 1488.0,
   "title": "Samsung Q-Series 11.1.4 ch Soundbar with Subwoofer and Rear Speaker 2026",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.thegoodguys.com.au/samsung-q-series-1114-ch-soundbar-with-subwoofer-and-rear-speaker-2026-hw-q990hxy"
  },
  "samsung-hw-s60d@The Good Guys": {
@@ -1322,13 +1364,22 @@
   "ts": "2026-12-24T23:15",
   "url": "https://jbhifi.com.au/products/sennheiser-accentum-plus-adaptive-nc-wireless-over-ear-headphones-black"
  },
+ "sennheiser-momentum-4@JB Hi-Fi": {
+  "available": true,
+  "method": "shopify",
+  "ok": true,
+  "price": 249.0,
+  "title": "Sennheiser Momentum Wireless 4 (Denim) Over-Ear ANC Headphones",
+  "ts": "2026-12-25T23:12",
+  "url": "https://www.jbhifi.com.au/products/sennheiser-momentum-wireless-4-denim-over-ear-anc-headphones"
+ },
  "shark-flexstyle@The Good Guys": {
   "available": true,
   "method": "jsonld",
   "ok": true,
   "price": 248.0,
   "title": "Shark FlexStyle Air Styling And Drying System Stone",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.thegoodguys.com.au/shark-flexstyle-air-styling-and-drying-system-stone-hd421sl"
  },
  "shark-glam@The Good Guys": {
@@ -1391,16 +1442,16 @@
   "ok": true,
   "price": 299.0,
   "title": "Sonos Ace Active Noise Cancelling Over-Ear Headphones (Black)",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.jbhifi.com.au/products/sonos-ace-active-noise-cancelling-over-ear-headphones-black"
  },
  "sonos-ace@The Good Guys": {
   "available": true,
   "method": "jsonld",
   "ok": true,
-  "price": 299.0,
+  "price": 249.0,
   "title": "Sonos Ace Noise Cancelling Headphones",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.thegoodguys.com.au/sonos-ace-noise-cancelling-headphones-aceg1r21blk"
  },
  "sonos-arc-ultra@JB Hi-Fi": {
@@ -1409,7 +1460,7 @@
   "ok": true,
   "price": 1395.0,
   "title": "Sonos Arc Ultra Soundbar (Black)",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.jbhifi.com.au/products/sonos-arc-ultra-soundbar-black"
  },
  "sonos-beam-2@JB Hi-Fi": {
@@ -1418,7 +1469,7 @@
   "ok": true,
   "price": 548.0,
   "title": "Sonos Beam Compact Smart Soundbar [Gen 2] (White)",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.jbhifi.com.au/products/sonos-beam-compact-smart-soundbar-gen-2-white"
  },
  "sony-65-bravia5@The Good Guys": {
@@ -1427,7 +1478,7 @@
   "ok": true,
   "price": 2177.0,
   "title": "Sony 65\" Bravia 5 4K Mini LED TV 2025",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.thegoodguys.com.au/sony-65-inches-bravia-5-4k-mini-led-tv-2025-k65xr50"
  },
  "sony-65-bravia7ii@JB Hi-Fi": {
@@ -1445,7 +1496,7 @@
   "ok": true,
   "price": 2631.0,
   "title": "Sony 65\" BRAVIA 7 II True RGB 4K AI Google TV with Gemini 2026",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.thegoodguys.com.au/sony-65-inches-bravia-7-ii-true-rgb-4k-ai-google-tv-with-gemini-2026-k65xr70m2"
  },
  "sony-85-bravia7ii@The Good Guys": {
@@ -1472,7 +1523,7 @@
   "ok": true,
   "price": 69.0,
   "title": "Sony WH-CH530 Wireless On Ear Headphones - Black",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.thegoodguys.com.au/sony-wh-ch530-wireless-on-ear-headphones-black-whch530b"
  },
  "sony-wh1000xm6@JB Hi-Fi": {
@@ -1523,7 +1574,7 @@
   "ok": true,
   "price": 1274.0,
   "title": "TCL 65\" C7L SQD-Mini LED 4K UHD Google TV with Gemini [2026]",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.jbhifi.com.au/products/tcl-65-c7l-sqd-mini-led-4k-uhd-google-tv-with-gemini-2026"
  },
  "tcl-65-c7l@The Good Guys": {
@@ -1532,7 +1583,7 @@
   "ok": true,
   "price": 1273.0,
   "title": "TCL 65\" C7L Premium SQD-MINI LED Google TV with Gemini 2026",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.thegoodguys.com.au/tcl-65-inches-c7l-premium-sqd-mini-led-google-tv-with-gemini-2026-65c7l"
  },
  "tcl-65-p8ls@JB Hi-Fi": {
@@ -1541,7 +1592,7 @@
   "ok": true,
   "price": 995.0,
   "title": "TCL 65\" P8LS 4K UHD QD Mini-LED Google TV [2026]",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.jbhifi.com.au/products/tcl-65-p8ls-4k-uhd-qd-mini-led-google-tv-2026"
  },
  "tcl-75-c7l@JB Hi-Fi": {
@@ -1550,7 +1601,7 @@
   "ok": true,
   "price": 1645.0,
   "title": "TCL 75\" C7L SQD-Mini LED 4K UHD Google TV with Gemini [2026]",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.jbhifi.com.au/products/tcl-75-c7l-sqd-mini-led-4k-uhd-google-tv-with-gemini-2026"
  },
  "tcl-75-c7l@The Good Guys": {
@@ -1559,7 +1610,7 @@
   "ok": true,
   "price": 1644.0,
   "title": "TCL 75\" C7L Premium SQD-MINI LED Google TV with Gemini 2026",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.thegoodguys.com.au/tcl-75-inches-c7l-premium-sqd-mini-led-google-tv-with-gemini-2026-75c7l"
  },
  "tcl-75-c8l@JB Hi-Fi": {
@@ -1577,7 +1628,7 @@
   "ok": true,
   "price": 2466.0,
   "title": "TCL 75\" C8L Premium SQD-MINI LED Google TV with Gemini 2026",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.thegoodguys.com.au/tcl-75-inches-c8l-premium-sqd-mini-led-google-tv-with-gemini-2026-75c8l"
  },
  "tcl-85-c8l@JB Hi-Fi": {
@@ -1586,7 +1637,7 @@
   "ok": true,
   "price": 2888.0,
   "title": "TCL 85\" C8L Premium SQD-Mini LED 4K UHD Google TV with Gemini [2026]",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.jbhifi.com.au/products/tcl-85-c8l-premium-sqd-mini-led-4k-uhd-google-tv-with-gemini-2026"
  },
  "tcl-85-c8l@The Good Guys": {
@@ -1595,7 +1646,7 @@
   "ok": true,
   "price": 2887.0,
   "title": "TCL 85\" C8L Premium SQD-MINI LED Google TV with Gemini 2026",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.thegoodguys.com.au/tcl-85-inches-c8l-premium-sqd-mini-led-google-tv-with-gemini-2026-85c8l"
  },
  "tcl-98-c7l@JB Hi-Fi": {
@@ -1604,7 +1655,7 @@
   "ok": true,
   "price": 3977.0,
   "title": "TCL 98\" C7L SQD-Mini LED 4K UHD Google TV with Gemini [2026]",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.jbhifi.com.au/products/tcl-98-c7l-sqd-mini-led-4k-uhd-google-tv-with-gemini-2026"
  },
  "tcl-98-c7l@The Good Guys": {
@@ -1613,7 +1664,7 @@
   "ok": true,
   "price": 3977.0,
   "title": "TCL 98\" C7L Premium SQD-MINI LED Google TV with Gemini 2026",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.thegoodguys.com.au/tcl-98-inches-c7l-premium-sqd-mini-led-google-tv-with-gemini-2026-98c7l"
  },
  "tcl-98-p8ls@The Good Guys": {
@@ -1622,7 +1673,7 @@
   "ok": true,
   "price": 2745.0,
   "title": "TCL 98\" P8LS QD-MINI LED Google TV with Gemini 2026",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.thegoodguys.com.au/tcl-98-inches-p8ls-qd-mini-led-google-tv-with-gemini-2026-98p8ls"
  },
  "ue-boom-4@JB Hi-Fi": {
@@ -1631,7 +1682,7 @@
   "ok": true,
   "price": 169.0,
   "title": "Ultimate Ears Boom 4 Portable Bluetooth Speaker (Black)",
-  "ts": "2026-12-24T23:15",
+  "ts": "2026-12-25T23:12",
   "url": "https://www.jbhifi.com.au/products/ultimate-ears-boom-4-portable-bluetooth-speaker-black"
  },
  "ue-everboom@The Good Guys": {
