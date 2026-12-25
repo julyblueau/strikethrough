@@ -214,6 +214,11 @@
       "name": "Retailer sale and product pages – Boxing Day (checked 25 Dec)",
       "url": "https://www.thegoodguys.com.au/buy/popular-boxing-day-deals",
       "date": "2026-12-25"
+    },
+    "RTL_2612": {
+      "name": "Retailer sale and product pages – Boxing Day (checked 26 Dec)",
+      "url": "https://www.thegoodguys.com.au/deals/boxing-day-apple",
+      "date": "2026-12-26"
     }
   },
   "house_brands": {
@@ -1743,6 +1748,118 @@
       "Deal ends 13 Jan",
       "RTL_PAGE",
       "https://www.thegoodguys.com.au/dell-27-qhd-144hz-monitor-se2726d"
+    ],
+    [
+      "samsung-85-qn70h",
+      "Samsung 85\" QN70H Neo QLED Mini LED",
+      "Samsung",
+      "TVs & Home Theatre",
+      "JB Hi-Fi",
+      3895,
+      1945,
+      "none",
+      "",
+      "2026 model; deal ends 30 Dec. Same price as Black Friday",
+      "RTL_2612",
+      "https://www.jbhifi.com.au/products/samsung-85-qn70h-neo-qled-4k-mini-led-smart-ai-tv-2026"
+    ],
+    [
+      "sennheiser-momentum-4",
+      "Sennheiser Momentum 4 Wireless headphones",
+      "Sennheiser",
+      "Headphones & Audio",
+      "JB Hi-Fi",
+      639,
+      249,
+      "none",
+      "",
+      "Denim. Black, Graphite and White are $289 (was $579)",
+      "RTL_2612",
+      "https://www.jbhifi.com.au/products/sennheiser-momentum-wireless-4-denim-over-ear-anc-headphones"
+    ],
+    [
+      "pixel-watch-4-41",
+      "Google Pixel Watch 4 41mm (Wi-Fi)",
+      "Google",
+      "Phones & Wearables",
+      "JB Hi-Fi",
+      429,
+      347,
+      "none",
+      "",
+      "Matte Black/Obsidian. The 45mm is $407",
+      "RTL_2612",
+      "https://www.jbhifi.com.au/products/google-pixel-watch-4-wi-fi-41mm-matte-black-with-obsidian-active-band"
+    ],
+    [
+      "macbook-neo-13",
+      "MacBook Neo 13\" (A18 Pro, 256GB)",
+      "Apple",
+      "Computing & Gaming",
+      "The Good Guys",
+      1047,
+      997,
+      "none",
+      "",
+      "All colours. Amazon AU had it for $987 on Black Friday. The 512GB is $1,197 (was $1,247)",
+      "RTL_2612",
+      "https://www.thegoodguys.com.au/apple-macbook-neo-13-inches-a18-pro-chip-8gb-256gb-silver-mhfa4xa"
+    ],
+    [
+      "dell-xps-13-2026",
+      "Dell XPS 13 (2026, Core 5, 16GB/512GB)",
+      "Dell",
+      "Computing & Gaming",
+      "The Good Guys",
+      1699,
+      1249,
+      "none",
+      "",
+      "Sky; deal ends 30 Dec. JB Hi-Fi is $1,899 without a was-price",
+      "RTL_2612",
+      "https://www.thegoodguys.com.au/dell-xps-13-134-inches-core-5-16gb-512gb-laptop-sdx13260wcl02rauh"
+    ],
+    [
+      "galaxy-s25-256",
+      "Samsung Galaxy S25 (256GB)",
+      "Samsung",
+      "Phones & Wearables",
+      "The Good Guys",
+      1387,
+      999,
+      "none",
+      "",
+      "Navy. The newer Galaxy S26 is $1,098",
+      "RTL_2612",
+      "https://www.thegoodguys.com.au/samsung-galaxy-s25-256gb-navy-11901334136"
+    ],
+    [
+      "moto-edge-70-256",
+      "Motorola Edge 70 5G (256GB)",
+      "Motorola",
+      "Phones & Wearables",
+      "The Good Guys",
+      899,
+      599,
+      "none",
+      "",
+      "Bronze Green or Gadget Grey; online only",
+      "RTL_2612",
+      "https://www.thegoodguys.com.au/motorola-edge-70-5g-256gb-bronze-green-11901361284"
+    ],
+    [
+      "oura-ring-5",
+      "Oura Ring 5 (Silver)",
+      "Oura",
+      "Phones & Wearables",
+      "Myer",
+      649,
+      499,
+      "higher_before",
+      449.0,
+      "Was $449 on Black Friday. $499 is the lowest price shown; some sizes may cost more",
+      "RTL_2612",
+      "https://www.myer.com.au/p/oura-oura-ring-5-in-silver--jz90-61403-06"
     ]
   ],
   "community": {
@@ -1919,6 +2036,30 @@
       "url": "https://www.ozbargain.com.au/node/988267",
       "posted": "2026-12-10",
       "checked": "2026-12-14"
+    },
+    "sennheiser-momentum-4|JB Hi-Fi": {
+      "votes": 110,
+      "url": "https://www.ozbargain.com.au/node/990383",
+      "posted": "2026-12-25",
+      "checked": "2026-12-26"
+    },
+    "samsung-85-qn70h|JB Hi-Fi": {
+      "votes": 60,
+      "url": "https://www.ozbargain.com.au/node/990380",
+      "posted": "2026-12-25",
+      "checked": "2026-12-26"
+    },
+    "pixel-watch-4-41|JB Hi-Fi": {
+      "votes": 130,
+      "url": "https://www.ozbargain.com.au/node/989295",
+      "posted": "2026-12-17",
+      "checked": "2026-12-26"
+    },
+    "dell-xps-13-2026|The Good Guys": {
+      "votes": 490,
+      "url": "https://www.ozbargain.com.au/node/989312",
+      "posted": "2026-12-17",
+      "checked": "2026-12-26"
     }
   }
 }

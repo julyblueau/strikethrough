@@ -1136,8 +1136,7 @@
   "url": "https://www.jbhifi.com.au/products/samsung-85-the-frame-pro-neo-qled-4k-mini-led-smart-ai-tv-2026"
  },
  "samsung-85-qn70h@JB Hi-Fi": {
-  "auto": true,
-  "checked": "2026-11-29",
+  "checked": "2026-12-26",
   "url": "https://www.jbhifi.com.au/products/samsung-85-qn70h-neo-qled-4k-mini-led-smart-ai-tv-2026"
  },
  "samsung-98-frame-ls03h@The Good Guys": {
@@ -1440,5 +1439,29 @@
  "westinghouse-600-oven@Harvey Norman": {
   "seen": null,
   "tried": "2026-11-30"
+ },
+ "sennheiser-momentum-4@JB Hi-Fi": {
+  "checked": "2026-12-26",
+  "url": "https://www.jbhifi.com.au/products/sennheiser-momentum-wireless-4-denim-over-ear-anc-headphones"
+ },
+ "pixel-watch-4-41@JB Hi-Fi": {
+  "checked": "2026-12-26",
+  "url": "https://www.jbhifi.com.au/products/google-pixel-watch-4-wi-fi-41mm-matte-black-with-obsidian-active-band"
+ },
+ "macbook-neo-13@The Good Guys": {
+  "checked": "2026-12-26",
+  "url": "https://www.thegoodguys.com.au/apple-macbook-neo-13-inches-a18-pro-chip-8gb-256gb-silver-mhfa4xa"
+ },
+ "dell-xps-13-2026@The Good Guys": {
+  "checked": "2026-12-26",
+  "url": "https://www.thegoodguys.com.au/dell-xps-13-134-inches-core-5-16gb-512gb-laptop-sdx13260wcl02rauh"
+ },
+ "galaxy-s25-256@The Good Guys": {
+  "checked": "2026-12-26",
+  "url": "https://www.thegoodguys.com.au/samsung-galaxy-s25-256gb-navy-11901334136"
+ },
+ "moto-edge-70-256@The Good Guys": {
+  "checked": "2026-12-26",
+  "url": "https://www.thegoodguys.com.au/motorola-edge-70-5g-256gb-bronze-green-11901361284"
  }
 }
