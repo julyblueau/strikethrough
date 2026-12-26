@@ -14,12 +14,18 @@ Revenue for Cameron. Revenue = visitors × share who click out to a retailer × 
 - Media pitch (Boxing Day vs Black Friday) drafted; reminder set for 27 Dec 9am to finalise; Cameron sends it.
 
 ## Ranked backlog
-1. Affiliate coverage: list and application text ready (DECISIONS.md). Cameron applies; GM swaps footer wording once approved. Amazon AU links now live on 181 ended-deal pages.
-2. Done 26 Dec: footer now carries the approved affiliate wording sitewide.
-3. Search traffic on ended pages: retitle them for "<product> price" searches (the title still reads "Black Friday 2026 price record"); test on a handful, measure Google landings.
-4. Return visitors: price alerts on /price/ pages (ended pages have no alert path yet; alerts tie to live deals).
-5. Outbound-click measurement: GA4 retailer_click now fires from price pages too; ask Cameron for GA4 read access or a weekly export.
-6. After Boxing Day: "Boxing Day vs Black Friday" report page (research run offers it 4 Jan); revert Boxing Day copy from 7 Jan.
+Monetisation (main focus)
+1. Affiliate coverage: list and application text ready (DECISIONS.md). Cameron applies; Amazon AU links live on 181 ended-deal pages since 26 Dec.
+2. Outbound-click measurement: GA4 retailer_click fires from homepage and price pages; ask Cameron for GA4 read access or a weekly export.
+3. Return visitors: price alerts on /price/ pages (ended pages have no alert path yet).
+
+Traffic (standing second priority, Cameron 26 Dec)
+4. SEO, ended pages: retitle the 298 ended-deal pages for "<product> price" / "price history" searches (titles still read "Black Friday 2026 price record"); test a batch, measure Google landings.
+5. SEO, foundations: check sitemap.xml covers all pages with lastmod; check Google Search Console is verified (if not, it needs Cameron's Google account: open a decision with exact steps); add "best time to buy <category>" pages from our season data.
+6. PR: finalise the Boxing Day vs Black Friday media pitch (reminder 27 Dec) and build an outlet/journalist list for Cameron to send to; the 4 Jan research run offers the "Boxing Day vs Black Friday" report page, which is the hook.
+7. Housekeeping: revert Boxing Day copy from 7 Jan (REFRESH.md).
+
+Done: footer affiliate wording sitewide (26 Dec).
 
 ## Metrics to watch
 Source: Cloudflare Web Analytics (account 41d81df980ff7cd82e4bf310368062ce, site tag 968f4249cc6d4180a99b0a26b9c0b34b, GraphQL rumPageloadEventsAdaptiveGroups) for people; zone e1d599830d162e213ac14223545339dc httpRequests1dGroups for raw requests. Exclude obvious automated bursts (browser Unknown/ChromeHeadless, US spikes).

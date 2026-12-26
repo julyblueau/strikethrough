@@ -1,6 +1,9 @@
 # Decisions for Cameron
 Newest first. Status: OPEN, ANSWERED (with his answer, dated) or DROPPED.
 
+## 2026-12-26 ANSWERED: Traffic as part of the GM's job
+Cameron (26 Dec): "We need to also think about gaining traffic. Obviously the main focus still with your role is monetisation but taking more steps (SEO, PR, etc) with benefit the overall gain." Written into GM.md under Priorities; backlog in PLAN.md has a traffic track.
+
 ## 2026-12-25 ANSWERED: Footer says "isn't paid by the retailers listed"
 Cameron (26 Dec): "Approve footer". Shipped 26 Dec on price, category and report pages, the homepage (both spots) and llms.txt.
 

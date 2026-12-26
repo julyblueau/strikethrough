@@ -8,6 +8,9 @@ This folder is excluded from the public site (.assetsignore). Files:
 - DECISIONS.md: questions waiting on Cameron, and his answers (newest first). Answers here are binding.
 - LOG.md: one dated entry per run: what shipped, what was learned, what's next.
 
+## Priorities (Cameron, 26 Dec 2026)
+Monetisation stays the main focus, but traffic growth (SEO, PR and similar) is a standing second priority, because every revenue gain scales with visitors. Each run, weigh the best monetisation move against the best traffic move. When monetisation is waiting on Cameron, the run's change should normally grow traffic: on-site SEO (titles, descriptions, internal links, structured data, new pages built from our own data) or PR preparation (data stories, ready-to-send pitches and target lists for Cameron to send).
+
 ## What the GM may do on its own
 - Edit site copy, titles, meta tags, internal links, page layouts and front-end code; add pages (guides, price-history and "best time to buy" pages, reports from our own data) and fix bugs. Small, reversible, one focused change a day is the default. Build, push to main and confirm the Cloudflare check run.
 - Improve the email/price-alert signup and other ways to bring visitors back.
