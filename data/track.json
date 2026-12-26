@@ -163,7 +163,7 @@
  },
  "delonghi-rivelia@Kogan": {
   "seen": null,
-  "tried": "2026-12-25"
+  "tried": "2026-12-26"
  },
  "dreame-aero-straight-pro@JB Hi-Fi": {
   "auto": true,
@@ -187,7 +187,7 @@
  },
  "dyson-airstrait@Dyson AU": {
   "seen": null,
-  "tried": "2026-12-25"
+  "tried": "2026-12-26"
  },
  "dyson-airstrait@The Good Guys": {
   "checked": "2026-12-23",
@@ -215,7 +215,7 @@
  },
  "dyson-airwrap-origin@Dyson AU": {
   "seen": null,
-  "tried": "2026-12-25"
+  "tried": "2026-12-26"
  },
  "dyson-clean-wash-hygiene@Dyson AU": {
   "seen": null,
@@ -243,11 +243,11 @@
  },
  "dyson-r2-nurovi@Dyson AU": {
   "seen": null,
-  "tried": "2026-12-25"
+  "tried": "2026-12-26"
  },
  "dyson-spot-scrub@Dyson AU": {
   "seen": null,
-  "tried": "2026-12-25"
+  "tried": "2026-12-26"
  },
  "dyson-spot-scrub@JB Hi-Fi": {
   "checked": "2026-12-20",
@@ -255,7 +255,7 @@
  },
  "dyson-supersonic-nural@Dyson AU": {
   "seen": null,
-  "tried": "2026-12-25"
+  "tried": "2026-12-26"
  },
  "dyson-supersonic-nural@The Good Guys": {
   "checked": "2026-12-23",
@@ -263,11 +263,11 @@
  },
  "dyson-supersonic@Dyson AU": {
   "seen": null,
-  "tried": "2026-12-25"
+  "tried": "2026-12-26"
  },
  "dyson-v15-detect-abs-dok@Dyson AU": {
   "seen": null,
-  "tried": "2026-12-25"
+  "tried": "2026-12-26"
  },
  "dyson-v15-detect-absolute@The Good Guys": {
   "checked": "2026-12-23",
@@ -298,7 +298,7 @@
  },
  "dyson-v8-cyclone@Dyson AU": {
   "seen": null,
-  "tried": "2026-12-25"
+  "tried": "2026-12-26"
  },
  "dyson-v8-cyclone@The Good Guys": {
   "auto": true,
@@ -972,7 +972,7 @@
   "seen": [
    "(no sitemap match in 0 urls)"
   ],
-  "tried": "2026-12-25"
+  "tried": "2026-12-26"
  },
  "philips-2000-airfryer@JB Hi-Fi": {
   "rejected": "https://www.jbhifi.com.au/products/philips-2000-series-6-2l-air-fryer-xl-black",
@@ -1007,6 +1007,10 @@
   "checked": "2026-11-29",
   "url": "https://www.jbhifi.com.au/products/google-pixel-11-pro-fold-5g-256gb-obsidian"
  },
+ "pixel-11-pro-xl@Kogan": {
+  "seen": null,
+  "tried": "2026-12-26"
+ },
  "pixel-11-pro@JB Hi-Fi": {
   "checked": "2026-12-25",
   "url": "https://www.jbhifi.com.au/products/google-pixel-11-pro-5g-256gb-obsidian"
@@ -1017,7 +1021,7 @@
  },
  "pixel-11@Kogan": {
   "seen": null,
-  "tried": "2026-12-25"
+  "tried": "2026-12-26"
  },
  "pixel-buds-pro-2@JB Hi-Fi": {
   "url": "https://jbhifi.com.au/products/google-pixel-buds-pro-2-hazel"
@@ -1337,7 +1341,7 @@
  },
  "surface-laptop-7@Kogan": {
   "seen": null,
-  "tried": "2026-12-25"
+  "tried": "2026-12-26"
  },
  "switch-2-camera@Big W": {
   "seen": [

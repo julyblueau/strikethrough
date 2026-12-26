@@ -141,9 +141,9 @@
       "date": "2026-11-27"
     },
     "RTL_PAGE": {
-      "name": "Retailer product pages (Strikethrough price tracker, 26 Dec)",
+      "name": "Retailer product pages (Strikethrough price tracker, 27 Dec)",
       "url": "https://strikethrough.com.au/method/",
-      "date": "2026-12-26"
+      "date": "2026-12-27"
     },
     "CROCS_CM": {
       "name": "Crocs AU Cyber Sale (product pages, checked 30 Nov)",
@@ -697,7 +697,7 @@
       "Headphones & Audio",
       "JB Hi-Fi",
       399,
-      299,
+      248.0,
       "none",
       "",
       "Black",
@@ -711,10 +711,10 @@
       "Headphones & Audio",
       "The Good Guys",
       399,
+      299.0,
+      "higher_before",
       249.0,
-      "none",
-      "",
-      "Black; deal ends 4 Jan",
+      "Was $249 on 26 Dec",
       "RTL_PAGE",
       "https://www.thegoodguys.com.au/sonos-ace-noise-cancelling-headphones-aceg1r21blk"
     ],
@@ -739,10 +739,10 @@
       "Headphones & Audio",
       "JB Hi-Fi",
       599,
+      449.0,
+      "higher_before",
       399.0,
-      "none",
-      "",
-      "Black, with EasySing mics; deal runs to 30 Dec",
+      "Was $399 on 26 Dec",
       "RTL_PAGE",
       "https://www.jbhifi.com.au/products/jbl-partybox-on-the-go-2-plus-with-easysing-ai-karaoke-mics-black"
     ],
@@ -1277,34 +1277,6 @@
       "Obsidian. Kogan First price; $1,147 for non-members. Same price as Black Friday. The was-price is another retailer's advertised price, quoted by Kogan",
       "RTL_2712",
       "https://www.kogan.com/au/buy/google-pixel-11-5g-256gb-obsidian-google/"
-    ],
-    [
-      "delonghi-rivelia",
-      "De'Longhi Rivelia (Onyx Black)",
-      "De'Longhi",
-      "Coffee Machines",
-      "Kogan",
-      1144,
-      849,
-      "none",
-      "",
-      "$30 under its Black Friday price ($879). The was-price is another retailer's advertised price, quoted by Kogan",
-      "RTL_2312",
-      "https://www.kogan.com/au/buy/delonghi-rivelia-automatic-coffee-machine-with-steam-wand-onyx-black/"
-    ],
-    [
-      "surface-laptop-7",
-      "Microsoft Surface Laptop 7 13.8\" (16/512GB)",
-      "Microsoft",
-      "Computing & Gaming",
-      "Kogan",
-      2599,
-      1749,
-      "none",
-      "",
-      "Platinum or Graphite. $30 under its Black Friday price ($1,779). The was-price is another retailer's advertised price, quoted by Kogan",
-      "RTL_2312",
-      "https://www.kogan.com/au/buy/microsoft-surface-7-138-snapdragon-x-plus-touchscreen-copilot-laptop-16gb-512gb-platinum-microsoft/"
     ],
     [
       "galaxy-tab-s10-ultra",
