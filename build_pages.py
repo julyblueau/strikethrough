@@ -335,11 +335,15 @@ for key, rs in arch_by_key.items():
     cslug = slugify(cat)
     ended_by_cat.setdefault(cat, []).append((key, best))
     seen_h = __import__("datetime").date.fromisoformat(best["seen"]).strftime("%-d %B %Y")
-    title = f"{name}: Black Friday 2026 price | Strikethrough"
-    if len(title) > 65:
-        title = f"{name} price record | Strikethrough"
-    desc = clip(f"{name} sold for {money(best['now'])} at {best['retailer']} in Black Friday 2026 (last checked {seen_h}). "
-                f"The sale has ended; use this as a benchmark for the next sale.")
+    # Titles aim at "<product> price" / "price history" searches (GM, 27 Dec 2026), not the ended sale.
+    m = money(best['now'])
+    title = next(t for t in (f"{name} Price Australia: Lowest Tracked {m} | Strikethrough",
+                             f"{name} Price Australia: Lowest Tracked {m}",
+                             f"{name} Price: Lowest Tracked {m}",
+                             f"{name} Price History | Strikethrough",
+                             f"{name} Price History", name) if len(t) <= 65 or t == name)
+    desc = clip(f"{name} price history in Australia: the lowest price we tracked was {m} at {best['retailer']} "
+                f"(Black Friday 2026, last checked {seen_h}). Compare today's price before you buy.")
     def golink(r, text):
         href, is_aff = affiliate(r)
         if not href:
@@ -360,7 +364,9 @@ for key, rs in arch_by_key.items():
         {"@type": "ListItem", "position": 1, "name": "Strikethrough", "item": f"{SITE}/"},
         {"@type": "ListItem", "position": 2, "name": f"{cat} deals", "item": f"{SITE}/deals/{cslug}/"},
         {"@type": "ListItem", "position": 3, "name": name, "item": f"{SITE}/price/{key}/"}]}
-    qas = [(f"What was the Black Friday 2026 price for {name}?",
+    qas = [(f"What is the lowest price for {name} in Australia?",
+            f"The lowest price we tracked was {money(best['now'])} at {best['retailer']}, during Black Friday 2026 (last checked {seen_h})."),
+           (f"What was the Black Friday 2026 price for {name}?",
             f"The lowest price we tracked was {money(best['now'])} at {best['retailer']}, last checked {seen_h}. That sale has ended."),
            (f"Is {name} still on sale?",
             "We're no longer tracking it as a live deal. Check the retailer for today's price, and compare it with the Black Friday price above before you buy.")]
@@ -377,7 +383,7 @@ for key, rs in arch_by_key.items():
 {GTM_BODY}<div class="w">
 <a class="logo" href="/">Strike<s>through</s></a>
 <nav class="bc" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/deals/{cslug}/">{e(cat)}</a> › <span>{e(name)}</span></nav>
-<h1>{e(name)}: Black Friday 2026 price</h1>
+<h1>{e(name)} price history</h1>
 <div class="sum"><div class="big">{money(best['now'])}</div><p class="m" style="margin-top:4px">The lowest price we tracked was <b>{money(best['now'])} at {e(best['retailer'])}</b> (last checked {e(seen_h)}). <b>This deal has ended.</b> Use this price as a benchmark for the next sale.</p></div>
 {main_cta} <a class="cta ghost" href="/#deals">See deals still on sale</a>
 <h2 class="s">Black Friday 2026 prices</h2>
