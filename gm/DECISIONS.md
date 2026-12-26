@@ -1,6 +1,20 @@
 # Decisions for Cameron
 Newest first. Status: OPEN, ANSWERED (with his answer, dated) or DROPPED.
 
+## 2026-12-26 OPEN: Beyond affiliates: make "Strikethrough Pro" (B2B) the main money bet
+Cameron (26 Dec): affiliate income stays small until traffic is large; plan other monetisation, martech or otherwise.
+
+Options, ranked by how soon they could earn with today's ~tiny traffic:
+1. **Pro for retailers and brands (recommended).** Sell what our tracker already produces: daily competitor discount tracking plus a "was-price check" of the client's own sale tickets against their own price history. Why now: in May 2026 the Federal Court found Coles' "Down Down" was/now tickets misleading where the was-price ran under ~12 weeks (Clayton Utz summary); in June 2025 Michael Hill, MyHouse and Hairhouse each paid $19,800 over Black Friday "sitewide" claims (ACCC). Retailers now have a reason to check their own tickets. Competitor-price tools exist (Prisync starts at US$99, Capterra) but are general price monitors, not was-price checks. Doesn't need site traffic, only sales conversations. The homepage already has a Pro interest form (signups sit in the Worker's KV, readable via the export key).
+   - Proposed offer for testing (GM's suggestion, not market data): a one-off "sale-season discount audit" for a retailer or brand, then a monthly plan.
+   - Risk: we publish verdicts on the same retailers. Rule needed: paying clients get no say over verdicts or placement, and Pro is disclosed on the site.
+2. **Data and content licensing to publishers.** News and deals sites run Boxing Day / Black Friday roundups that earn them affiliate revenue; a verified-discount feed or embeddable "real discount" widget helps them. Doubles as PR (credits link back). Needs Cameron to pitch.
+3. **Consumer premium.** Paid watchlist/alerts or a browser extension that checks the real discount on retailer pages. Proven model overseas (Keepa), but needs audience first: later.
+4. **Sponsorship / newsletter ads.** Needs an email list in the thousands: later. Grows alongside alerts.
+
+Recommendation: pursue 1, with 2 as the PR-friendly second. If you agree, the GM will (a) build a sample discount audit from our own Black Friday 2026 data (anonymised or for one retailer, your call), (b) draft a clearer Pro page for your approval (pricing is yours to set), (c) build a target list of 20 mid-size AU retailers/brands with a short outreach email for you to send. Also: please read the Pro signups from the export (or tell the GM how) so we know if anyone has already asked.
+Reply e.g. "go Pro", with any changes, and whether audits may name a retailer.
+
 ## 2026-12-26 ANSWERED: Traffic as part of the GM's job
 Cameron (26 Dec): "We need to also think about gaining traffic. Obviously the main focus still with your role is monetisation but taking more steps (SEO, PR, etc) with benefit the overall gain." Written into GM.md under Priorities; backlog in PLAN.md has a traffic track.
 

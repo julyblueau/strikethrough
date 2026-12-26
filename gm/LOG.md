@@ -8,6 +8,7 @@ Newest first.
 - Learned: 191 of 421 ended rows are Amazon AU; most links are store search links, not product pages.
 - Later the same day: Cameron approved the footer; replaced "isn't paid by the retailers listed" with the approved affiliate wording on every page and in llms.txt.
 - Cameron added traffic growth (SEO, PR) as a standing second priority; written into GM.md and PLAN.md.
+- Cameron: affiliates alone won't earn much soon. Researched alternatives; opened a decision recommending a B2B "Pro" offer (competitor discounts + was-price checks), with publisher data licensing second.
 - Next: retitle ended pages for "<product> price" searches; footer decision now matters on 181 pages.
 
 ## 2026-12-25 (run 1)

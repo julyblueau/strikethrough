@@ -15,6 +15,7 @@ Revenue for Cameron. Revenue = visitors × share who click out to a retailer × 
 
 ## Ranked backlog
 Monetisation (main focus)
+0. Beyond affiliates: Strikethrough Pro (competitor discount tracking + was-price check for retailers/brands) proposed as the main bet; waiting on Cameron (DECISIONS.md). If approved: sample audit from our data, Pro page draft, 20-target outreach list.
 1. Affiliate coverage: list and application text ready (DECISIONS.md). Cameron applies; Amazon AU links live on 181 ended-deal pages since 26 Dec.
 2. Outbound-click measurement: GA4 retailer_click fires from homepage and price pages; ask Cameron for GA4 read access or a weekly export.
 3. Return visitors: price alerts on /price/ pages (ended pages have no alert path yet).
