@@ -1,7 +1,95 @@
 {
- "fetched": "2026-12-26T14:59:47Z",
+ "fetched": "2026-12-26T20:12:40Z",
  "source": "OzBargain deals RSS",
  "items": [
+  {
+   "node": "990703",
+   "title": "[RAC] Bambu Lab P2S Combo $898.20, A1 $349.20, X2D Combo $1,168.20, H2D $2,113.20, AMS 2 Pro $358.20 + Delivery @ Retravision",
+   "link": "https://www.ozbargain.com.au/node/990703",
+   "url": "https://www.retravision.com.au/bambu-lab-p2s-3d-printer-ams-2-pro-combo-pf004usa007au-pf004-usa007-au",
+   "votes": 1,
+   "votes_neg": 0,
+   "comments": 0,
+   "expiry": "2026-12-29T00:00:00+11:00",
+   "categories": [
+    "Electrical & Electronics",
+    "3D Printer",
+    "3D Printer Accessory",
+    "Bambu Lab",
+    "Bambu Lab A1"
+   ],
+   "posted": "2026-12-26T20:10:55Z"
+  },
+  {
+   "node": "990702",
+   "title": "Cardo Packtalk Pro $522.42 (RRP $869.95) Delivered @ Amazon UK via Amazon AU",
+   "link": "https://www.ozbargain.com.au/node/990702",
+   "url": "https://www.amazon.com.au/dp/B0CZS57XYN",
+   "votes": 2,
+   "votes_neg": 0,
+   "comments": 1,
+   "expiry": "",
+   "categories": [
+    "Automotive",
+    "Boxing Day",
+    "Cardo Packtalk Pro",
+    "Cardo Systems",
+    "Motorcycle Bluetooth Communication"
+   ],
+   "posted": "2026-12-26T16:03:19Z"
+  },
+  {
+   "node": "990700",
+   "title": "DriRider Climate Exo 4 Womens Moto Jacket $292.47 + Free Delivery @ EasyR",
+   "link": "https://www.ozbargain.com.au/node/990700",
+   "url": "https://easyr.com.au/products/dririder-climate-exo-4-black-white-womens-textile-jacket",
+   "votes": 2,
+   "votes_neg": 0,
+   "comments": 0,
+   "expiry": "",
+   "categories": [
+    "Automotive",
+    "Easyr",
+    "Motorcycle Apparel",
+    "Motorcycle Jacket"
+   ],
+   "posted": "2026-12-26T15:25:21Z"
+  },
+  {
+   "node": "990699",
+   "title": "[PC, Epic] Free - UNBEATABLE @ Epic Games",
+   "link": "https://www.ozbargain.com.au/node/990699",
+   "url": "https://store.epicgames.com/p/unbeatable-e0ea49",
+   "votes": 43,
+   "votes_neg": 0,
+   "comments": 5,
+   "expiry": "2026-12-28T03:00:00+11:00",
+   "categories": [
+    "Gaming",
+    "Epic Store Game",
+    "PC Game",
+    "Video Game"
+   ],
+   "posted": "2026-12-26T15:22:56Z"
+  },
+  {
+   "node": "990698",
+   "title": "FiiO K17 Desktop DAC and Headphone Amplifier (Colour: Silver) $1,199 + Delivery @ Addicted To Audio",
+   "link": "https://www.ozbargain.com.au/node/990698",
+   "url": "https://addictedtoaudio.com.au/products/fiio-k17-desktop-dac-and-headphone-amplifier",
+   "votes": 1,
+   "votes_neg": 0,
+   "comments": 0,
+   "expiry": "",
+   "categories": [
+    "Electrical & Electronics",
+    "DAC",
+    "DAC Amplifier",
+    "FiiO",
+    "FiiO K17"
+   ],
+   "posted": "2026-12-26T15:11:50Z"
+  },
   {
    "node": "990697",
    "title": "[iOS, macOS] CloudShots.app Pro Lifetime: Free with Code GIFT2512 (Was US$69.99) @ Apple App Store",
@@ -22,9 +110,9 @@
    "title": "Take 10% off a Range of Products When You Spend $500 or More (Exclusions Apply) @ Retravision",
    "link": "https://www.ozbargain.com.au/node/990696",
    "url": "https://www.retravision.com.au/10-off-over-500",
-   "votes": 4,
+   "votes": 6,
    "votes_neg": 0,
-   "comments": 0,
+   "comments": 2,
    "expiry": "2026-12-29T00:00:00+11:00",
    "categories": [
     "Electrical & Electronics",
@@ -38,9 +126,9 @@
    "title": "G.SKILL Trident Z 2x16GB DDR4-3200 CL16 Memory $299 + Free Delivery @ Centre Com",
    "link": "https://www.ozbargain.com.au/node/990695",
    "url": "https://www.centrecom.com.au/gskill-trident-z-f4-3200c16d-32gtzkw-32gb-ddr4-ram",
-   "votes": 3,
+   "votes": 7,
    "votes_neg": 0,
-   "comments": 0,
+   "comments": 3,
    "expiry": "",
    "categories": [
     "Computing",
@@ -56,7 +144,7 @@
    "title": "The Balvenie DoubleWood 12 Year Old Single Malt Scotch Whisky 700ml $99 (C&C/+ Delivery) @ BWS",
    "link": "https://www.ozbargain.com.au/node/990694",
    "url": "https://bws.com.au/product/903945/the-balvenie-12-year-old-doublewood-scotch-whisky-700ml",
-   "votes": 6,
+   "votes": 7,
    "votes_neg": 0,
    "comments": 0,
    "expiry": "",
@@ -70,7 +158,7 @@
    "title": "Get $10 off $50 Spend and $25 off $100 Spend on Liquor + Delivery or C&C @ Coles",
    "link": "https://www.ozbargain.com.au/node/990692",
    "url": "https://www.coles.com.au/browse/liquorland?pid=homepage_herobanner_liquor",
-   "votes": 6,
+   "votes": 11,
    "votes_neg": 0,
    "comments": 0,
    "expiry": "2026-12-30T00:00:00+11:00",
@@ -81,10 +169,10 @@
   },
   {
    "node": "990691",
-   "title": "DJI Osmo Pocket 4 Creator Combo $745.30 ($887 Advertised) @ The Good Guys",
+   "title": "DJI Osmo Pocket 4 Creator Combo $780.30 (via Pay Less Button + Code) + Delivery/C&C @ The Good Guys",
    "link": "https://www.ozbargain.com.au/node/990691",
    "url": "https://www.thegoodguys.com.au/dji-osmo-pocket-4-creator-combo-6802019",
-   "votes": 6,
+   "votes": 7,
    "votes_neg": 0,
    "comments": 0,
    "expiry": "2026-12-29T00:00:00+11:00",
@@ -102,7 +190,7 @@
    "title": "BWS: 25% Cashback ($30 Cap Per Member, Exclusions Apply) @ TopCashback AU",
    "link": "https://www.ozbargain.com.au/node/990689",
    "url": "https://www.topcashback.com.au/bws/",
-   "votes": 9,
+   "votes": 13,
    "votes_neg": 0,
    "comments": 0,
    "expiry": "2026-12-27T23:59:00+11:00",
@@ -135,9 +223,9 @@
    "title": "IKEA Stockholm 2025 Coffee Table Pine/Natural 160x45cm $99.99 (Was $296.10) + Delivery / Click and Collect @ IKEA",
    "link": "https://www.ozbargain.com.au/node/990687",
    "url": "https://www.ikea.com/au/en/p/stockholm-2025-coffee-table-pine-natural-30594764/",
-   "votes": 3,
+   "votes": 4,
    "votes_neg": 0,
-   "comments": 6,
+   "comments": 8,
    "expiry": "2027-01-12T00:00:00+11:00",
    "categories": [
     "Home & Garden",
@@ -151,9 +239,9 @@
    "title": "Yakima Easytrip Roof Box 470L - Textured Grey $574.50 + Delivery or Free Click & Collect [VIC, QLD only] @ Roof Racks Galore",
    "link": "https://www.ozbargain.com.au/node/990685",
    "url": "https://www.roofracksgalore.com.au/yakima-easytrip-470l-roof-box-9807002?gad_campaignid=17347479983&gad_source=1&gbraid=0AAAAAD3laqPqXInt1-5jSwUYl-4OjoZ8L&gclid=Cj0KCQiA6L3ZBhD_ARIsAPN7R7_-b1C4IYGSsLWwHu0BySYZNFIe1EkSAbPGDYTXZvZ4VbG3lQjgAVkaAoddEALw_wcB",
-   "votes": 4,
+   "votes": 5,
    "votes_neg": 0,
-   "comments": 1,
+   "comments": 3,
    "expiry": "",
    "categories": [
     "Automotive",
@@ -169,7 +257,7 @@
    "title": "MSI Modern 14S AI+, Core Ultra 7 355 Processor, DDR5 16GB RAM, 512GB SSD Laptop G3MG-028AU $1,141.36 C&C or Delivered @ Bing Lee",
    "link": "https://www.ozbargain.com.au/node/990684",
    "url": "https://www.binglee.com.au/products/msi-modern-14s-ai-14-fhd-oled-uma-core-ultra-7-355-processor-ddr5-16gb-ram-512gb-ssd-laptop-g3mg-028au",
-   "votes": 5,
+   "votes": 6,
    "votes_neg": 0,
    "comments": 2,
    "expiry": "2026-12-27T00:26:25+11:00",
@@ -184,9 +272,9 @@
    "title": "[NSW, ACT, VIC, QLD] Hisense 200L Hybrid Chest Freezer $330 + $40 Delivery ($0 C&C/ to VIC/QLD) @ Bing Lee",
    "link": "https://www.ozbargain.com.au/node/990683",
    "url": "https://www.binglee.com.au/products/hisense-200l-hybrid-chest-freezer-wht-hrcf201",
-   "votes": 7,
+   "votes": 9,
    "votes_neg": 0,
-   "comments": 2,
+   "comments": 3,
    "expiry": "2026-12-27T09:00:00+11:00",
    "categories": [
     "Electrical & Electronics",
@@ -199,10 +287,10 @@
   },
   {
    "node": "990682",
-   "title": "20% (12.5% + 7.5%) La Sportiva Climbing Shoes @ K2 Base Camp",
+   "title": "12.5% off La Sportiva Climbing Shoes  + Further 7.5% off with Code @ K2 Base Camp",
    "link": "https://www.ozbargain.com.au/node/990682",
    "url": "https://k2.com.au/collections/climbing-shoes?filter.p.vendor=La+Sportiva&filter.v.availability=1",
-   "votes": 2,
+   "votes": 4,
    "votes_neg": 0,
    "comments": 0,
    "expiry": "",
@@ -220,9 +308,9 @@
    "title": "[NSW, ACT, VIC, QLD] Hisense 100\" 100Q7SAU $2,151 | Hisense 85\" U7SAU $1,749.44 + Del ($0 C&C/ to Eligible Areas) @ Bing Lee",
    "link": "https://www.ozbargain.com.au/node/990681",
    "url": "https://www.binglee.com.au/products/hisense-100qledq7sau-4k-144hz-smarttv-100q7sau",
-   "votes": 11,
+   "votes": 14,
    "votes_neg": 0,
-   "comments": 6,
+   "comments": 7,
    "expiry": "2026-12-27T09:00:00+11:00",
    "categories": [
     "Electrical & Electronics",
@@ -238,9 +326,9 @@
    "title": "[PC, Epic] Together After Dark Free @ Epic Games Store",
    "link": "https://www.ozbargain.com.au/node/990679",
    "url": "https://store.epicgames.com/p/together-after-dark-fa0ce0",
-   "votes": 45,
+   "votes": 59,
    "votes_neg": 0,
-   "comments": 3,
+   "comments": 5,
    "expiry": "2027-01-02T00:00:00+11:00",
    "categories": [
     "Gaming",
@@ -253,12 +341,12 @@
   },
   {
    "node": "990678",
-   "title": "2x Spinifex Blowmould 5ft Folding Camping Tables (Granite) $99 Pickup or + Delivery @ Anaconda",
+   "title": "2x Spinifex Blowmould 5ft Folding Camping Tables (Granite) $99 + Delivery ($0 C&C) @ Anaconda",
    "link": "https://www.ozbargain.com.au/node/990678",
    "url": "https://www.anacondastores.com/en-au/p/spinifex-blowmould-5ft-table",
-   "votes": 5,
+   "votes": 6,
    "votes_neg": 0,
-   "comments": 1,
+   "comments": 2,
    "expiry": "2026-12-29T00:00:00+11:00",
    "categories": [
     "Sports & Outdoors",
@@ -272,7 +360,7 @@
    "title": "[PC, Steam] Dave the Diver $10.71 (65% off) @ GameBillet",
    "link": "https://www.ozbargain.com.au/node/990677",
    "url": "https://www.gamebillet.com/dave-the-diver",
-   "votes": 4,
+   "votes": 7,
    "votes_neg": 0,
    "comments": 2,
    "expiry": "2027-01-06T00:00:00+11:00",
@@ -290,9 +378,9 @@
    "title": "Braun Breakfast 1 Kettle in White WK1100WH $25 ($0 C&C/+ Delivery) @ Myer & Amazon ($0 Prime/+ Delivery)",
    "link": "https://www.ozbargain.com.au/node/990676",
    "url": "https://www.myer.com.au/p/braun-water-kettle",
-   "votes": 7,
+   "votes": 9,
    "votes_neg": 0,
-   "comments": 2,
+   "comments": 3,
    "expiry": "",
    "categories": [
     "Electrical & Electronics",
@@ -306,8 +394,8 @@
    "link": "https://www.ozbargain.com.au/node/990672",
    "url": "https://www.amazon.com.au/dp/B0GTYC6MRN",
    "votes": 1,
-   "votes_neg": 0,
-   "comments": 3,
+   "votes_neg": 1,
+   "comments": 6,
    "expiry": "2026-12-31T00:00:00+11:00",
    "categories": [
     "Toys & Kids",
@@ -319,12 +407,12 @@
   },
   {
    "node": "990671",
-   "title": "49\" Odyssey OLED G95SD Curved DQHD Gaming Monitor $1,249.50 at Samsung Government Portal with BOOST12",
+   "title": "49\" Odyssey OLED G95SD Curved DQHD Gaming Monitor $1,249.50 + Delivery @ Samsung Government Portal",
    "link": "https://www.ozbargain.com.au/node/990671",
    "url": "https://www.samsung.com/au/multistore/government_au/pd.LS49DG950SEXXY/",
-   "votes": 6,
+   "votes": 9,
    "votes_neg": 0,
-   "comments": 2,
+   "comments": 3,
    "expiry": "",
    "categories": [
     "Computing",
@@ -353,10 +441,10 @@
   },
   {
    "node": "990668",
-   "title": "Westinghouse 609L Quad Door Fridge Matte Black (WQE6170BB) $1,895.40 (via Pay Less with Price Beat + Code) @ The Good Guys",
+   "title": "Westinghouse 609L Quad Door Fridge Matte Black $1,895.40 (via Pay Less with Price Beat + Code) + Delivery/C&C @ The Good Guys",
    "link": "https://www.ozbargain.com.au/node/990668",
    "url": "https://www.thegoodguys.com.au/westinghouse-609l-quad-door-refrigerator-wqe6170bb",
-   "votes": 10,
+   "votes": 12,
    "votes_neg": 0,
    "comments": 6,
    "expiry": "2026-12-29T00:00:00+11:00",
@@ -371,10 +459,10 @@
   },
   {
    "node": "990666",
-   "title": "23.5% (15% + 10%) Sitewide Excluding Batteries @ STIHL Australia",
+   "title": "15% off Sitewide (Excludes Batteries) + Further 10% off with Newsletter Signup @ STIHL",
    "link": "https://www.ozbargain.com.au/node/990666",
    "url": "https://www.stihl.com.au/en",
-   "votes": 15,
+   "votes": 17,
    "votes_neg": 0,
    "comments": 7,
    "expiry": "2027-01-09T00:00:00+11:00",
@@ -389,7 +477,7 @@
    "title": "[Switch 2] [Pre-Order] Metroid Ravenous $88 Delivered @ Amazon AU",
    "link": "https://www.ozbargain.com.au/node/990665",
    "url": "https://www.amazon.com.au/dp/B0HJV38FNY",
-   "votes": 16,
+   "votes": 18,
    "votes_neg": 0,
    "comments": 5,
    "expiry": "",
@@ -407,9 +495,9 @@
    "title": "CoolCabana 5 (Large) Plus Grass Kit $199 Incl Delivery @ CoolCabanas",
    "link": "https://www.ozbargain.com.au/node/990663",
    "url": "https://coolcabanas.com.au/pages/sale",
-   "votes": 6,
+   "votes": 7,
    "votes_neg": 0,
-   "comments": 9,
+   "comments": 10,
    "expiry": "2026-12-27T00:00:00+11:00",
    "categories": [
     "Sports & Outdoors",
@@ -423,7 +511,7 @@
    "title": "KitchenAid KSM195 4.8L Artisan Stand Mixer Empire Red $483.12 + Free Delivery / C&C @ Bing Lee",
    "link": "https://www.ozbargain.com.au/node/990662",
    "url": "https://www.binglee.com.au/products/kitchenaid-ksm195-4-8l-artisan-stand-mixer-empire-red-5ksm195psaer",
-   "votes": 9,
+   "votes": 10,
    "votes_neg": 0,
    "comments": 1,
    "expiry": "2026-12-27T09:00:00+11:00",
@@ -456,9 +544,9 @@
    "title": "Free Hungry Jack's Cheeseburger (In-Store or via Drive-Thru) or with $1 Minimum Spend Online (NBL27 Round 14) @Hungry Jack's App",
    "link": "https://www.ozbargain.com.au/node/990660",
    "url": "https://files.ozbargain.com.au/upload/345392/133911/savetwitter.net_halfylqa4aaasdr.jpg",
-   "votes": 85,
+   "votes": 90,
    "votes_neg": 0,
-   "comments": 9,
+   "comments": 10,
    "expiry": "2026-12-29T23:59:00+11:00",
    "categories": [
     "Dining & Takeaway",
@@ -504,11 +592,43 @@
    "posted": "2026-12-26T08:28:28Z"
   },
   {
+   "node": "990650",
+   "title": "10% off $500+ Spend on Eligible Products (Stacks with Price Beat) @ The Good Guys",
+   "link": "https://www.ozbargain.com.au/node/990650",
+   "url": "https://www.thegoodguys.com.au/",
+   "votes": 21,
+   "votes_neg": 0,
+   "comments": 14,
+   "expiry": "2026-12-29T00:00:00+11:00",
+   "categories": [
+    "Electrical & Electronics",
+    "Boxing Day"
+   ],
+   "posted": "2026-12-26T08:20:42Z"
+  },
+  {
+   "node": "990647",
+   "title": "Hisense 75\" Q6SAU 4K Hi-QLED Smart TV 2026 $790.20 (via Pay Less Button) + Free Delivery (within 30km of Store) @ The Good Guys",
+   "link": "https://www.ozbargain.com.au/node/990647",
+   "url": "https://www.thegoodguys.com.au/hisense-75-inches-q6sau-4k-hi-qled-smart-tv-2026-75q6sau",
+   "votes": 21,
+   "votes_neg": 0,
+   "comments": 10,
+   "expiry": "",
+   "categories": [
+    "Electrical & Electronics",
+    "75 Inch TV",
+    "Boxing Day",
+    "TV"
+   ],
+   "posted": "2026-12-26T08:11:30Z"
+  },
+  {
    "node": "990634",
    "title": "[NSW, ACT, VIC, QLD] LG 65\" OLED EVO AI C6 4K Smart TV (2026) $2,405.04, 77\" $3162.72 + Delivery ($0 C&C/ to VIC/QLD) @ Bing Lee",
    "link": "https://www.ozbargain.com.au/node/990634",
    "url": "https://www.binglee.com.au/products/lg-65-oledc6-evo-ai-4k-smart-tv-2026-oled65c6psa",
-   "votes": 50,
+   "votes": 52,
    "votes_neg": 0,
    "comments": 27,
    "expiry": "2026-12-27T09:00:00+11:00",
@@ -526,9 +646,9 @@
    "title": "[NSW, ACT, VIC, QLD] TCL 75\" C7L Premium SQD-Mini LED $1,446.72, 85\" C8L $2,540.56 + Del ($0 C&C/ to Eligible Areas) @ Bing Lee",
    "link": "https://www.ozbargain.com.au/node/990629",
    "url": "https://www.binglee.com.au/products/tcl-75c7l-4k-sqd-miniled-google-tv-75c7l",
-   "votes": 57,
+   "votes": 60,
    "votes_neg": 0,
-   "comments": 41,
+   "comments": 42,
    "expiry": "2026-12-27T09:00:00+11:00",
    "categories": [
     "Electrical & Electronics",
@@ -544,9 +664,9 @@
    "title": "Extra 12% off in-Stock Items (Exclusions Apply) @ Bing Lee",
    "link": "https://www.ozbargain.com.au/node/990627",
    "url": "https://www.binglee.com.au/",
-   "votes": 56,
+   "votes": 58,
    "votes_neg": 0,
-   "comments": 12,
+   "comments": 13,
    "expiry": "2026-12-27T09:00:00+11:00",
    "categories": [
     "Electrical & Electronics",
@@ -718,9 +838,9 @@
    "title": "[Box Damaged] Zyron Powerpod 67W GaN 3 Charger + Plugs + 100W Cable + Case for $24.49 + $5.99 Delivery ($0 Over $39.99) @ Zyron",
    "link": "https://www.ozbargain.com.au/node/990603",
    "url": "https://zyrontech.com.au/products/powerpod-66w-gan-charger",
-   "votes": 66,
+   "votes": 70,
    "votes_neg": 0,
-   "comments": 29,
+   "comments": 30,
    "expiry": "2026-12-28T00:00:00+11:00",
    "categories": [
     "Electrical & Electronics",
@@ -769,9 +889,9 @@
    "title": "Starlink Mini Portable Satellite Internet Kit $147.99 Delivered / C&C @ Bunnings ($140.59 via Officeworks Price Beat)",
    "link": "https://www.ozbargain.com.au/node/990599",
    "url": "https://www.bunnings.com.au/starlink-mini_p0674372",
-   "votes": 50,
+   "votes": 53,
    "votes_neg": 0,
-   "comments": 24,
+   "comments": 25,
    "expiry": "",
    "categories": [
     "Internet",
@@ -1063,7 +1183,7 @@
    "title": "Apple Watch Series 12 GPS 42mm $547 + Bonus 10% Gift Card + Delivery ($0 C&C/ in-Store) @ Harvey Norman",
    "link": "https://www.ozbargain.com.au/node/990576",
    "url": "https://www.harveynorman.com.au/apple-watch-series-12-gps-42mm-light-gold-aluminium-case-with-sand-sport-band-s-m.html",
-   "votes": 34,
+   "votes": 36,
    "votes_neg": 0,
    "comments": 7,
    "expiry": "2026-12-29T00:00:00+11:00",
@@ -1092,6 +1212,24 @@
    "posted": "2026-12-26T03:32:45Z"
   },
   {
+   "node": "990574",
+   "title": "Ozito PXC 18V 2.5Ah Battery And Charger Pack PXBC-250C $24.98 + Delivery ($0 C&C / in-Store/ OnePass) @ Bunnings",
+   "link": "https://www.ozbargain.com.au/node/990574",
+   "url": "https://www.bunnings.com.au/ozito-pxc-18v-2-5ah-battery-and-charger-pack-pxbc-250c_p0195861",
+   "votes": 20,
+   "votes_neg": 0,
+   "comments": 1,
+   "expiry": "",
+   "categories": [
+    "Home & Garden",
+    "18V",
+    "Boxing Day",
+    "Ozito",
+    "Ozito Power X Change"
+   ],
+   "posted": "2026-12-26T03:30:07Z"
+  },
+  {
    "node": "990539",
    "title": "10% off First Orders: Resmed CPAP Airsense Autoset 10 $943.20, Airsense 11 Autoset $1299.60 Shipped @ CPAP Direct",
    "link": "https://www.ozbargain.com.au/node/990539",
@@ -1108,6 +1246,24 @@
     "Resmed AirSense 10 Autoset"
    ],
    "posted": "2026-12-26T01:23:08Z"
+  },
+  {
+   "node": "990533",
+   "title": "Logitech MX Master 4, Ergonomic Wireless Mouse $141.85 (RRP $199.95) Delivered @ Amazon AU",
+   "link": "https://www.ozbargain.com.au/node/990533",
+   "url": "https://www.amazon.com.au/dp/B0FPLNZ492",
+   "votes": 24,
+   "votes_neg": 0,
+   "comments": 1,
+   "expiry": "",
+   "categories": [
+    "Computing",
+    "Bluetooth Mouse",
+    "Computer Peripheral",
+    "Logitech",
+    "Logitech MX Master 4"
+   ],
+   "posted": "2026-12-26T01:07:47Z"
   },
   {
    "node": "990526",
@@ -1132,9 +1288,9 @@
    "title": "Ray-Ban Meta Skyler Gen 1 AI Glasses (Transitions Lenses) $197 + Delivery ($0 C&C/In-Store) @ JB Hi-Fi",
    "link": "https://www.ozbargain.com.au/node/990524",
    "url": "https://www.jbhifi.com.au/products/ray-ban-meta-skyler-gen-1-ai-glasses-shiny-chalky-grey-sapphire-transitions",
-   "votes": 43,
+   "votes": 44,
    "votes_neg": 0,
-   "comments": 144,
+   "comments": 145,
    "expiry": "",
    "categories": [
     "Fashion & Apparel",
@@ -5002,151 +5158,6 @@
     "LEGO"
    ],
    "posted": "2026-12-23T00:01:16Z"
-  },
-  {
-   "node": "990097",
-   "title": "Board Games: Buy 2 Get 20% off, Buy 3 Get 30% off, Buy 4 Get 40% off @ EB Games/Zing (In-Store Only)",
-   "link": "https://www.ozbargain.com.au/node/990097",
-   "url": "https://www.ebgames.com.au/boxing-day-sale",
-   "votes": 31,
-   "votes_neg": 0,
-   "comments": 20,
-   "expiry": "",
-   "categories": [
-    "Gaming",
-    "Board Game",
-    "Boxing Day"
-   ],
-   "posted": "2026-12-22T23:53:23Z"
-  },
-  {
-   "node": "990096",
-   "title": "Colavita Premium Italian Extra Virgin Olive Oil $5 (RRP $21) + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
-   "link": "https://www.ozbargain.com.au/node/990096",
-   "url": "https://www.amazon.com.au/dp/B01HEIQVJY",
-   "votes": 3,
-   "votes_neg": 0,
-   "comments": 1,
-   "expiry": "2026-12-23T10:46:00+11:00",
-   "categories": [
-    "Groceries",
-    "Olive Oil"
-   ],
-   "posted": "2026-12-22T23:42:53Z"
-  },
-  {
-   "node": "990094",
-   "title": "10% off TCN Dad, Mum, Love, Shop, Active and Holiday & Hotel Gift Cards (Digital or Physical) + $2.95 Physical Del @ Card.Gift",
-   "link": "https://www.ozbargain.com.au/node/990094",
-   "url": "https://card.gift/",
-   "votes": 15,
-   "votes_neg": 0,
-   "comments": 15,
-   "expiry": "2026-12-27T23:59:00+11:00",
-   "categories": [
-    "Other",
-    "Gift Card",
-    "The Card Network",
-    "The Card Network Gift Cards",
-    "The Holiday & Hotel Card"
-   ],
-   "posted": "2026-12-22T23:26:38Z"
-  },
-  {
-   "node": "990093",
-   "title": "[NSW, ACT, VIC, SA] 50% off Charcoal Chicken Roll $7.47 (1 Per Member) @ El Jannah via App",
-   "link": "https://www.ozbargain.com.au/node/990093",
-   "url": "https://eljannah.com.au/rewards/",
-   "votes": 63,
-   "votes_neg": 1,
-   "comments": 33,
-   "expiry": "2026-12-24T00:00:00+11:00",
-   "categories": [
-    "Dining & Takeaway",
-    "Chicken",
-    "Chicken Roll"
-   ],
-   "posted": "2026-12-22T23:24:29Z"
-  },
-  {
-   "node": "990091",
-   "title": "Apple iPhone 17 Pro Max 1TB $1999.99 Delivered @ Costco (Membership Required)",
-   "link": "https://www.ozbargain.com.au/node/990091",
-   "url": "https://www.costco.com.au/Electronics/Mobile-Phones/iPhones/iPhone-17-Pro-Max/Apple-iPhone-17-Pro-Max-1TB-Deep-Blue/p/240956",
-   "votes": 45,
-   "votes_neg": 0,
-   "comments": 15,
-   "expiry": "2026-12-23T10:53:04+11:00",
-   "categories": [
-    "Mobile",
-    "Apple",
-    "iPhone 17 Pro Max",
-    "Mobile Phone"
-   ],
-   "posted": "2026-12-22T22:53:52Z"
-  },
-  {
-   "node": "990090",
-   "title": "Zinus Support Plus Queen Mattress 30cm iCoil Euro Top $29.99 (RRP $359) + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
-   "link": "https://www.ozbargain.com.au/node/990090",
-   "url": "https://www.amazon.com.au/dp/B0894FTYTL",
-   "votes": 3,
-   "votes_neg": 0,
-   "comments": 12,
-   "expiry": "2026-12-23T09:52:00+11:00",
-   "categories": [
-    "Home & Garden",
-    "Mattress"
-   ],
-   "posted": "2026-12-22T22:48:19Z"
-  },
-  {
-   "node": "990089",
-   "title": "5x Everyday Rewards Points on Every Shop (No Minimum Spend or Boost Required, In-Store Only) @ Woolworths",
-   "link": "https://www.ozbargain.com.au/node/990089",
-   "url": "https://www.everyday.com.au/RewardAssets/failover/offers.html",
-   "votes": 6,
-   "votes_neg": 2,
-   "comments": 33,
-   "expiry": "2026-12-25T00:00:00+11:00",
-   "categories": [
-    "Groceries",
-    "Reward Points"
-   ],
-   "posted": "2026-12-22T22:36:20Z"
-  },
-  {
-   "node": "990088",
-   "title": "10% off Mitre 10 eGift Cards (Requires Free Mighty Rewards Membership) @ Mitre 10",
-   "link": "https://www.ozbargain.com.au/node/990088",
-   "url": "https://www.mitre10.com.au/gift-card-6328785",
-   "votes": 14,
-   "votes_neg": 0,
-   "comments": 2,
-   "expiry": "2026-12-25T00:00:00+11:00",
-   "categories": [
-    "Home & Garden",
-    "Gift Card"
-   ],
-   "posted": "2026-12-22T22:31:17Z"
-  },
-  {
-   "node": "990085",
-   "title": "DeLonghi PrimaDonna Soul Fully Automatic Coffee Machine ECAM61075MB with Gifts $1,079.10 Delivered @ De'Longhi Australia",
-   "link": "https://www.ozbargain.com.au/node/990085",
-   "url": "https://www.delonghi.com/en-au/p/primadonna-soul-primadonna-soul-automatic-coffee-machine-ecam610.75.mb/ECAM610.75.MB.html?pid=0132217059",
-   "votes": 7,
-   "votes_neg": 0,
-   "comments": 3,
-   "expiry": "",
-   "categories": [
-    "Electrical & Electronics",
-    "Coffee Machine",
-    "Coffee Making Accessory",
-    "DeLonghi",
-    "DeLonghi ECAM610.75.MB"
-   ],
-   "posted": "2026-12-22T21:48:23Z"
   }
  ]
 }
