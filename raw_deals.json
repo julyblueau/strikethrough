@@ -219,6 +219,11 @@
       "name": "Retailer sale and product pages – Boxing Day (checked 26 Dec)",
       "url": "https://www.thegoodguys.com.au/deals/boxing-day-apple",
       "date": "2026-12-26"
+    },
+    "RTL_2712": {
+      "name": "Retailer sale and product pages – Boxing Day (checked 27 Dec)",
+      "url": "https://www.dyson.com.au/deals/boxing-day",
+      "date": "2026-12-27"
     }
   },
   "house_brands": {
@@ -1270,7 +1275,7 @@
       "none",
       "",
       "Obsidian. Kogan First price; $1,147 for non-members. Same price as Black Friday. The was-price is another retailer's advertised price, quoted by Kogan",
-      "RTL_2312",
+      "RTL_2712",
       "https://www.kogan.com/au/buy/google-pixel-11-5g-256gb-obsidian-google/"
     ],
     [
@@ -1552,6 +1557,132 @@
       "Was $449 on Black Friday. $499 is the lowest price shown; some sizes may cost more",
       "RTL_2612",
       "https://www.myer.com.au/p/oura-oura-ring-5-in-silver--jz90-61403-06"
+    ],
+    [
+      "dyson-spot-scrub",
+      "Dyson Spot+Scrub Ai robot vacuum",
+      "Dyson",
+      "Vacuums & Floorcare",
+      "Dyson AU",
+      1999,
+      987,
+      "none",
+      "",
+      "$90 cheaper than on Black Friday ($1,077). The Good Guys has it for $988",
+      "RTL_2712",
+      "https://www.dyson.com.au/spot-scrub-ai-218087-01-black"
+    ],
+    [
+      "dyson-airwrap-origin",
+      "Dyson Airwrap Origin",
+      "Dyson",
+      "Hair & Beauty Tools",
+      "Dyson AU",
+      649,
+      387,
+      "none",
+      "",
+      "Prussian Blue/Rich Copper. $118 under Amazon AU's Black Friday price ($505)",
+      "RTL_2712",
+      "https://www.dyson.com.au/dyson-airwrap-origin-hair-styler-647669-01-prussian-blue-copper"
+    ],
+    [
+      "dyson-v15-detect-abs-dok",
+      "Dyson V15 Detect Absolute + Dok",
+      "Dyson",
+      "Vacuums & Floorcare",
+      "Dyson AU",
+      1299,
+      785,
+      "higher_before",
+      745.0,
+      "Was $745 on Black Friday. Extra 10% off with code EXTRA10 on some items",
+      "RTL_2712",
+      "https://www.dyson.com.au/dyson-v15-detect-absolute-dok-626412-01"
+    ],
+    [
+      "dyson-airstrait",
+      "Dyson Airstrait",
+      "Dyson",
+      "Hair & Beauty Tools",
+      "Dyson AU",
+      649,
+      497,
+      "none",
+      "",
+      "Ceramic Pink/Rose Gold. $97 under The Good Guys' Black Friday price ($594)",
+      "RTL_2712",
+      "https://www.dyson.com.au/airstrait-493316-01-ceramic-pink"
+    ],
+    [
+      "dyson-v8-cyclone",
+      "Dyson V8 Cyclone",
+      "Dyson",
+      "Vacuums & Floorcare",
+      "Dyson AU",
+      649,
+      289,
+      "higher_before",
+      268.0,
+      "Was $268 on Black Friday. The Good Guys has it for $295",
+      "RTL_2712",
+      "https://www.dyson.com.au/dyson-v8-cyclone-626406-01"
+    ],
+    [
+      "dyson-r2-nurovi",
+      "Dyson R2 Nurovi Wash+Dry robot",
+      "Dyson",
+      "Vacuums & Floorcare",
+      "Dyson AU",
+      1449,
+      687,
+      "none",
+      "",
+      "Light Grey/Vinca Blue. $112 cheaper than on Black Friday ($799)",
+      "RTL_2712",
+      "https://www.dyson.com.au/r2-nurovi-wash-dry-664872-01-light-grey-vinca-blue"
+    ],
+    [
+      "dyson-supersonic-nural",
+      "Dyson Supersonic Nural",
+      "Dyson",
+      "Hair & Beauty Tools",
+      "Dyson AU",
+      699,
+      494,
+      "higher_before",
+      487.0,
+      "Prussian Blue. Was $487 on Black Friday",
+      "RTL_2712",
+      "https://www.dyson.com.au/dyson-supersonic-nural-hair-dryer-122732-01-prussian-blue"
+    ],
+    [
+      "dyson-supersonic",
+      "Dyson Supersonic hair dryer",
+      "Dyson",
+      "Hair & Beauty Tools",
+      "Dyson AU",
+      599,
+      394,
+      "none",
+      "",
+      "Prussian Blue/Rich Copper. The Good Guys has it for $399",
+      "RTL_2712",
+      "https://www.dyson.com.au/dyson-supersonic-hair-dryer-113297-01-prussian-blue-rich-copper"
+    ],
+    [
+      "pixel-11-pro-xl",
+      "Google Pixel 11 Pro XL (256GB)",
+      "Google",
+      "Phones & Wearables",
+      "Kogan",
+      2099,
+      1579,
+      "none",
+      "",
+      "Olive, Obsidian, Canyon or Fog. Was-price is Kogan's 'Don't Pay' reference price. The 512GB is $1,879",
+      "RTL_2712",
+      "https://www.kogan.com/au/buy/google-pixel-11-pro-xl-5g-256gb-obsidian-google/"
     ]
   ],
   "community": {
