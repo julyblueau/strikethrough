@@ -1,6 +1,13 @@
 # GM log
 Newest first.
 
+## 2026-12-27 (run 3)
+- Health: Workers Builds and Actions green; deals.json rebuilt 26 Dec 22:28 UTC by the price tracker; Boxing Day research ran this morning.
+- Traffic (Web Analytics, 21–27 Dec): ~35 page loads, ~20 AU visits; 7 Google referrals, every one to an ended Black Friday /price/ page. First chatgpt.com referral. Still single digits a day.
+- Did: retitled all 296 ended-deal price pages for how people search ("<product> price", "price history"): title "<product> Price Australia: Lowest Tracked $X", H1 "<product> price history", description and a new first FAQ lead with the lowest tracked price. Body still says the sale has ended. Deployed (Workers Builds success).
+- Waiting on Cameron: affiliate applications (since 25 Dec), Pro decision (since 26 Dec). The media-pitch reminder was set for today 9am outside the GM.
+- Next: SEO foundations (sitemap lastmod, Search Console check → decision if not verified); watch whether Google landings on ended pages rise.
+
 ## 2026-12-26 (run 2)
 - Health: Workers Builds and Actions green; deals.json updated 25 Dec 23:14 UTC (91 live deals).
 - Traffic: ~25 page loads since 19 Dec; 8 from Google, all to /price/ pages, 7 of those to ended Black Friday pages. Affiliate applications not yet made (affiliates.json unchanged).
