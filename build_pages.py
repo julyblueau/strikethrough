@@ -15,6 +15,32 @@ SITE = "https://strikethrough.com.au"
 rows = json.loads((HERE / "data" / "deals.json").read_text())["rows"]
 aff = json.loads((HERE / "affiliates.json").read_text()) if (HERE / "affiliates.json").exists() else {"retailers": {}}
 
+# Ended (Black Friday 2026) products by category, so live category pages and other ended
+# pages can link to them; without this most ended /price/ pages had no internal links (GM, 28 Dec 2026).
+_live_keys = {r["product_key"] for r in rows}
+_arch_path = HERE / "data" / "season-2026" / "deals.json"
+ENDED_BY_CAT = {}
+if _arch_path.exists():
+    _ak = {}
+    for _r in json.loads(_arch_path.read_text())["rows"]:
+        _ak.setdefault(_r["product_key"], []).append(_r)
+    for _k, _rs in _ak.items():
+        if _k not in _live_keys:
+            _b = min(_rs, key=lambda r: r["now"])
+            ENDED_BY_CAT.setdefault(_b["category"], []).append((_k, _b))
+    for _v in ENDED_BY_CAT.values():
+        _v.sort(key=lambda kb: (kb[1]["product"].lower(), kb[0]))
+
+
+def ended_neighbours(cat, key, n=8):
+    """The next n ended products in the category (alphabetical, wrapping), so every ended page gets inbound links."""
+    lst = ENDED_BY_CAT.get(cat, [])
+    keys = [k for k, _ in lst]
+    if key not in keys:
+        return lst[:n]
+    i = keys.index(key)
+    return [lst[(i + j) % len(lst)] for j in range(1, min(n, len(lst) - 1) + 1)]
+
 LABEL = {
     "Record low": ("Record low", "good"), "Near record low": ("Near record low", "good"),
     "Cheapest tracked": ("Best price tracked", "good"), "Regular price drop": ("Often this price", "mid"),
@@ -151,6 +177,9 @@ for cat in cats:
     ldjson = json.dumps([ld, crumbs, faq_ld(qas)], ensure_ascii=False).replace("</", "<\\/")
     other = "".join(f'<a href="/deals/{slugify(c)}/">{e(c)}</a>' for c in cats if c != cat)
     disc = f'<p class="fine">{e(aff.get("disclosure", ""))}</p>' if any(affiliate(r)[1] for r in items) else ""
+    _ended = ENDED_BY_CAT.get(cat, [])
+    ended_sec = (f'<h2 class="s">{e(cat)} price history: Black Friday 2026</h2><p class="m">Lowest prices we tracked on {len(_ended)} more {e(cat)} product{"s" if len(_ended) != 1 else ""} during Black Friday 2026. Those sales have ended; use them as benchmarks.</p>'
+                 f'<div class="rel">' + "".join(f'<a href="/price/{e(k)}/">{e(b["product"])}<b>{money(b["now"])}</b></a>' for k, b in _ended) + '</div>') if _ended else ""
     page = f"""<!DOCTYPE html>
 <html lang="en-AU"><head><meta charset="utf-8">
 <!-- Google Tag Manager -->
@@ -178,6 +207,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <a class="cta" href="/#c-{slug}">Filter, compare and see price stories</a>
 {''.join(body)}
 {faq_html(qas)}
+{ended_sec}
 <div class="cats">{other}</div>
 {disc}
 <p class="fine">Prices come from retailer pages and dated deal reports, change through the day, and may be member-only or colour-specific. Always confirm the price at checkout. Strikethrough is independent. Some links are affiliate links, so we may earn a commission if you buy; commissions never change a verdict or a score. <a href="/method/">Method</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/contact/">Contact &amp; corrections</a></p>
@@ -360,6 +390,7 @@ for key, rs in arch_by_key.items():
     disc = f'<p class="fine">{e(aff.get("disclosure", ""))}</p>' if has_aff else ""
     live = sorted(keys_by_cat.get(cat, []), key=lambda k: -max(x["score"] for x in by_key[k]))[:6]
     rel_html = "".join(f'<a href="/price/{e(k)}/">{e(by_key[k][0]["product"])}<b>{money(min(x["now"] for x in by_key[k]))}</b></a>' for k in live)
+    sib_html = "".join(f'<a href="/price/{e(k)}/">{e(b["product"])}<b>{money(b["now"])}</b></a>' for k, b in ended_neighbours(cat, key))
     crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Strikethrough", "item": f"{SITE}/"},
         {"@type": "ListItem", "position": 2, "name": f"{cat} deals", "item": f"{SITE}/deals/{cslug}/"},
@@ -391,6 +422,7 @@ for key, rs in arch_by_key.items():
 <p class="m">Compare today&rsquo;s price with the Black Friday price above: if it&rsquo;s higher, the next big sale may be worth waiting for.</p>
 {faq_html(qas)}
 {f'<h2 class="s">{e(cat)} deals still on sale</h2><div class="rel">{rel_html}</div>' if rel_html else ''}
+{f'<h2 class="s">More {e(cat)} price histories</h2><div class="rel">{sib_html}</div>' if sib_html else ''}
 {disc}
 <p class="fine">Prices are as last checked during the sale and are no longer current. Strikethrough is independent. Some links are affiliate links, so we may earn a commission if you buy; commissions never change a verdict or a score. <a href="/method/">Method</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/contact/">Contact &amp; corrections</a></p>
 </div>{CLICK_JS}</body></html>"""
