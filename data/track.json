@@ -12,9 +12,8 @@
   "tried": "2026-11-30"
  },
  "airpods-max-2@JB Hi-Fi": {
-  "auto": true,
-  "checked": "2026-11-29",
-  "url": "https://www.jbhifi.com.au/products/apple-airpods-max-2-midnight"
+  "checked": "2026-12-28",
+  "url": "https://www.jbhifi.com.au/products/apple-airpods-max-2-orange"
  },
  "airpods-max-2@Kogan": {
   "seen": null,
@@ -1467,5 +1466,21 @@
  "westinghouse-600-oven@Harvey Norman": {
   "seen": null,
   "tried": "2026-11-30"
+ },
+ "dyson-v10-konical@The Good Guys": {
+  "checked": "2026-12-28",
+  "url": "https://www.thegoodguys.com.au/dyson-v10-konical-cordless-vacuum-626407-01"
+ },
+ "dyson-pencilwash@The Good Guys": {
+  "checked": "2026-12-28",
+  "url": "https://www.thegoodguys.com.au/dyson-pencilwash-hard-floor-cleaner-637245-01"
+ },
+ "dyson-r2-nurovi@The Good Guys": {
+  "checked": "2026-12-28",
+  "url": "https://www.thegoodguys.com.au/dyson-r2-nurovi-wash-plusdry-robotic-vacuum-664872-01"
+ },
+ "dyson-supersonic@The Good Guys": {
+  "checked": "2026-12-28",
+  "url": "https://www.thegoodguys.com.au/dyson-supersonic-hair-dryer-prussian-blue-113297-01"
  }
 }

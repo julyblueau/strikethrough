@@ -224,6 +224,11 @@
       "name": "Retailer sale and product pages – Boxing Day (checked 27 Dec)",
       "url": "https://www.dyson.com.au/deals/boxing-day",
       "date": "2026-12-27"
+    },
+    "RTL_2812": {
+      "name": "Retailer sale and product pages – Boxing Day (checked 28 Dec)",
+      "url": "https://www.thegoodguys.com.au/deals/boxing-day-dyson",
+      "date": "2026-12-28"
     }
   },
   "house_brands": {
@@ -1215,11 +1220,11 @@
       "Vacuums & Floorcare",
       "The Good Guys",
       1299,
-      747,
+      745,
       "none",
       "",
       "Without the Dok (Dyson sells the V15 + Dok for $795)",
-      "RTL_PAGE",
+      "RTL_2812",
       "https://www.thegoodguys.com.au/dyson-v15-detect-absolute-cordless-vacuum-626408-01"
     ],
     [
@@ -1655,6 +1660,104 @@
       "Olive, Obsidian, Canyon or Fog. Was-price is Kogan's 'Don't Pay' reference price. The 512GB is $1,879",
       "RTL_2712",
       "https://www.kogan.com/au/buy/google-pixel-11-pro-xl-5g-256gb-obsidian-google/"
+    ],
+    [
+      "dyson-v10-konical",
+      "Dyson V10 Konical",
+      "Dyson",
+      "Vacuums & Floorcare",
+      "Dyson AU",
+      799,
+      449,
+      "none",
+      "",
+      "Vinca/Black. The Good Guys has it for $475",
+      "RTL_2812",
+      "https://www.dyson.com.au/v10-konical-vacuum-cleaner-626407-01-vinca-black"
+    ],
+    [
+      "dyson-v10-konical",
+      "Dyson V10 Konical",
+      "Dyson",
+      "Vacuums & Floorcare",
+      "The Good Guys",
+      799,
+      475,
+      "none",
+      "",
+      "Deal ends 3 Jan. Dyson sells it for $449; was-price is Dyson's RRP",
+      "RTL_2812",
+      "https://www.thegoodguys.com.au/dyson-v10-konical-cordless-vacuum-626407-01"
+    ],
+    [
+      "dyson-pencilwash",
+      "Dyson PencilWash (Copper)",
+      "Dyson",
+      "Vacuums & Floorcare",
+      "Dyson AU",
+      549,
+      397,
+      "higher_before",
+      349.0,
+      "Was $349 on Black Friday",
+      "RTL_2812",
+      "https://www.dyson.com.au/pencilwash-wet-floor-cleaner-637245-01"
+    ],
+    [
+      "dyson-pencilwash",
+      "Dyson PencilWash (Copper)",
+      "Dyson",
+      "Vacuums & Floorcare",
+      "The Good Guys",
+      549,
+      397,
+      "none",
+      "",
+      "Deal ends 6 Jan. Same price as Dyson, which had it for $349 on Black Friday; was-price is Dyson's RRP",
+      "RTL_2812",
+      "https://www.thegoodguys.com.au/dyson-pencilwash-hard-floor-cleaner-637245-01"
+    ],
+    [
+      "dyson-r2-nurovi",
+      "Dyson R2 Nurovi Wash+Dry robot",
+      "Dyson",
+      "Vacuums & Floorcare",
+      "The Good Guys",
+      1449,
+      685,
+      "none",
+      "",
+      "Light Grey/Vinca Blue; deal ends 30 Dec. $2 under Dyson's own price ($687); was-price is Dyson's RRP",
+      "RTL_2812",
+      "https://www.thegoodguys.com.au/dyson-r2-nurovi-wash-plusdry-robotic-vacuum-664872-01"
+    ],
+    [
+      "dyson-supersonic",
+      "Dyson Supersonic hair dryer",
+      "Dyson",
+      "Hair & Beauty Tools",
+      "The Good Guys",
+      599,
+      399,
+      "none",
+      "",
+      "Prussian Blue/Rich Copper; deal ends 6 Jan. Dyson has it for $394; was-price is Dyson's RRP",
+      "RTL_2812",
+      "https://www.thegoodguys.com.au/dyson-supersonic-hair-dryer-prussian-blue-113297-01"
+    ],
+    [
+      "airpods-max-2",
+      "Apple AirPods Max 2",
+      "Apple",
+      "Headphones & Audio",
+      "JB Hi-Fi",
+      999,
+      799,
+      "higher_before",
+      789.0,
+      "Orange. Was $789 on Black Friday",
+      "RTL_2812",
+      "https://www.jbhifi.com.au/products/apple-airpods-max-2-orange"
     ]
   ],
   "community": {
