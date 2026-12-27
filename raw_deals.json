@@ -141,9 +141,9 @@
       "date": "2026-11-27"
     },
     "RTL_PAGE": {
-      "name": "Retailer product pages (Strikethrough price tracker, 27 Dec)",
+      "name": "Retailer product pages (Strikethrough price tracker, 28 Dec)",
       "url": "https://strikethrough.com.au/method/",
-      "date": "2026-12-27"
+      "date": "2026-12-28"
     },
     "CROCS_CM": {
       "name": "Crocs AU Cyber Sale (product pages, checked 30 Nov)",
@@ -1224,7 +1224,7 @@
       "none",
       "",
       "Without the Dok (Dyson sells the V15 + Dok for $795)",
-      "RTL_2812",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/dyson-v15-detect-absolute-cordless-vacuum-626408-01"
     ],
     [
@@ -1686,7 +1686,7 @@
       "none",
       "",
       "Deal ends 3 Jan. Dyson sells it for $449; was-price is Dyson's RRP",
-      "RTL_2812",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/dyson-v10-konical-cordless-vacuum-626407-01"
     ],
     [
@@ -1714,7 +1714,7 @@
       "none",
       "",
       "Deal ends 6 Jan. Same price as Dyson, which had it for $349 on Black Friday; was-price is Dyson's RRP",
-      "RTL_2812",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/dyson-pencilwash-hard-floor-cleaner-637245-01"
     ],
     [
@@ -1728,7 +1728,7 @@
       "none",
       "",
       "Light Grey/Vinca Blue; deal ends 30 Dec. $2 under Dyson's own price ($687); was-price is Dyson's RRP",
-      "RTL_2812",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/dyson-r2-nurovi-wash-plusdry-robotic-vacuum-664872-01"
     ],
     [
@@ -1742,7 +1742,7 @@
       "none",
       "",
       "Prussian Blue/Rich Copper; deal ends 6 Jan. Dyson has it for $394; was-price is Dyson's RRP",
-      "RTL_2812",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/dyson-supersonic-hair-dryer-prussian-blue-113297-01"
     ],
     [
@@ -1756,7 +1756,7 @@
       "higher_before",
       789.0,
       "Orange. Was $789 on Black Friday",
-      "RTL_2812",
+      "RTL_PAGE",
       "https://www.jbhifi.com.au/products/apple-airpods-max-2-orange"
     ]
   ],
