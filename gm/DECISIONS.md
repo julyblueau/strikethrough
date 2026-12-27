@@ -1,6 +1,11 @@
 # Decisions for Cameron
 Newest first. Status: OPEN, ANSWERED (with his answer, dated) or DROPPED.
 
+## 2026-12-28 OPEN: Set up Google Search Console (about 10 minutes, your Google account)
+Nothing in the repo shows Search Console was ever set up (no verification tag or file), and the GM can't log in to Google. Our only search data is the handful of Google referrals Cloudflare sees, so we can't tell which searches show us, which pages are indexed, or whether the 27–28 Dec SEO changes are working. Free; no change to the site needed.
+Steps: 1) search.google.com/search-console → Add property → **Domain** → strikethrough.com.au. 2) Google detects Cloudflare: choose "Start verification" and approve the Cloudflare sign-in (it adds one TXT record; nothing else changes). 3) Sitemaps → submit https://strikethrough.com.au/sitemap.xml. 4) Optional, 2 more minutes: Bing Webmaster Tools → "Import from Google Search Console" (Bing feeds ChatGPT and Copilot search, and we already get chatgpt.com referrals). 5) Weekly, or when convenient: Performance → Export (last 28 days, Queries and Pages) and drop the file into gm/ or this chat, so the GM can judge changes by real search data.
+Recommendation: do it this week. If it already exists, reply "GSC exists" and say how the GM can see it.
+
 ## 2026-12-26 OPEN: Beyond affiliates: make "Strikethrough Pro" (B2B) the main money bet
 Cameron (26 Dec): affiliate income stays small until traffic is large; plan other monetisation, martech or otherwise.
 

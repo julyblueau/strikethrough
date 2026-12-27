@@ -1,6 +1,13 @@
 # GM log
 Newest first.
 
+## 2026-12-28 (run 4)
+- Health: Workers Builds and Actions green; deals.json updated 27 Dec 22:41 UTC by the price tracker; Boxing Day research ran this morning. affiliates.json unchanged since 21 Dec.
+- Traffic (Web Analytics, 21–27 Dec): 36 page loads, 31 visits; peak 8 visits on Christmas Day. 27 Dec: 3 loads, all AU, direct, on /price/ pages (JBL PartyBox, Samsung M90H).
+- Did: found 234 of 376 price pages had zero internal links (ended products in categories that still have live deals: only reachable through the sitemap). Added an ended-products section to live category pages and an "More <category> price histories" block (8 neighbours, alphabetical ring) to each ended page. Every price page now has inbound links. Deployed (Workers Builds success, commit 476d770).
+- Prepared: Search Console set-up decision (no sign it exists; GM can't check DNS or Google). Auto mode blocked reading the zone's DNS records to check for a verification record, so Cameron needs to confirm.
+- Next: sitemap lastmod from real content dates; "best time to buy" pages; watch Google landings.
+
 ## 2026-12-27 (run 3)
 - Health: Workers Builds and Actions green; deals.json rebuilt 26 Dec 22:28 UTC by the price tracker; Boxing Day research ran this morning.
 - Traffic (Web Analytics, 21–27 Dec): ~35 page loads, ~20 AU visits; 7 Google referrals, every one to an ended Black Friday /price/ page. First chatgpt.com referral. Still single digits a day.
