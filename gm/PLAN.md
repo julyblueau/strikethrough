@@ -30,6 +30,16 @@ Traffic (standing second priority, Cameron 26 Dec)
 Done: footer affiliate wording sitewide (26 Dec); ended-page retitle for price searches (27 Dec, 296 pages; measure Google landings to these pages week by week).
 Next traffic idea: live price pages' titles ('<name>: $X at <store>') could get the same 'price' wording once the ended-page test shows a result.
 
+## Media contacts (sourced 27 Dec 2026, published addresses only unless marked)
+- TechRadar AU: Nico Arboleda, staff writer, Boxing Day live blog: nico.arboleda@futurenet.com (author page). In the pitch draft.
+- Tom's Guide AU: Lucy Scotting, AU sales coverage: lucy.scotting@futurenet.com (author page). In the pitch draft.
+- Finder: Taylor Blackburn, Head of PR AU: aupr@finder.com (finder.com.au/media). In the pitch draft.
+- CHOICE media team (Katelyn Cameron, Erin Barton): media@choice.com.au (choice.com.au/about-us/media). In the pitch draft.
+- SMH/The Age: Elias Visontay, consumer affairs reporter. No published address. Their 3 Dec Black Friday story used data from Snipe, a rival price tracker.
+- ABC: Michael Atkin (consumer affairs), Jessica Irvine (money). No published address. ABC uses lastname.firstname@abc.net.au (UNVERIFIED pattern). Tips form: abc.net.au/news/contact/tips.
+- news.com.au: Hannah Paine (Checkout editor, role uncertain): hannah.paine1@news.com.au (Muck Rack). Sarah Sharples (finance editor): no published address.
+- Gizmodo AU / Lifehacker AU: closed July 2024.
+
 ## Metrics to watch
 Source: Cloudflare Web Analytics (account 41d81df980ff7cd82e4bf310368062ce, site tag 968f4249cc6d4180a99b0a26b9c0b34b, GraphQL rumPageloadEventsAdaptiveGroups) for people; zone e1d599830d162e213ac14223545339dc httpRequests1dGroups for raw requests. Exclude obvious automated bursts (browser Unknown/ChromeHeadless, US spikes).
 Also worth adding later: outbound clicks (GA4 events or a click-count endpoint) and alert signups.
