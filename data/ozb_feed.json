@@ -1,15 +1,77 @@
 {
- "fetched": "2026-12-27T15:28:09Z",
+ "fetched": "2026-12-27T20:48:44Z",
  "source": "OzBargain deals RSS",
  "items": [
+  {
+   "node": "990815",
+   "title": "Husqvarna Summer Offers: LC 219P Mower $649, 445S Chainsaw $844, TS 114 Ride-On $4,264 + Delivery @ Hampton Mower Centre",
+   "link": "https://www.ozbargain.com.au/node/990815",
+   "url": "https://hamptonmowercentre.com.au/specials/",
+   "votes": 0,
+   "votes_neg": 0,
+   "comments": 0,
+   "expiry": "2027-03-01T00:00:00+11:00",
+   "categories": [
+    "Home & Garden"
+   ],
+   "posted": "2026-12-27T19:47:41Z"
+  },
+  {
+   "node": "990814",
+   "title": "1 Free Value Pizza @ Domino's",
+   "link": "https://www.ozbargain.com.au/node/990814",
+   "url": "https://files.ozbargain.com.au/upload/617884/133966/screenshot_20261228_054134_outlook.jpg",
+   "votes": 2,
+   "votes_neg": 0,
+   "comments": 0,
+   "expiry": "",
+   "categories": [
+    "Dining & Takeaway",
+    "Pizza"
+   ],
+   "posted": "2026-12-27T18:47:09Z"
+  },
+  {
+   "node": "990813",
+   "title": "Sony BRAVIA Theatre Sub 7 100W Wireless Subwoofer (SA-SW7) $99 + Delivery ($0 C&C, Stock Varies) @ Harvey Norman",
+   "link": "https://www.ozbargain.com.au/node/990813",
+   "url": "https://www.harveynorman.com.au/sony-bravia-100w-theatre-sub-7-additional-wireless-subwoofer.html",
+   "votes": 2,
+   "votes_neg": 0,
+   "comments": 0,
+   "expiry": "2026-12-29T00:00:00+11:00",
+   "categories": [
+    "Electrical & Electronics",
+    "Sony",
+    "Sony Bravia Theatre Sub 7",
+    "Subwoofer"
+   ],
+   "posted": "2026-12-27T18:38:57Z"
+  },
+  {
+   "node": "990812",
+   "title": "InWin 1300W Power Supply $219 posted ($188.35 after CB), DeepCool AK620 CPU Dual Cooler $100.14 posted ($86.15 after CB) @ Mwave",
+   "link": "https://www.ozbargain.com.au/node/990812",
+   "url": "https://www.mwave.com.au/products/in-win-pii-p130ii-1300w-80-platinum-pcie-50-atx-30-fully-modular-power-supply-ac71286",
+   "votes": 3,
+   "votes_neg": 0,
+   "comments": 1,
+   "expiry": "2027-01-01T00:00:00+11:00",
+   "categories": [
+    "Computing",
+    "Computer Component",
+    "Power Supply Unit"
+   ],
+   "posted": "2026-12-27T18:21:58Z"
+  },
   {
    "node": "990810",
    "title": "[PC, Epic] Free - Monument Valley 3 @ Epic Games",
    "link": "https://www.ozbargain.com.au/node/990810",
    "url": "https://store.epicgames.com/en-US/free-games",
-   "votes": 2,
+   "votes": 68,
    "votes_neg": 0,
-   "comments": 0,
+   "comments": 2,
    "expiry": "2026-12-29T03:00:00+11:00",
    "categories": [
     "Gaming",
@@ -22,12 +84,12 @@
   },
   {
    "node": "990808",
-   "title": "TP-Link DS108GE Omada 8-Port Gigabit Easy Smart Switch - $28 + Postage, Free Pickup or Free Delivery with $99+",
+   "title": "TP-Link DS108GE Omada 8-Port Gigabit Easy Smart Switch $28 + Postage, Free Pickup or Free Delivery with $99+ @ Mwave",
    "link": "https://www.ozbargain.com.au/node/990808",
    "url": "https://www.mwave.com.au/products/tplink-ds108ge-omada-8port-gigabit-easy-smart-switch-ac74250?currency=AUD&gad_campaignid=23844003814&gad_source=1&gbraid=0AAAABBfD37AhDSpRCPniGBgHu0Z-1LtxN&variant=48001897070723",
-   "votes": 1,
+   "votes": 3,
    "votes_neg": 0,
-   "comments": 0,
+   "comments": 1,
    "expiry": "",
    "categories": [
     "Computing"
@@ -41,7 +103,7 @@
    "url": "https://www.bluelightcard.com.au/company?cid=4077a130b0b126badc1da442ccb68cf7&oid=184aa129-c948-4e01-970b-8005f62b30fd",
    "votes": 2,
    "votes_neg": 0,
-   "comments": 0,
+   "comments": 1,
    "expiry": "2027-01-08T00:00:00+11:00",
    "categories": [
     "Electrical & Electronics",
@@ -57,9 +119,9 @@
    "title": "[SUBS, Prime] Primetime (2026) - Movie Streaming @ Prime Video",
    "link": "https://www.ozbargain.com.au/node/990804",
    "url": "https://www.primevideo.com/detail/0T48OOHMS78OQ3WRQBVZSNIARX",
-   "votes": 6,
+   "votes": 9,
    "votes_neg": 0,
-   "comments": 0,
+   "comments": 1,
    "expiry": "",
    "categories": [
     "Entertainment",
@@ -71,17 +133,19 @@
   },
   {
    "node": "990803",
-   "title": "Dreame L40 Ultra AE Robot Vacuum and Mop Combo $699.00 (down from $2,199.00) Delivered @ Amazon AU",
+   "title": "Dreame L40 Ultra AE Robot Vacuum and Mop Combo $699 (RRP $2,199) Delivered @ Amazon AU",
    "link": "https://www.ozbargain.com.au/node/990803",
    "url": "https://www.amazon.com.au/dp/B0FMRKP1YW?smid=A1RIEGS2NK8C3X",
-   "votes": 6,
+   "votes": 7,
    "votes_neg": 0,
    "comments": 1,
    "expiry": "2026-12-31T00:00:00+11:00",
    "categories": [
     "Electrical & Electronics",
     "Boxing Day",
-    "Dreame L40 Ultra AE Robot Vacuum and Mop Combo"
+    "Dreame",
+    "Dreame L40 Ultra AE",
+    "Robotic Mop"
    ],
    "posted": "2026-12-27T13:28:46Z"
   },
@@ -90,9 +154,9 @@
    "title": "8% off Ultimate Her, Students, Baby & Mum, Shopping, Active & Wellness, Eats, Beauty & Spa eGift Cards @ Amazon AU",
    "link": "https://www.ozbargain.com.au/node/990801",
    "url": "https://www.amazon.com.au/b/26310917051",
-   "votes": 20,
-   "votes_neg": 0,
-   "comments": 1,
+   "votes": 26,
+   "votes_neg": 1,
+   "comments": 2,
    "expiry": "2026-12-31T23:59:00+11:00",
    "categories": [
     "Other",
@@ -108,9 +172,9 @@
    "title": "Up to $200 Digital Visa Gift Cards ($125 Electricity, $75 Gas) for Eligible New AGL Customers @ Finder",
    "link": "https://www.ozbargain.com.au/node/990800",
    "url": "https://www.finder.com.au/finder-rewards/agl-energy-rewards",
-   "votes": 4,
+   "votes": 8,
    "votes_neg": 0,
-   "comments": 0,
+   "comments": 1,
    "expiry": "2027-02-01T00:00:00+11:00",
    "categories": [
     "Other",
@@ -122,7 +186,7 @@
   },
   {
    "node": "990799",
-   "title": "[QLD GOLD COAST] Gong Cha Robina - All Tumbler & Keychain 50% off",
+   "title": "[QLD] 50% off All Tumblers & Keychains @ Gong Cha (Robina)",
    "link": "https://www.ozbargain.com.au/node/990799",
    "url": "https://files.ozbargain.com.au/upload/640906/133965/screenshot_2026-12-27_at_10.28.23_pm.png",
    "votes": 2,
@@ -140,9 +204,9 @@
    "title": "[PS5] Marvel’s Guardians of the Galaxy $15 + Delivery ($0 C&C/ in-Store/ OnePass/ $60 Order) @ Target",
    "link": "https://www.ozbargain.com.au/node/990798",
    "url": "https://www.target.com.au/p/marvel-s-guardians-of-the-galaxy-playstation-5/70072204?ds_e=GOOGLE&ds_eid=4269141946&gad_campaignid=19856014009&gad_source=1",
-   "votes": 11,
+   "votes": 16,
    "votes_neg": 0,
-   "comments": 2,
+   "comments": 3,
    "expiry": "",
    "categories": [
     "Gaming",
@@ -165,19 +229,19 @@
     "Electrical & Electronics",
     "Boxing Day",
     "Tineco",
-    "Tineco iFLOOR U7 FlashDry",
+    "Tineco Ifloor U7 FlashDry",
     "Vacuum Cleaner"
    ],
    "posted": "2026-12-27T12:14:05Z"
   },
   {
    "node": "990796",
-   "title": "Breville The Barista Express 876 $601.20, Breville The Barista Pro 878 $679.50, Westinghouse C2.7kw H3.25kw R/C $601 @TheGoodGuy",
+   "title": "Breville The Barista Express 876 $601.20, The Barista Pro 878 $679.50, Westinghouse C2.7kw H3.25kw R/C $601 @ The Good Guys",
    "link": "https://www.ozbargain.com.au/node/990796",
    "url": "https://www.thegoodguys.com.au/breville-the-barista-pro-espresso-machine-black-truffle-bes878btr4jan1",
-   "votes": 27,
+   "votes": 33,
    "votes_neg": 0,
-   "comments": 12,
+   "comments": 14,
    "expiry": "2026-12-29T00:00:00+11:00",
    "categories": [
     "Electrical & Electronics",
@@ -193,7 +257,7 @@
    "title": "Logitech Casa Pop Up Desk with Laptop Stand, Wireless BT Keyboard & Touchpad $105.95 Delivered @ Harvey Norman",
    "link": "https://www.ozbargain.com.au/node/990795",
    "url": "https://www.harveynorman.com.au/logitech-casa-pop-up-desk-nordic-calm.html",
-   "votes": 5,
+   "votes": 6,
    "votes_neg": 0,
    "comments": 0,
    "expiry": "",
@@ -207,7 +271,7 @@
    "title": "Hisense 8kg Heat Pump Dryer HDFS80HS $655.20 Delivered (Selected Areas) @ Retravision",
    "link": "https://www.ozbargain.com.au/node/990794",
    "url": "https://www.retravision.com.au/hisense-8kg-heat-pump-dryer-hdfs80hs",
-   "votes": 3,
+   "votes": 4,
    "votes_neg": 0,
    "comments": 3,
    "expiry": "2026-12-30T00:00:00+11:00",
@@ -227,7 +291,7 @@
    "url": "https://www.costco.com.au/Health-Beauty/Nutrition-Weight-Management/Protein-Powder/Musashi-Bulk-Protein-Powder-23kg-Chocolate/p/55835-CLT",
    "votes": 10,
    "votes_neg": 0,
-   "comments": 14,
+   "comments": 16,
    "expiry": "2027-01-18T00:00:00+11:00",
    "categories": [
     "Groceries",
@@ -262,7 +326,7 @@
    "url": "https://www.landrover.com.au/offers-and-finance/discovery-offer.html",
    "votes": 9,
    "votes_neg": 0,
-   "comments": 33,
+   "comments": 36,
    "expiry": "2027-02-01T00:00:00+11:00",
    "categories": [
     "Automotive",
@@ -275,7 +339,7 @@
   },
   {
    "node": "990784",
-   "title": "[NSW] Dangerous Goods XXL Music Festival Tickets $230 (Was $289, Save $59) @ Megatix (Sydney)",
+   "title": "[NSW] Dangerous Goods XXL Music Festival Tickets $230 (Was $280) @ Megatix (Sydney)",
    "link": "https://www.ozbargain.com.au/node/990784",
    "url": "https://megatix.com.au/events/dangerous-goods-xxl-festival-sydney-JAN2027?discount=DGSRV3JT",
    "votes": 1,
@@ -309,9 +373,9 @@
    "title": "Castrol Edge 5W-30 A3/B4 Full Synthetic Engine Oil 5L $39.99 (Member Price) + Delivery ($0 C&C/in-Store) @ Autobarn",
    "link": "https://www.ozbargain.com.au/node/990781",
    "url": "https://autobarn.com.au/ab/Autobarn-Category/Shop-our-Full-Range-by-Brand-at-Autobarn/Castrol/Castrol-Edge-5W-30-A3-B4-Full-Synthetic-Engine-Oil-5L/p/OA01645",
-   "votes": 53,
+   "votes": 56,
    "votes_neg": 0,
-   "comments": 27,
+   "comments": 28,
    "expiry": "2027-01-13T00:00:00+11:00",
    "categories": [
     "Automotive",
@@ -344,14 +408,15 @@
    "title": "Australian Grown Cherries (Various Varieties) $7.50 Per kg @ Woolworths",
    "link": "https://www.ozbargain.com.au/node/990779",
    "url": "https://imgur.com/a/ILBF8xd",
-   "votes": 128,
+   "votes": 143,
    "votes_neg": 0,
    "comments": 27,
    "expiry": "",
    "categories": [
     "Groceries",
     "Cherries",
-    "Fruit"
+    "Fruit",
+    "Instagrampost"
    ],
    "posted": "2026-12-27T08:49:28Z"
   },
@@ -360,9 +425,9 @@
    "title": "EKO 75'' 4K UHD Android TV K750UATW $389 (In-Store) @ BIG W",
    "link": "https://www.ozbargain.com.au/node/990778",
    "url": "https://www.bigw.com.au/product/eko-75-4k-uhd-android-tv-k750uatw/p/6044464",
-   "votes": 85,
+   "votes": 94,
    "votes_neg": 0,
-   "comments": 46,
+   "comments": 49,
    "expiry": "",
    "categories": [
     "Electrical & Electronics",
@@ -375,9 +440,9 @@
    "title": "TAG Heuer Carrera Chronograph Tourbillon Extreme Sport 44mm $31,999 Delivered (Free C&C) @ Gregory Jewellers",
    "link": "https://www.ozbargain.com.au/node/990776",
    "url": "https://www.gregoryjewellers.com.au/product/tag-heuer-carrera-chronograph-tourbillon-extreme-sport-44mm-cbu5080-ft6272/",
-   "votes": 77,
+   "votes": 85,
    "votes_neg": 0,
-   "comments": 81,
+   "comments": 86,
    "expiry": "",
    "categories": [
     "Fashion & Apparel",
@@ -392,9 +457,9 @@
    "title": "Montblanc Explorer Eau De Parfum for Men (100ml), Original $59.99 (RRP $152) Delivered @ Amazon AU (Excl. TAS, NT)",
    "link": "https://www.ozbargain.com.au/node/990775",
    "url": "https://www.amazon.com.au/dp/B07K1BW1XY?smid=ANEGB3WVEVKZB",
-   "votes": 49,
+   "votes": 53,
    "votes_neg": 0,
-   "comments": 16,
+   "comments": 17,
    "expiry": "",
    "categories": [
     "Health & Beauty",
@@ -410,7 +475,7 @@
    "title": "NutriBullet 1000W Mega Pack Blender (N10-1107AK, 10-Piece Set) $77 + Delivery ($0 C&C/In-Store) @ JB Hi-Fi",
    "link": "https://www.ozbargain.com.au/node/990774",
    "url": "https://www.jbhifi.com.au/products/nutribullet-1000w-mega-pack-blender",
-   "votes": 8,
+   "votes": 10,
    "votes_neg": 0,
    "comments": 1,
    "expiry": "",
@@ -427,9 +492,9 @@
    "title": "Gorilla 3 Step Household Compact Ladder $88.50, 4 Step $105.50 Delivered @ Amazon AU",
    "link": "https://www.ozbargain.com.au/node/990773",
    "url": "https://www.amazon.com.au/dp/B0BHJ5TD4F",
-   "votes": 44,
+   "votes": 48,
    "votes_neg": 0,
-   "comments": 12,
+   "comments": 13,
    "expiry": "",
    "categories": [
     "Home & Garden",
@@ -516,9 +581,9 @@
    "title": "Westinghouse 10kg Front Load Washer $531 (via Price-Check Button & Code) + Delivery @ The Good Guys",
    "link": "https://www.ozbargain.com.au/node/990765",
    "url": "https://www.thegoodguys.com.au/westinghouse-10kg-front-load-washer-wwf1044m7sas",
-   "votes": 106,
+   "votes": 117,
    "votes_neg": 0,
-   "comments": 29,
+   "comments": 31,
    "expiry": "2027-01-07T00:00:00+11:00",
    "categories": [
     "Electrical & Electronics",
@@ -581,9 +646,9 @@
    "title": "Portal: Companion Collection (Portal 1 & 2) $6.99 @ Nintendo eShop",
    "link": "https://www.ozbargain.com.au/node/990759",
    "url": "https://ec.nintendo.com/AU/en/bundles/70070000013727",
-   "votes": 42,
+   "votes": 46,
    "votes_neg": 0,
-   "comments": 7,
+   "comments": 8,
    "expiry": "",
    "categories": [
     "Gaming",
@@ -713,9 +778,9 @@
    "title": "[Switch] Blasphemous $3.75 @ Nintendo eShop",
    "link": "https://www.ozbargain.com.au/node/990749",
    "url": "https://ec.nintendo.com/AU/en/titles/70010000007281",
-   "votes": 15,
+   "votes": 32,
    "votes_neg": 0,
-   "comments": 2,
+   "comments": 6,
    "expiry": "2027-01-24T00:00:00+11:00",
    "categories": [
     "Gaming",
@@ -749,7 +814,7 @@
    "title": "Constantine (2005) - Free to Stream with Ads @ YouTube Movies & TV Channel",
    "link": "https://www.ozbargain.com.au/node/990746",
    "url": "https://www.youtube.com/watch?v=fOwiR1VygvM",
-   "votes": 61,
+   "votes": 64,
    "votes_neg": 0,
    "comments": 21,
    "expiry": "",
@@ -877,7 +942,7 @@
    "title": "[PC, Steam] Wingspan $2.99 @ Steam",
    "link": "https://www.ozbargain.com.au/node/990736",
    "url": "https://store.steampowered.com/app/1054490/Wingspan/",
-   "votes": 40,
+   "votes": 41,
    "votes_neg": 0,
    "comments": 8,
    "expiry": "2027-01-06T00:00:00+11:00",
@@ -980,7 +1045,7 @@
    "url": "https://www.coles.com.au/catalogues/",
    "votes": 34,
    "votes_neg": 0,
-   "comments": 7,
+   "comments": 8,
    "expiry": "2027-01-06T00:00:00+11:00",
    "categories": [
     "Other",
@@ -996,7 +1061,7 @@
    "title": "Philips 3000 Series Dual Basket 9L Airfryer $118.80 Delivered @ Amazon AU",
    "link": "https://www.ozbargain.com.au/node/990724",
    "url": "https://www.amazon.com.au/dp/B0D2XXZJKD?smid=ANEGB3WVEVKZB",
-   "votes": 55,
+   "votes": 56,
    "votes_neg": 0,
    "comments": 20,
    "expiry": "",
@@ -1093,7 +1158,7 @@
    "title": "[Android, iOS] Free: Dungeon Landlord: Roguelike (Was $5.99) @ Google Play & Apple App Store",
    "link": "https://www.ozbargain.com.au/node/990714",
    "url": "https://kheob.github.io/dungeon-landlord/",
-   "votes": 105,
+   "votes": 109,
    "votes_neg": 0,
    "comments": 58,
    "expiry": "",
@@ -5049,77 +5114,6 @@
     "Lip Balm"
    ],
    "posted": "2026-12-24T05:50:41Z"
-  },
-  {
-   "node": "990296",
-   "title": "Energizer Ultimate Lithium CR2032 4-Pack $8.99 ($8.09 Subscribe & Save) + Delivery ($0 with Prime / $59 Spend) @ Amazon AU",
-   "link": "https://www.ozbargain.com.au/node/990296",
-   "url": "https://www.amazon.com.au/dp/B07LGGQ3T9?smid=ANEGB3WVEVKZB",
-   "votes": 76,
-   "votes_neg": 0,
-   "comments": 16,
-   "expiry": "2026-12-31T00:00:00+11:00",
-   "categories": [
-    "Electrical & Electronics",
-    "Battery",
-    "Boxing Day",
-    "Coin Battery",
-    "CR2032"
-   ],
-   "posted": "2026-12-24T05:43:27Z"
-  },
-  {
-   "node": "990284",
-   "title": "Quilton 2-Ply Hypo-Allergenic Facial Tissue 12 Packs $19.99 ($17.99 S&S) + Delivery ($0 with Prime / $59 Spend) @ Amazon AU",
-   "link": "https://www.ozbargain.com.au/node/990284",
-   "url": "https://www.amazon.com.au/dp/B0936YC3MN?smid=ANEGB3WVEVKZB",
-   "votes": 49,
-   "votes_neg": 0,
-   "comments": 4,
-   "expiry": "",
-   "categories": [
-    "Home & Garden",
-    "Quilton",
-    "Quilton Hypo-Allergenic 2-Ply Facial Tissues",
-    "Tissues"
-   ],
-   "posted": "2026-12-24T04:43:22Z"
-  },
-  {
-   "node": "990280",
-   "title": "[VIC] Free Public Transport on Christmas Day & New Year's Eve (Trains, Trams, Buses & V/Line) @ Transport Victoria",
-   "link": "https://www.ozbargain.com.au/node/990280",
-   "url": "https://transport.vic.gov.au/news-and-resources/news/annual-fare-change",
-   "votes": 33,
-   "votes_neg": 0,
-   "comments": 74,
-   "expiry": "2027-01-01T06:00:00+11:00",
-   "categories": [
-    "Travel",
-    "Christmas",
-    "New Years Eve",
-    "Public Transport",
-    "Victoria"
-   ],
-   "posted": "2026-12-24T04:27:07Z"
-  },
-  {
-   "node": "990276",
-   "title": "[Pre Order] Samsung 65\" The Frame (2025) TV QA65LS03FAWXXY + 24\" Odyssey G30H Monitor $854.05 + $49 Delivery @ Samsung EPP Store",
-   "link": "https://www.ozbargain.com.au/node/990276",
-   "url": "https://www.samsung.com/au/multistore/samsung_education_au/pd.QA65LS03FAWXXY/",
-   "votes": 80,
-   "votes_neg": 0,
-   "comments": 71,
-   "expiry": "2026-12-31T00:00:00+11:00",
-   "categories": [
-    "Electrical & Electronics",
-    "24inch",
-    "65inch",
-    "Computer Peripheral",
-    "Gaming Monitor"
-   ],
-   "posted": "2026-12-24T04:04:55Z"
   }
  ]
 }
