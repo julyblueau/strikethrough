@@ -12,6 +12,7 @@ import pathlib
 import re
 import sys
 import time
+import urllib.error
 import urllib.request
 
 HERE = pathlib.Path(__file__).resolve().parent.parent
@@ -54,14 +55,23 @@ def main():
     if not wait_for_key():
         sys.exit(f"key file not live at {KEY_URL}")
     body = json.dumps({"host": HOST, "key": KEY, "keyLocation": KEY_URL, "urlList": urls}).encode()
-    req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body, method="POST",
-                                 headers={"Content-Type": "application/json; charset=utf-8", "User-Agent": UA})
-    try:
-        with urllib.request.urlopen(req, timeout=30) as r:
-            print("IndexNow:", r.status)
-    except urllib.error.HTTPError as ex:
-        print("IndexNow error:", ex.code, ex.read()[:300])
-        if ex.code not in (429,):
+    # A new key can be refused with 403 SiteVerificationNotCompleted for a few minutes while the
+    # search engine fetches the key file, so retry a few times before giving up.
+    for attempt in range(6):
+        req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body, method="POST",
+                                     headers={"Content-Type": "application/json; charset=utf-8", "User-Agent": UA})
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                print("IndexNow:", r.status)
+                return
+        except urllib.error.HTTPError as ex:
+            msg = ex.read()[:300]
+            print("IndexNow error:", ex.code, msg)
+            if ex.code == 429:
+                return
+            if ex.code == 403 and b"SiteVerificationNotCompleted" in msg and attempt < 5:
+                time.sleep(120)
+                continue
             sys.exit(1)
 
 
