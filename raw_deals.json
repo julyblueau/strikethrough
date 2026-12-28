@@ -141,9 +141,9 @@
       "date": "2026-11-27"
     },
     "RTL_PAGE": {
-      "name": "Retailer product pages (Strikethrough price tracker, 28 Dec)",
+      "name": "Retailer product pages (Strikethrough price tracker, 29 Dec)",
       "url": "https://strikethrough.com.au/method/",
-      "date": "2026-12-28"
+      "date": "2026-12-29"
     },
     "CROCS_CM": {
       "name": "Crocs AU Cyber Sale (product pages, checked 30 Nov)",
@@ -528,10 +528,10 @@
       "TVs & Home Theatre",
       "JB Hi-Fi",
       4995,
-      2445.0,
+      2444.0,
       "none",
       "",
-      "$50 cheaper than on Black Friday ($2,495). The Good Guys had it for $2,378 on Black Friday",
+      "$51 cheaper than on Black Friday ($2,495). The Good Guys had it for $2,378 on Black Friday",
       "RTL_PAGE"
     ],
     [
@@ -558,19 +558,6 @@
       "higher_before",
       2888.0,
       "Was $2,888 on Black Friday",
-      "RTL_PAGE"
-    ],
-    [
-      "nespresso-vertuo-next-bundle",
-      "Breville Nespresso Vertuo Next bundle",
-      "Nespresso",
-      "Coffee Machines",
-      "JB Hi-Fi",
-      389,
-      148,
-      "none",
-      "",
-      "Matte Black",
       "RTL_PAGE"
     ],
     [
@@ -638,20 +625,6 @@
       "75Q6SAU; deal ends 6 Jan. $57 cheaper than on Black Friday ($945). The Good Guys' ticket price is now $945 (it was $1,295 over Black Friday)",
       "RTL_PAGE",
       "https://www.thegoodguys.com.au/hisense-75-inches-q6sau-4k-hi-qled-smart-tv-2026-75q6sau"
-    ],
-    [
-      "nutribullet-8l-air-fryer",
-      "NutriBullet 8L air fryer (NBA07350)",
-      "NutriBullet",
-      "Kitchen Appliances",
-      "JB Hi-Fi",
-      199,
-      97,
-      "none",
-      "",
-      "",
-      "RTL_PAGE",
-      "https://www.jbhifi.com.au/products/nutribullet-nba07350-8l-air-fryer"
     ],
     [
       "breville-barista-express-impress",
@@ -1758,6 +1731,62 @@
       "Orange. Was $789 on Black Friday",
       "RTL_PAGE",
       "https://www.jbhifi.com.au/products/apple-airpods-max-2-orange"
+    ],
+    [
+      "bose-qc-ultra-2",
+      "Bose QuietComfort Ultra headphones (2nd gen)",
+      "Bose",
+      "Headphones & Audio",
+      "JB Hi-Fi",
+      549,
+      499,
+      "none",
+      "",
+      "Black. Same price Amazon AU charged on Black Friday; JB Hi-Fi's was-price is below Bose's $699.95 RRP",
+      "RTL_PAGE",
+      "https://www.jbhifi.com.au/products/bose-quietcomfort-ultra-noise-cancelling-headphones-gen-2-black"
+    ],
+    [
+      "fire-tv-stick-4k-max",
+      "Amazon Fire TV Stick 4K Max",
+      "Amazon",
+      "TVs & Home Theatre",
+      "JB Hi-Fi",
+      149,
+      59,
+      "none",
+      "",
+      "Same price as Black Friday",
+      "RTL_PAGE",
+      "https://www.jbhifi.com.au/products/amazon-fire-tv-stick-4k-max-2024"
+    ],
+    [
+      "airpods-pro-3",
+      "Apple AirPods Pro 3",
+      "Apple",
+      "Headphones & Audio",
+      "Big W",
+      429,
+      319,
+      "higher_before",
+      299.0,
+      "Was $299 on Black Friday. The Good Guys has it for $319",
+      "RTL_PAGE",
+      "https://www.bigw.com.au/product/apple-airpods-pro-3/p/245254"
+    ],
+    [
+      "galaxy-tab-a11-plus",
+      "Samsung Galaxy Tab A11+ (128GB)",
+      "Samsung",
+      "Tablets & eReaders",
+      "Big W",
+      479,
+      349,
+      "higher_before",
+      299.0,
+      "Grey, Wi-Fi. Was $299 on Black Friday",
+      "RTL_PAGE",
+      "https://www.bigw.com.au/product/samsung-galaxy-tab-a11-wifi-128gb-grey/p/6057725"
     ]
   ],
   "community": {
