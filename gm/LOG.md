@@ -1,6 +1,14 @@
 # GM log
 Newest first.
 
+## 2026-12-29 (run 5)
+- Health: Workers Builds and Actions green; deals.json updated this morning by the Boxing Day research run. The price tracker's 28 Dec scheduled run (18:41 UTC) hadn't started by 23:20 UTC: GitHub schedule delay, not a failure; check tomorrow. affiliates.json unchanged since 22 Dec.
+- Traffic (Web Analytics): 21–27 Dec 36 page loads, 31 visits. 28 Dec: no human visits (1 headless US load). Week-on-week trend flat at single digits a day.
+- Did: sitemap lastmod now reflects real content dates instead of the build date on every URL, and added IndexNow (scripts/indexnow.py, .github/workflows/indexnow.yml, key file at the root): after each successful price tracker run it submits the pages dated with the newest lastmod; changing the script submits all 398 URLs. First submission got 403 SiteVerificationNotCompleted (new key); added retries, and the second run submitted all 398 URLs: IndexNow 200.
+- Why: Google indexing waits on Search Console (Cameron); Bing is reachable without a sign-up and feeds ChatGPT search/Copilot, which already sent a visit.
+- Waiting on Cameron: affiliate applications (since 25 Dec), Pro (26 Dec), Search Console (28 Dec).
+- Next: confirm the post-tracker IndexNow run succeeds; live price page titles with 'price' wording; watch Bing/ChatGPT referrals.
+
 ## 2026-12-28 (run 4)
 - Health: Workers Builds and Actions green; deals.json updated 27 Dec 22:41 UTC by the price tracker; Boxing Day research ran this morning. affiliates.json unchanged since 21 Dec.
 - Traffic (Web Analytics, 21–27 Dec): 36 page loads, 31 visits; peak 8 visits on Christmas Day. 27 Dec: 3 loads, all AU, direct, on /price/ pages (JBL PartyBox, Samsung M90H).

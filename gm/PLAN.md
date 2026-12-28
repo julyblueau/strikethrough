@@ -3,7 +3,9 @@
 ## Goal
 Revenue for Cameron. Revenue = visitors × share who click out to a retailer × share of those clicks on a paid affiliate link × commission. Today the last factor is ~0.
 
-## Where things stand (28 Dec 2026, GM run 4)
+## Where things stand (29 Dec 2026, GM run 5)
+- 29 Dec: sitemap lastmod is now each page's real content date (88 live pages dated by last price check; 305 ended pages 28 Dec; fixed pages their own dates), instead of the build date on all 398. New read-only IndexNow workflow pings Bing/Yandex with changed pages after each price tracker run (Bing feeds ChatGPT search and Copilot; we already get chatgpt.com referrals). No sign-up needed: a key file proves ownership. Google still needs Search Console (decision open).
+- Price tracker's 28 Dec scheduled run hadn't started by 23:20 UTC (GitHub schedule delay); data still current from the Boxing Day research run.
 - 28 Dec: internal links fixed. 234 of 376 /price/ pages (ended Black Friday ones, where Google landings arrive) had no internal links. Live category pages now list their ended products; each ended page links to 8 more in its category. 0 orphan pages now. Search Console status unknown: decision opened.
 - 27 Dec: 296 ended-deal price pages retitled for searches: title '<product> Price Australia: Lowest Tracked $X' (shorter fallbacks), H1 '<product> price history', description/FAQ lead with the lowest tracked price. Judge from Google landings over the next 2–4 weeks.
 - Affiliate applications and the Pro decision are still waiting on Cameron (affiliates.json unchanged since 20 Dec).
@@ -24,11 +26,11 @@ Monetisation (main focus)
 3. Return visitors: price alerts on /price/ pages (ended pages have no alert path yet).
 
 Traffic (standing second priority, Cameron 26 Dec)
-4. SEO: Search Console (decision open 28 Dec, needs Cameron). Sitemap covers every page (checked 28 Dec) but every lastmod is the build date; make lastmod reflect real content changes (small, next). Then "best time to buy <category>" pages from our season data.
+4. SEO: Search Console (decision open 28 Dec, needs Cameron). Sitemap dates + IndexNow done 29 Dec: check Bing referrals and chatgpt.com/copilot referrals weekly. Next: live price pages' titles with 'price' wording; "best time to buy <category>" pages once the 4 Jan Boxing Day report gives a second season of data.
 5. PR: finalise the Boxing Day vs Black Friday media pitch (reminder 27 Dec) and build an outlet/journalist list for Cameron to send to; the 4 Jan research run offers the "Boxing Day vs Black Friday" report page, which is the hook.
 6. Housekeeping: revert Boxing Day copy from 7 Jan (REFRESH.md).
 
-Done: footer affiliate wording sitewide (26 Dec); ended-page retitle for price searches (27 Dec, 296 pages); internal links to every ended price page (28 Dec). Measure Google landings to /price/ pages week by week.
+Done: footer affiliate wording sitewide (26 Dec); real sitemap dates + IndexNow (29 Dec); ended-page retitle for price searches (27 Dec, 296 pages); internal links to every ended price page (28 Dec). Measure Google landings to /price/ pages week by week.
 Next traffic idea: live price pages' titles ('<name>: $X at <store>') could get the same 'price' wording once the ended-page test shows a result.
 
 ## Media contacts (sourced 27 Dec 2026, published addresses only unless marked)
@@ -52,3 +54,4 @@ Also worth adding later: outbound clicks (GA4 events or a click-count endpoint) 
 | 7 Dec–13 Dec | ~10 | ~150 | — | 130 automated US loads on 7 Dec |
 | 14 Dec–20 Dec | ~10 | ~10 | — | |
 | 21 Dec–27 Dec | 31 (all, unsampled read 28 Dec) | 36 | 7 (5 AU) | Google landings all on ended-deal /price/ pages (Philips air fryer ×2, Moto Edge ×2, Samsung M90H, Nutribullet, Tineco). Also 1 chatgpt.com, 1 LinkedIn. Boxing Day copy 25 Dec; retailer links on ended pages 26 Dec; ended pages retitled 27 Dec |
+| 28 Dec–3 Jan | 0 so far (28 Dec) | 1 (headless bot) | 0 | Read 29 Dec 10am AEDT. Sitemap dates + IndexNow 29 Dec |
