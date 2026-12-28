@@ -1,0 +1,37 @@
+name: IndexNow
+# Pings Bing/Yandex (IndexNow) with pages that changed. Added by the GM, 29 Dec 2026.
+# Runs after the daily price tracker (pages changed that morning), on demand, and once with every
+# URL when this workflow or its script changes. Read-only: it commits nothing.
+on:
+  workflow_run:
+    workflows: ["Price tracker"]
+    types: [completed]
+  push:
+    branches: [main]
+    paths: [".github/workflows/indexnow.yml", "scripts/indexnow.py"]
+  workflow_dispatch:
+    inputs:
+      all:
+        description: "Submit every URL in the sitemap"
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency: indexnow
+jobs:
+  ping:
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Submit changed pages
+        run: |
+          if [ "${{ github.event_name }}" = "push" ] || [ "${{ github.event.inputs.all }}" = "true" ]; then
+            python3 scripts/indexnow.py --all
+          else
+            sleep 90  # let Workers Builds deploy the tracker's push first
+            python3 scripts/indexnow.py
+          fi

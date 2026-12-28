@@ -123,6 +123,13 @@ latest = max(r["seen"] for r in rows)
 latest_h = __import__("datetime").date.fromisoformat(latest).strftime("%-d %B %Y")
 any_aff = False
 urls = [SITE + "/"]
+# Per-URL sitemap lastmod (GM, 29 Dec 2026): the date the page's content last changed, not the build date,
+# so crawlers (and IndexNow, see scripts/indexnow.py) can tell which pages are new. Bump TEMPLATE_DATE
+# when a page template's wording or layout changes.
+TEMPLATE_DATE = "2026-12-28"  # ended pages retitled 27 Dec, linked 28 Dec
+STATIC_DATE = {"method": "2026-12-22", "privacy": "2026-12-22", "terms": "2026-12-22", "contact": "2026-12-22"}
+REPORT_DATE = "2026-12-26"
+lastmod = {SITE + "/": latest}
 for cat in cats:
     slug = slugify(cat)
     items = sorted([r for r in rows if r["category"] == cat], key=lambda r: -r["score"])
@@ -216,6 +223,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     out.mkdir(parents=True, exist_ok=True)
     (out / "index.html").write_text(page)
     urls.append(f"{SITE}/deals/{slug}/")
+    lastmod[urls[-1]] = max(TEMPLATE_DATE, max(r["seen"] for r in items))
 
 
 # ---- one page per product: /price/<product_key>/ ----
@@ -347,6 +355,7 @@ for key, rs in by_key.items():
     (d / "index.html").write_text(page)
     made.add(key)
     urls.append(f"{SITE}/price/{key}/")
+    lastmod[urls[-1]] = max(TEMPLATE_DATE, max(r["seen"] for r in by_key[key]))
 
 
 # ---- ended deals: keep their pages (and indexed URLs) alive as a season price record ----
@@ -431,6 +440,7 @@ for key, rs in arch_by_key.items():
     (d / "index.html").write_text(page)
     made.add(key)
     urls.append(f"{SITE}/price/{key}/")
+    lastmod[urls[-1]] = max(TEMPLATE_DATE, best["seen"])
 
 # categories with no live deals left: a short page listing their Black Friday prices
 for cat, items in ended_by_cat.items():
@@ -458,6 +468,7 @@ for cat, items in ended_by_cat.items():
     out.mkdir(parents=True, exist_ok=True)
     (out / "index.html").write_text(page)
     urls.append(f"{SITE}/deals/{cslug}/")
+    lastmod[urls[-1]] = max(TEMPLATE_DATE, max(b["seen"] for _, b in items))
 ended_cats = {slugify(c) for c in ended_by_cat}
 
 # remove product pages that are no longer tracked
@@ -492,9 +503,11 @@ for d in (HERE / "deals").iterdir():
         d.rmdir()
 
 urls += [f"{SITE}/{p}/" for p in ("method", "privacy", "terms", "contact")]
+lastmod.update({f"{SITE}/{p}/": d for p, d in STATIC_DATE.items()})
+lastmod[f"{SITE}/report/black-friday-2026/"] = REPORT_DATE
 if (HERE / "report" / "black-friday-2026" / "index.html").exists():
     urls.insert(1, f"{SITE}/report/black-friday-2026/")
 (HERE / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-                                  + "".join(f"  <url><loc>{u}</loc><lastmod>{latest}</lastmod></url>\n" for u in urls) + "</urlset>\n")
+                                  + "".join(f"  <url><loc>{u}</loc><lastmod>{lastmod.get(u, latest)}</lastmod></url>\n" for u in urls) + "</urlset>\n")
 (HERE / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /share/\n\nSitemap: {SITE}/sitemap.xml\n")
 print(len(cats), "category pages")

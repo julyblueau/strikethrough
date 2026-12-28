@@ -96,3 +96,8 @@ Every form submission (verified list, Pro enquiry, check request, price alert) i
 - **Output:** `data/scraped_history.json` (price points) and `data/scraped_status.json` (latest price and status per deal). build.py merges the history and lists rows where the retailer is now cheaper than the listing.
 - **Not covered:** Amazon (blocks automated access; use Keepa or the Product Advertising API), Kogan, EB Games and Harvey Norman (block bots), and Bing Lee (sitemap blocked).
 - **Test URLs:** run the workflow with the probe input set to product URLs to see which extraction method works.
+
+## Sitemap dates and IndexNow (GM, 29 Dec 2026)
+
+- `sitemap.xml` `<lastmod>` is each page's real content date (live pages: the day prices were last checked; ended pages and fixed pages: constants `TEMPLATE_DATE`, `STATIC_DATE`, `REPORT_DATE` in `build_pages.py`; bump them when a template's wording changes).
+- `.github/workflows/indexnow.yml` runs `scripts/indexnow.py` after each successful price tracker run and submits pages with the newest lastmod to IndexNow (Bing, Yandex and others; Bing feeds ChatGPT search and Copilot). Changing the workflow or script submits every URL once. The key file is `/4f5f719655957647b1c25529143f385b.txt`; don't delete it. Read-only: the workflow commits nothing. To stop it, disable the workflow in Actions.
