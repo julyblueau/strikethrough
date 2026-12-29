@@ -1,7 +1,523 @@
 {
- "fetched": "2026-12-28T19:14:52Z",
+ "fetched": "2026-12-29T03:04:03Z",
  "source": "OzBargain deals RSS",
  "items": [
+  {
+   "node": "990987",
+   "title": "SMEG BLC02 Collezione High Performance Blender $199 (RRP $799) Delivered @ Amazon AU Amazon",
+   "link": "https://www.ozbargain.com.au/node/990987",
+   "url": "https://www.amazon.com.au/dp/B0FS31K7SS",
+   "votes": 1,
+   "votes_neg": 0,
+   "comments": 0,
+   "expiry": "",
+   "categories": [
+    "Electrical & Electronics",
+    "Boxing Day",
+    "SMEG BLC02 Collezione High Performance Blender"
+   ],
+   "posted": "2026-12-29T02:59:00Z"
+  },
+  {
+   "node": "990985",
+   "title": "Birch Laser Pack (20 sheets) 5% off $188.64 + 20% off Shipping ($0 VIC C&C) @ Ply Online",
+   "link": "https://www.ozbargain.com.au/node/990985",
+   "url": "https://www.plyonline.com.au/products/birch-laser-pack-20",
+   "votes": 0,
+   "votes_neg": 0,
+   "comments": 0,
+   "expiry": "2027-01-01T00:00:00+11:00",
+   "categories": [
+    "Home & Garden"
+   ],
+   "posted": "2026-12-29T02:44:59Z"
+  },
+  {
+   "node": "990982",
+   "title": "Reolink Argus Magicam 2MP Wireless Battery Camera (2 Pack) 5/2.4GHz Wi-Fi $128.24 Delivered (RRP $179.99) @ Reolink AU",
+   "link": "https://www.ozbargain.com.au/node/990982",
+   "url": "https://reolink.com/au/product/argus-magicam/?attribute_pa_version=2-pack-white",
+   "votes": 4,
+   "votes_neg": 0,
+   "comments": 1,
+   "expiry": "2027-01-04T00:00:00+11:00",
+   "categories": [
+    "Electrical & Electronics",
+    "Reolink",
+    "Reolink Argus MagiCam",
+    "Security Camera"
+   ],
+   "posted": "2026-12-29T02:22:03Z"
+  },
+  {
+   "node": "990981",
+   "title": "$1300 off The iPhone Duo When You Switch Your Number to JB Hi-Fi Mobile on a $99/Month Plan over 24 Months @ JB Hi-Fi",
+   "link": "https://www.ozbargain.com.au/node/990981",
+   "url": "https://www.jbhifi.com.au/search?query=Apple+iPhone+Duo+",
+   "votes": 2,
+   "votes_neg": 0,
+   "comments": 6,
+   "expiry": "2026-12-31T00:00:00+11:00",
+   "categories": [
+    "Mobile",
+    "Apple",
+    "iPhone Duo",
+    "Mobile Phone"
+   ],
+   "posted": "2026-12-29T02:19:26Z"
+  },
+  {
+   "node": "990980",
+   "title": "$15 off $150 Online Spend (Excludes NT & South Hedland WA) Delivered / C&C @ Liquorland",
+   "link": "https://www.ozbargain.com.au/node/990980",
+   "url": "https://www.liquorland.com.au/specials/promotion",
+   "votes": 2,
+   "votes_neg": 0,
+   "comments": 0,
+   "expiry": "2027-01-17T23:59:00+11:00",
+   "categories": [
+    "Alcohol",
+    "Beer",
+    "Liquor",
+    "Wine"
+   ],
+   "posted": "2026-12-29T02:18:26Z"
+  },
+  {
+   "node": "990979",
+   "title": "Roborock Floor Cleaner 480ml / 3-Pack Disposable Dust Bags $28.40 Each + Delivery @ The Good Guys Commercial (Membership Req)",
+   "link": "https://www.ozbargain.com.au/node/990979",
+   "url": "https://benefits.thegoodguys.com.au/roborock-floor-cleaner-480ml-8020470",
+   "votes": 4,
+   "votes_neg": 0,
+   "comments": 4,
+   "expiry": "",
+   "categories": [
+    "Home & Garden",
+    "Floor Cleaner",
+    "Roborock",
+    "Roborock Floor Cleaner Solution",
+    "Robotic Vacuum Cleaner Accessory"
+   ],
+   "posted": "2026-12-29T02:16:46Z"
+  },
+  {
+   "node": "990978",
+   "title": "50% Discount for First Purchase (Minimum Order US$2, Maximum Discount US$200) @ Roamless",
+   "link": "https://www.ozbargain.com.au/node/990978",
+   "url": "https://roamless.com/",
+   "votes": 4,
+   "votes_neg": 0,
+   "comments": 1,
+   "expiry": "2027-01-14T00:00:00+11:00",
+   "categories": [
+    "Mobile",
+    "Christmas",
+    "eSIM",
+    "Mobile Broadband Plan",
+    "Travel SIM Card"
+   ],
+   "posted": "2026-12-29T02:00:18Z"
+  },
+  {
+   "node": "990976",
+   "title": "10% off Sitewide (Online Only) + $10 Delivery ($0 C&C/ $99 Order) @ BWS (Excludes NT)",
+   "link": "https://www.ozbargain.com.au/node/990976",
+   "url": "https://bws.com.au/productgroup/all-specials",
+   "votes": 1,
+   "votes_neg": 0,
+   "comments": 0,
+   "expiry": "2027-01-03T23:59:00+11:00",
+   "categories": [
+    "Alcohol",
+    "Beer",
+    "Liquor",
+    "Pre-Mixed Drink",
+    "Wine"
+   ],
+   "posted": "2026-12-29T01:50:23Z"
+  },
+  {
+   "node": "990974",
+   "title": "Billabong Greyman Backpack in Black $33.00 (70% Off) + $9.95 Delivery ($0 Gold/Platinum Member / $99 Order) @ MYER",
+   "link": "https://www.ozbargain.com.au/node/990974",
+   "url": "https://www.myer.com.au/p/billabong-greyman-backpack-in-black",
+   "votes": 18,
+   "votes_neg": 0,
+   "comments": 9,
+   "expiry": "2027-01-01T00:00:00+11:00",
+   "categories": [
+    "Travel",
+    "Bag",
+    "Billabong",
+    "Backpack"
+   ],
+   "posted": "2026-12-29T01:46:08Z"
+  },
+  {
+   "node": "990972",
+   "title": "[Switch] Death Squared $2.24, Super One More Jump $1.50 @ Nintendo eShop",
+   "link": "https://www.ozbargain.com.au/node/990972",
+   "url": "https://ec.nintendo.com/AU/en/titles/70010000000766",
+   "votes": 7,
+   "votes_neg": 0,
+   "comments": 1,
+   "expiry": "2027-01-26T00:00:00+11:00",
+   "categories": [
+    "Gaming",
+    "Death Squared",
+    "SMG Studio",
+    "Super One More Jump",
+    "Switch Game"
+   ],
+   "posted": "2026-12-29T01:21:19Z"
+  },
+  {
+   "node": "990971",
+   "title": "Cuisinart Chefs IA+ Roaster with Rack 39x28cm $58 + Delivery ($0 C&C Sydney) @ Peter's of Kensington",
+   "link": "https://www.ozbargain.com.au/node/990971",
+   "url": "https://www.petersofkensington.com.au/cookware-knives/cookware/roasting-dishes/cuisinart-chefs-ia-roaster-w-rack-39x28cm/?s=129526",
+   "votes": 2,
+   "votes_neg": 0,
+   "comments": 1,
+   "expiry": "",
+   "categories": [
+    "Home & Garden",
+    "Cuisinart",
+    "Roaster"
+   ],
+   "posted": "2026-12-29T01:12:52Z"
+  },
+  {
+   "node": "990968",
+   "title": "Up to US$500/Month Included OpenAI API Credits for Eligible Paid ChatGPT Pro & Business Subscribers @ OpenAI",
+   "link": "https://www.ozbargain.com.au/node/990968",
+   "url": "https://developers.openai.com/api/docs/guides/chatgpt-api-credits",
+   "votes": 7,
+   "votes_neg": 0,
+   "comments": 4,
+   "expiry": "",
+   "categories": [
+    "Computing",
+    "Artificial Intelligence",
+    "Software"
+   ],
+   "posted": "2026-12-29T01:08:03Z"
+  },
+  {
+   "node": "990967",
+   "title": "Gravastar Mercury V75 Pro Hall Effect Magnetic Switch Keyboard $300.99 (RRP $429.99) Delivered @ Clever House Online Amazon",
+   "link": "https://www.ozbargain.com.au/node/990967",
+   "url": "https://www.amazon.com.au/dp/B0FD3LTXLX",
+   "votes": 5,
+   "votes_neg": 0,
+   "comments": 6,
+   "expiry": "",
+   "categories": [
+    "Computing",
+    "Computer Peripheral",
+    "GravaStar",
+    "Keyboard",
+    "Mechanical Keyboard"
+   ],
+   "posted": "2026-12-29T01:06:22Z"
+  },
+  {
+   "node": "990966",
+   "title": "8BitDo Retro 87 Wireless Mechanical Keyboard (Xbox Edition) $134.95 Delivered @ Amazon AU",
+   "link": "https://www.ozbargain.com.au/node/990966",
+   "url": "https://www.amazon.com.au/dp/B0DMTLLSBN",
+   "votes": 15,
+   "votes_neg": 0,
+   "comments": 5,
+   "expiry": "2026-12-31T00:00:00+11:00",
+   "categories": [
+    "Computing",
+    "8BitDo",
+    "8BitDo Retro Mechanical Keyboard",
+    "Boxing Day",
+    "Computer Peripheral"
+   ],
+   "posted": "2026-12-29T00:59:52Z"
+  },
+  {
+   "node": "990965",
+   "title": "Coles Mobile 365-Day Prepaid Mobile Plan: 4G 175GB $149 Delivered (Was $220) @ Coles Mobile",
+   "link": "https://www.ozbargain.com.au/node/990965",
+   "url": "https://colesmobile.com.au/home/left-image/product/112",
+   "votes": 17,
+   "votes_neg": 0,
+   "comments": 7,
+   "expiry": "2027-01-06T00:00:00+11:00",
+   "categories": [
+    "Mobile",
+    "Prepaid Mobile Plan"
+   ],
+   "posted": "2026-12-29T00:59:49Z"
+  },
+  {
+   "node": "990964",
+   "title": "[Amazon Business] XGIMI Elfin Flip 4K Projector + Bonus 70\" Foldable Screen $1,315 Delivered @ XGIMI via Amazon AU",
+   "link": "https://www.ozbargain.com.au/node/990964",
+   "url": "https://www.amazon.com.au/dp/B0GYP5F5VL",
+   "votes": 5,
+   "votes_neg": 0,
+   "comments": 3,
+   "expiry": "2027-01-01T00:00:00+11:00",
+   "categories": [
+    "Electrical & Electronics",
+    "Amazon Business",
+    "Boxing Day",
+    "Projector",
+    "Xgimi Elfin Flip 4K"
+   ],
+   "posted": "2026-12-29T00:46:29Z"
+  },
+  {
+   "node": "990962",
+   "title": "Britax Flylite Travel Stroller Raven Black  $323.99 Delivered @ Amazon AU",
+   "link": "https://www.ozbargain.com.au/node/990962",
+   "url": "https://www.amazon.com.au/dp/B0FG75185L",
+   "votes": 2,
+   "votes_neg": 0,
+   "comments": 1,
+   "expiry": "2026-12-31T00:00:00+11:00",
+   "categories": [
+    "Toys & Kids",
+    "Boxing Day",
+    "Britax",
+    "Stroller"
+   ],
+   "posted": "2026-12-29T00:45:46Z"
+  },
+  {
+   "node": "990959",
+   "title": "DJI Flip (with RC-N3 Controller) + 2x Optus $2 Prepaid SIMs $325.80 Delivered @ digiDirect",
+   "link": "https://www.ozbargain.com.au/node/990959",
+   "url": "https://www.digidirect.com.au/products/dji-flip",
+   "votes": 3,
+   "votes_neg": 0,
+   "comments": 17,
+   "expiry": "2027-01-12T00:00:00+11:00",
+   "categories": [
+    "Electrical & Electronics"
+   ],
+   "posted": "2026-12-29T00:27:39Z"
+  },
+  {
+   "node": "990957",
+   "title": "Einhell Professional: Spend $299+ Get Free 5Ah Battery & Charger, Spend $499+ Get Free 2x 5Ah Batteries & Charger @ Bunnings",
+   "link": "https://www.ozbargain.com.au/node/990957",
+   "url": "https://www.einhellpro.com.au/redemption/",
+   "votes": 6,
+   "votes_neg": 0,
+   "comments": 6,
+   "expiry": "2027-02-01T00:00:00+11:00",
+   "categories": [
+    "Home & Garden",
+    "18V",
+    "5Ah",
+    "Battery Charger",
+    "Cordless Tool"
+   ],
+   "posted": "2026-12-29T00:13:21Z"
+  },
+  {
+   "node": "990955",
+   "title": "LEGO Star Wars Imperial Lambda-Class Shuttle 75459 $149.99 (RRP $249.99) + Delivery ($0 C&C) @ AG LEGO Certified Stores",
+   "link": "https://www.ozbargain.com.au/node/990955",
+   "url": "https://lego.bricksmegastore.com/products/lego-star-wars-imperial-lambda-class-shuttle",
+   "votes": 16,
+   "votes_neg": 0,
+   "comments": 5,
+   "expiry": "2027-01-01T00:00:00+11:00",
+   "categories": [
+    "Toys & Kids",
+    "Boxing Day",
+    "Building Blocks",
+    "LEGO 75459 Star Wars Imperial Lambda-Class Shuttle",
+    "LEGO"
+   ],
+   "posted": "2026-12-28T23:58:07Z"
+  },
+  {
+   "node": "990952",
+   "title": "Breville The Oracle Dual Boiler Semi-Automatic Coffee Machine Noir $3535 (via Price Check) + Delivery ($0 C&C) @ The Good Guys",
+   "link": "https://www.ozbargain.com.au/node/990952",
+   "url": "https://www.thegoodguys.com.au/breville-the-oracle-dual-boiler-coffee-machine-noir-bes995nre4ian1",
+   "votes": 7,
+   "votes_neg": 0,
+   "comments": 10,
+   "expiry": "",
+   "categories": [
+    "Electrical & Electronics",
+    "Breville",
+    "Breville BES995",
+    "Coffee Machine"
+   ],
+   "posted": "2026-12-28T23:40:39Z"
+  },
+  {
+   "node": "990949",
+   "title": "Up to 50% off Fresh Roasted Coffee Beans 500g Pick and Mix from $14.95 + Delivery ($0 with $85 Order) @ Manna Beans",
+   "link": "https://www.ozbargain.com.au/node/990949",
+   "url": "https://mannabeans.com.au/coffeedealpickandmix/",
+   "votes": 6,
+   "votes_neg": 0,
+   "comments": 10,
+   "expiry": "",
+   "categories": [
+    "Groceries",
+    "Coffee",
+    "Coffee Beans",
+    "Espresso"
+   ],
+   "posted": "2026-12-28T23:08:31Z"
+  },
+  {
+   "node": "990947",
+   "title": "UGREEN 200W USB-C Charger, Nexode 8 Ports Charging Station $89.95 Delivered @ UGREEN via Amazon AU",
+   "link": "https://www.ozbargain.com.au/node/990947",
+   "url": "https://www.amazon.com.au/dp/B0DNTG78GH?smid=AJ0L91KOBUX7C",
+   "votes": 11,
+   "votes_neg": 0,
+   "comments": 13,
+   "expiry": "2026-12-31T00:00:00+11:00",
+   "categories": [
+    "Electrical & Electronics",
+    "Boxing Day",
+    "GaN Charger",
+    "UGREEN",
+    "UGREEN X766"
+   ],
+   "posted": "2026-12-28T22:25:42Z"
+  },
+  {
+   "node": "990946",
+   "title": "Makita DUB184RT 18V Brushless Blower + Battery Kit $285 Delivered @ Sydney Tools",
+   "link": "https://www.ozbargain.com.au/node/990946",
+   "url": "https://sydneytools.com.au/product/makita-dub184rt-18v-50ah-liion-lxt-cordless-brushless-blower-value-pack-combo-kit",
+   "votes": 15,
+   "votes_neg": 0,
+   "comments": 15,
+   "expiry": "2027-01-01T00:00:00+11:00",
+   "categories": [
+    "Home & Garden",
+    "18V",
+    "5Ah",
+    "Battery Charger",
+    "Blower"
+   ],
+   "posted": "2026-12-28T22:15:43Z"
+  },
+  {
+   "node": "990945",
+   "title": "[Back Order] Motorola G57 4GB 128GB Android Smartphone $197 (RRP $299) Delivered @ Amazon AU",
+   "link": "https://www.ozbargain.com.au/node/990945",
+   "url": "https://www.amazon.com.au/dp/B0GCZRC896?smid=ANEGB3WVEVKZB",
+   "votes": 38,
+   "votes_neg": 0,
+   "comments": 21,
+   "expiry": "",
+   "categories": [
+    "Mobile",
+    "Mobile Phone",
+    "Motorola",
+    "Motorola Moto G57",
+    "Android"
+   ],
+   "posted": "2026-12-28T21:41:16Z"
+  },
+  {
+   "node": "990944",
+   "title": "Jiffle 6-in-1 Wagon $971.64 or $1,298.46 with Britax B-Compaq Lux Car Seat & Travel Cot + Delivery @ Baby Bunting",
+   "link": "https://www.ozbargain.com.au/node/990944",
+   "url": "https://www.babybunting.com.au/product/the-jiffle-wagon-6-in-1-stroller-clay-7026571",
+   "votes": 4,
+   "votes_neg": 0,
+   "comments": 1,
+   "expiry": "2026-12-29T23:59:00+11:00",
+   "categories": [
+    "Toys & Kids",
+    "Baby Car Seat",
+    "Britax",
+    "Jengo",
+    "Leclercbaby"
+   ],
+   "posted": "2026-12-28T20:54:29Z"
+  },
+  {
+   "node": "990943",
+   "title": "Nikon Z6 III Camera w/ 24-70mm F/4 Lens $2,981.13 (+ $300 Gift Card) @ digiDirect",
+   "link": "https://www.ozbargain.com.au/node/990943",
+   "url": "https://www.digidirect.com.au/products/nikon-z6-iii-with-24-70mm-f-4-lens?variant=46838520152249",
+   "votes": 10,
+   "votes_neg": 0,
+   "comments": 6,
+   "expiry": "",
+   "categories": [
+    "Electrical & Electronics",
+    "Camera",
+    "Mirrorless Interchangeable Lens Camera",
+    "Nikon",
+    "Nikon Z6 III"
+   ],
+   "posted": "2026-12-28T20:45:36Z"
+  },
+  {
+   "node": "990942",
+   "title": "LEGO Ideas Godzilla 21375 $519.99 (RRP $649.99) + Delivery ($0 C&C) @ AG LEGO Certified Stores",
+   "link": "https://www.ozbargain.com.au/node/990942",
+   "url": "https://lego.bricksmegastore.com/products/lego-ideas-godzilla",
+   "votes": 25,
+   "votes_neg": 0,
+   "comments": 15,
+   "expiry": "",
+   "categories": [
+    "Toys & Kids",
+    "Boxing Day",
+    "Building Blocks",
+    "LEGO 21375 Ideas Godzilla",
+    "LEGO"
+   ],
+   "posted": "2026-12-28T19:45:41Z"
+  },
+  {
+   "node": "990941",
+   "title": "Switch & Stay 45 Days for Bonus Prepaid Visa eGift Card: Electricity $175, Gas $100, Internet $100 @ Econnex (Excl NT, Ergon Q)",
+   "link": "https://www.ozbargain.com.au/node/990941",
+   "url": "https://www.econnex.com.au/oz/year-end-2026",
+   "votes": 18,
+   "votes_neg": 0,
+   "comments": 8,
+   "expiry": "2027-01-01T00:00:00+11:00",
+   "categories": [
+    "Home & Garden",
+    "Broadband",
+    "Comparison Service",
+    "Electricity",
+    "Energy Supply"
+   ],
+   "posted": "2026-12-28T19:41:28Z"
+  },
+  {
+   "node": "990940",
+   "title": "LEGO Ideas E.T. The Extra Terrestrial 21370 $137.99 (RRP $229.99) + Delivery ($0 C&C) @ AG LEGO Certified Stores",
+   "link": "https://www.ozbargain.com.au/node/990940",
+   "url": "https://lego.bricksmegastore.com/products/lego-ideas-e-t-the-extra-terrestrial",
+   "votes": 11,
+   "votes_neg": 0,
+   "comments": 9,
+   "expiry": "",
+   "categories": [
+    "Toys & Kids",
+    "Boxing Day",
+    "Building Blocks",
+    "LEGO 21370 Ideas E.T. the Extra-Terrestrial",
+    "LEGO"
+   ],
+   "posted": "2026-12-28T19:40:14Z"
+  },
   {
    "node": "990939",
    "title": "RYOBI 18V ONE+ HP Stick Vacuums from $299 + $50–$100 Bunnings eGift Card via Redemption @ Bunnings",
@@ -22,15 +538,17 @@
   },
   {
    "node": "990938",
-   "title": "Petstock Cashback is upsized till 29 Dec, 11:59pm! Get up to 25% Cashback (was 4%) with ShopBack.",
+   "title": "Petstock: 25% Cashback ($30 Cap Per Item) @ ShopBack",
    "link": "https://www.ozbargain.com.au/node/990938",
-   "url": "https://www.shopback.com.au/",
-   "votes": 3,
+   "url": "https://www.shopback.com.au/petstock",
+   "votes": 43,
    "votes_neg": 0,
-   "comments": 0,
+   "comments": 13,
    "expiry": "2026-12-30T00:00:00+11:00",
    "categories": [
-    "Pets"
+    "Pets",
+    "Cashback",
+    "Pet Supplies"
    ],
    "posted": "2026-12-28T18:52:26Z"
   },
@@ -39,9 +557,9 @@
    "title": "Panasonic LUMIX G97 Camera + 12-60mm f/3.5-5.6 Lens Kit $693.50 Delivered (+ Free Bonus $100 Visa Gift Card) @ digiDirect",
    "link": "https://www.ozbargain.com.au/node/990937",
    "url": "https://www.digidirect.com.au/products/panasonic-lumix-g97-12-60mm-g-vario-lens-kit",
-   "votes": 1,
+   "votes": 27,
    "votes_neg": 0,
-   "comments": 0,
+   "comments": 11,
    "expiry": "2027-01-01T00:00:00+11:00",
    "categories": [
     "Electrical & Electronics",
@@ -71,9 +589,9 @@
    "title": "[PC, Epic] Free - Alien: Isolation @ Epic Games",
    "link": "https://www.ozbargain.com.au/node/990933",
    "url": "https://store.epicgames.com/p/alien-isolation",
-   "votes": 38,
+   "votes": 153,
    "votes_neg": 0,
-   "comments": 7,
+   "comments": 40,
    "expiry": "2026-12-30T03:00:00+11:00",
    "categories": [
     "Gaming",
@@ -165,18 +683,19 @@
   },
   {
    "node": "990923",
-   "title": "[Prime] Philips Baristina Espresso Machine, 16 Bar $303.60 (RRP $599) Delivered @ Amazon AU",
+   "title": "Philips Baristina Espresso Machine, 16 Bar $303.60 Delivered @ Amazon AU",
    "link": "https://www.ozbargain.com.au/node/990923",
    "url": "https://www.amazon.com.au/dp/B0GJTNZS4Z",
-   "votes": 9,
+   "votes": 16,
    "votes_neg": 0,
-   "comments": 3,
+   "comments": 9,
    "expiry": "2026-12-31T00:00:00+11:00",
    "categories": [
-    "Home & Garden",
+    "Electrical & Electronics",
     "Boxing Day",
-    "Coffee",
-    "Espresso"
+    "Coffee Machine",
+    "Philips",
+    "Philips BAR300/60"
    ],
    "posted": "2026-12-28T12:02:03Z"
   },
@@ -197,18 +716,15 @@
   },
   {
    "node": "990919",
-   "title": "Dwarf Lab Dwarf Mini Smart Telescope $538.84 (RRP $709) Delivered @ DWARF LAB Amazon",
+   "title": "Dwarf Lab Dwarf Mini Smart Telescope $538.84 Delivered @ DWARF LAB via Amazon AU",
    "link": "https://www.ozbargain.com.au/node/990919",
    "url": "https://www.amazon.com.au/dp/B0GT3VFN84",
-   "votes": 10,
+   "votes": 27,
    "votes_neg": 0,
-   "comments": 7,
+   "comments": 25,
    "expiry": "",
    "categories": [
     "Electrical & Electronics",
-    "Boxing Day",
-    "Dwarf Lab",
-    "Dwarf Lab Mini",
     "Telescope"
    ],
    "posted": "2026-12-28T11:23:24Z"
@@ -281,9 +797,9 @@
    "title": "1/2 Price: McCain Pub Style Fries or Wedges 750g $3.15, Four'n Twenty Party Pies 24 Pack 1.12kg $8.75 @ Coles",
    "link": "https://www.ozbargain.com.au/node/990909",
    "url": "https://www.coles.com.au/catalogues/view#view=catalogue2&saleId=69687&areaName=c-sa-met&page=1",
-   "votes": 26,
+   "votes": 35,
    "votes_neg": 0,
-   "comments": 3,
+   "comments": 5,
    "expiry": "",
    "categories": [
     "Groceries",
@@ -370,9 +886,9 @@
    "title": "[PS4, PS5] It Takes Two $11.99 @ PlayStation Store",
    "link": "https://www.ozbargain.com.au/node/990891",
    "url": "https://www.playstation.com/en-au/games/it-takes-two/",
-   "votes": 47,
+   "votes": 59,
    "votes_neg": 0,
-   "comments": 16,
+   "comments": 20,
    "expiry": "2027-01-09T10:59:00+11:00",
    "categories": [
     "Gaming",
@@ -388,9 +904,9 @@
    "title": "EGO FN1800E 56V Power+ Cordless 450mm (17-3/4\") Misting Fan + Bonus 2.5Ah Battery Delivered $299 (Was $599) @ Sydney Tools",
    "link": "https://www.ozbargain.com.au/node/990890",
    "url": "https://sydneytools.com.au/product/ego-fn1800e-56v-power-cordless-450mm-1734-misting-fan-skin-only",
-   "votes": 23,
+   "votes": 36,
    "votes_neg": 0,
-   "comments": 17,
+   "comments": 29,
    "expiry": "",
    "categories": [
     "Home & Garden"
@@ -402,9 +918,9 @@
    "title": "[NSW] 10kg White Seedless Grapes $9, 6 Heads of Lettuce $6.75 @ Woolworths (Circa)",
    "link": "https://www.ozbargain.com.au/node/990887",
    "url": "https://www.woolworths.com.au/",
-   "votes": 28,
+   "votes": 31,
    "votes_neg": 0,
-   "comments": 31,
+   "comments": 36,
    "expiry": "",
    "categories": [
     "Groceries",
@@ -471,9 +987,9 @@
    "title": "Inkbird Wireless Digital BBQ Thermometer INT14BW Wi-Fi Bluetooth $119 (RRP $302.99) Delivered @ LerwayDirect via Amazon AU",
    "link": "https://www.ozbargain.com.au/node/990873",
    "url": "https://www.amazon.com.au/dp/B0D6Y57FQ4",
-   "votes": 49,
+   "votes": 59,
    "votes_neg": 0,
-   "comments": 31,
+   "comments": 41,
    "expiry": "2026-12-31T00:00:00+11:00",
    "categories": [
     "Electrical & Electronics",
@@ -4558,518 +5074,6 @@
     "Boxing Day"
    ],
    "posted": "2026-12-25T11:20:10Z"
-  },
-  {
-   "node": "990439",
-   "title": "Midea 5.7L Pressure Cooker $94 Delivered @ Midea Group AU via Amazon AU",
-   "link": "https://www.ozbargain.com.au/node/990439",
-   "url": "https://www.amazon.com.au/dp/B08JKRJ29L",
-   "votes": 1,
-   "votes_neg": 0,
-   "comments": 1,
-   "expiry": "",
-   "categories": [
-    "Electrical & Electronics",
-    "Boxing Day",
-    "Pressure Cooker"
-   ],
-   "posted": "2026-12-25T11:17:12Z"
-  },
-  {
-   "node": "990438",
-   "title": "[VIC, QLD, TAS] Rent a Free Ball for 25+ Minutes a Week for 4 Weeks & Get a $30 Decathlon or $20 Prezzee Gift Card @ SportsBox",
-   "link": "https://www.ozbargain.com.au/node/990438",
-   "url": "https://sportsbox.app/",
-   "votes": 19,
-   "votes_neg": 0,
-   "comments": 6,
-   "expiry": "",
-   "categories": [
-    "Sports & Outdoors",
-    "Football",
-    "Sports Equipment"
-   ],
-   "posted": "2026-12-25T11:11:41Z"
-  },
-  {
-   "node": "990437",
-   "title": "[PC, Steam] Valve Complete Pack $33.12 (-80% off) @ Steam",
-   "link": "https://www.ozbargain.com.au/node/990437",
-   "url": "https://store.steampowered.com/agecheck/bundle/232/",
-   "votes": 12,
-   "votes_neg": 0,
-   "comments": 1,
-   "expiry": "2027-01-05T05:00:00+11:00",
-   "categories": [
-    "Gaming",
-    "PC Game",
-    "Steam Game",
-    "Steam Winter Sale",
-    "Valve Complete Pack"
-   ],
-   "posted": "2026-12-25T11:04:43Z"
-  },
-  {
-   "node": "990436",
-   "title": "Kenneth Cole Lowen Combat Boot in Brown (WAS) $179 (NOW) $53 (Delivered / C&C) @ Myer",
-   "link": "https://www.ozbargain.com.au/node/990436",
-   "url": "https://www.myer.com.au/p/kenneth-cole-lowen-combat-boot-in-brown?colour=Brown&size=9",
-   "votes": 9,
-   "votes_neg": 0,
-   "comments": 7,
-   "expiry": "2027-01-05T00:00:00+11:00",
-   "categories": [
-    "Fashion & Apparel",
-    "Boxing Day",
-    "Kenneth Cole"
-   ],
-   "posted": "2026-12-25T10:47:43Z"
-  },
-  {
-   "node": "990434",
-   "title": "[VIC] Free Breakfast Muffin from 7-11am Saturday & Sunday (26/12 & 27/12) @ The Underdog (Carnegie)",
-   "link": "https://www.ozbargain.com.au/node/990434",
-   "url": "https://www.theunderdog.bar/",
-   "votes": 7,
-   "votes_neg": 0,
-   "comments": 0,
-   "expiry": "2026-12-27T11:00:00+11:00",
-   "categories": [
-    "Dining & Takeaway",
-    "Boxing Day",
-    "Muffin"
-   ],
-   "posted": "2026-12-25T10:33:10Z"
-  },
-  {
-   "node": "990433",
-   "title": "Mechpro Advent Calendar 49 Piece Tool Kit [MPBAC26] $29.25 + Delivery ($0 C&C / In-Store) @ Repco",
-   "link": "https://www.ozbargain.com.au/node/990433",
-   "url": "https://www.repco.com.au/tools-equipment/tool-kits-sets/tool-kits/mechpro-advent-calendar-49-piece-tool-kit-mpbac26/p/A5837717",
-   "votes": 8,
-   "votes_neg": 0,
-   "comments": 2,
-   "expiry": "",
-   "categories": [
-    "Home & Garden",
-    "Advent Calendar",
-    "Boxing Day",
-    "Car Maintenance",
-    "Hand Tool"
-   ],
-   "posted": "2026-12-25T10:23:35Z"
-  },
-  {
-   "node": "990431",
-   "title": "[PC, Steam] Zorro The Chronicles $1.59 (-96% off) @ Green Man Gaming",
-   "link": "https://www.ozbargain.com.au/node/990431",
-   "url": "https://www.greenmangaming.com/games/zorro-the-chronicles-pc/",
-   "votes": 7,
-   "votes_neg": 0,
-   "comments": 2,
-   "expiry": "",
-   "categories": [
-    "Gaming",
-    "Boxing Day",
-    "Nacon",
-    "PC Game",
-    "Steam Game"
-   ],
-   "posted": "2026-12-25T10:18:44Z"
-  },
-  {
-   "node": "990430",
-   "title": "Hakubaku Organic Cha Soba Noodle, 200g $2.85 + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
-   "link": "https://www.ozbargain.com.au/node/990430",
-   "url": "https://www.amazon.com.au/dp/B002HQNAZW",
-   "votes": 7,
-   "votes_neg": 1,
-   "comments": 6,
-   "expiry": "",
-   "categories": [
-    "Groceries",
-    "Boxing Day",
-    "Green Tea",
-    "Hakubaku",
-    "Noodle"
-   ],
-   "posted": "2026-12-25T10:05:56Z"
-  },
-  {
-   "node": "990429",
-   "title": "Amazon Basics LSD Rechargeables NiMH 8x2000mAh AA $13.85 12x800mAh AAA $13.53 + Delivery ($0 with Prime/$59+) @ Amazon AU",
-   "link": "https://www.ozbargain.com.au/node/990429",
-   "url": "https://www.amazon.com.au/dp/B00CWNMV4G",
-   "votes": 55,
-   "votes_neg": 0,
-   "comments": 23,
-   "expiry": "2026-12-31T00:00:00+11:00",
-   "categories": [
-    "Electrical & Electronics",
-    "2000mAh",
-    "800mAh",
-    "AA Battery",
-    "AAA Battery"
-   ],
-   "posted": "2026-12-25T10:01:40Z"
-  },
-  {
-   "node": "990428",
-   "title": "Shokz OpenFit True Wireless Open-Ear Earbuds (Black) $115.08 (Incl. 0.95% Fee) + Delivery @ digiDirect",
-   "link": "https://www.ozbargain.com.au/node/990428",
-   "url": "https://www.digidirect.com.au/products/shokz-openfit-true-wireless-headphones-black",
-   "votes": 9,
-   "votes_neg": 0,
-   "comments": 1,
-   "expiry": "2026-12-26T02:19:14+11:00",
-   "categories": [
-    "Electrical & Electronics",
-    "Bluetooth Earphones",
-    "Boxing Day",
-    "Earphones",
-    "Shokz"
-   ],
-   "posted": "2026-12-25T09:51:45Z"
-  },
-  {
-   "node": "990427",
-   "title": "De'Longhi Magnifica Start with Milk Coffee Machine (ECAM22063B) $588 + $58.80 Bonus GC + Delivery ($0 C&C) @ Harvey Norman",
-   "link": "https://www.ozbargain.com.au/node/990427",
-   "url": "https://www.harveynorman.com.au/delonghi-magnifica-start-with-milk-automatic-coffee-machine.html",
-   "votes": 3,
-   "votes_neg": 0,
-   "comments": 2,
-   "expiry": "2026-12-28T23:59:00+11:00",
-   "categories": [
-    "Electrical & Electronics",
-    "Boxing Day"
-   ],
-   "posted": "2026-12-25T09:40:39Z"
-  },
-  {
-   "node": "990425",
-   "title": "Ecovacs Deebot N20 Pro Plus Robotic Vacuum and Mop $396 + Delivery ($0 C&C/In-Store) @ Harvey Norman",
-   "link": "https://www.ozbargain.com.au/node/990425",
-   "url": "https://www.harveynorman.com.au/ecovacs-deebot-n20-pro-plus-robotic-vacuum-and-mop-white.html",
-   "votes": 3,
-   "votes_neg": 2,
-   "comments": 3,
-   "expiry": "",
-   "categories": [
-    "Home & Garden",
-    "Boxing Day",
-    "Ecovacs"
-   ],
-   "posted": "2026-12-25T09:03:24Z"
-  },
-  {
-   "node": "990424",
-   "title": "KEEN Utility Kenton Safety Shoes & Work Boots Box Damaged $89.99 Shipped (RRP $226)  @ AWB Outlet",
-   "link": "https://www.ozbargain.com.au/node/990424",
-   "url": "https://www.awboutlet.com.au/collections/boxing-day-sales",
-   "votes": 5,
-   "votes_neg": 0,
-   "comments": 2,
-   "expiry": "2027-01-03T00:00:00+11:00",
-   "categories": [
-    "Fashion & Apparel",
-    "Boots",
-    "Boxing Day",
-    "Footwear",
-    "Keen"
-   ],
-   "posted": "2026-12-25T08:59:30Z"
-  },
-  {
-   "node": "990422",
-   "title": "Seiko 5 Sports SSK059K $450 @ Prouds",
-   "link": "https://www.ozbargain.com.au/node/990422",
-   "url": "https://www.prouds.com.au/seiko-5-sports-ssk059k-5007013-silver",
-   "votes": 19,
-   "votes_neg": 0,
-   "comments": 4,
-   "expiry": "",
-   "categories": [
-    "Fashion & Apparel",
-    "Boxing Day",
-    "Seiko",
-    "SSK059K"
-   ],
-   "posted": "2026-12-25T08:39:51Z"
-  },
-  {
-   "node": "990421",
-   "title": "10% off HOYTS Gift Cards @ HOYTS Gift Shop / HOYTS",
-   "link": "https://www.ozbargain.com.au/node/990421",
-   "url": "https://shop.hoyts.com.au/",
-   "votes": 5,
-   "votes_neg": 0,
-   "comments": 0,
-   "expiry": "2026-12-30T23:59:00+11:00",
-   "categories": [
-    "Entertainment",
-    "Boxing Day",
-    "Gift Card",
-    "Movie Ticket"
-   ],
-   "posted": "2026-12-25T08:22:10Z"
-  },
-  {
-   "node": "990419",
-   "title": "Armaf Club De Nuit Intense Eau De Toilette 105ml $36.99 + Delivery ($0 Prime/$59 Spend) @ Amazon AU (Excl. TAS, NT)",
-   "link": "https://www.ozbargain.com.au/node/990419",
-   "url": "https://www.amazon.com.au/dp/B00M3IFUMK?smid=ANEGB3WVEVKZB",
-   "votes": 50,
-   "votes_neg": 0,
-   "comments": 59,
-   "expiry": "",
-   "categories": [
-    "Health & Beauty",
-    "Armaf",
-    "Eau de Toilette",
-    "Fragrance"
-   ],
-   "posted": "2026-12-25T07:58:19Z"
-  },
-  {
-   "node": "990417",
-   "title": "The North Face Classic Down Jacket $140 Delivered @ The Iconic",
-   "link": "https://www.ozbargain.com.au/node/990417",
-   "url": "https://www.theiconic.com.au/classic-down-jacket-2592884.html",
-   "votes": 5,
-   "votes_neg": 0,
-   "comments": 5,
-   "expiry": "2026-12-30T00:00:00+11:00",
-   "categories": [
-    "Fashion & Apparel",
-    "Boxing Day"
-   ],
-   "posted": "2026-12-25T07:45:49Z"
-  },
-  {
-   "node": "990416",
-   "title": "[Android, Epic] Free - Calico @ Epic Games",
-   "link": "https://www.ozbargain.com.au/node/990416",
-   "url": "https://store.epicgames.com/p/calico-android-83faf9",
-   "votes": 100,
-   "votes_neg": 0,
-   "comments": 1,
-   "expiry": "2027-01-01T03:00:00+11:00",
-   "categories": [
-    "Gaming",
-    "Android App",
-    "Android Game",
-    "Calico (Video Game)",
-    "Epic App Store Game"
-   ],
-   "posted": "2026-12-25T07:36:37Z"
-  },
-  {
-   "node": "990415",
-   "title": "Sony Alpha 6700 $1,450.40 (after Cashback and HN Gift Card) + Delivery ($0 C&C/In-Store) @ Harvey Norman",
-   "link": "https://www.ozbargain.com.au/node/990415",
-   "url": "https://www.harveynorman.com.au/sony-alpha-6700-aps-c-e-mount-mirrorless-camera-body-only.html",
-   "votes": 7,
-   "votes_neg": 0,
-   "comments": 1,
-   "expiry": "2026-12-28T00:00:00+11:00",
-   "categories": [
-    "Electrical & Electronics",
-    "Boxing Day",
-    "Sony Alpha 6700"
-   ],
-   "posted": "2026-12-25T07:34:42Z"
-  },
-  {
-   "node": "990414",
-   "title": "Ninja CRISPi 4-in-1 Portable Glass Air Fryer $155 (RRP $299.99) Delivered @ Amazon AU (Excl. NT)",
-   "link": "https://www.ozbargain.com.au/node/990414",
-   "url": "https://www.amazon.com.au/dp/B0FLDV535Q?smid=ANEGB3WVEVKZB",
-   "votes": 7,
-   "votes_neg": 0,
-   "comments": 4,
-   "expiry": "",
-   "categories": [
-    "Electrical & Electronics",
-    "Air Fryer",
-    "Ninja",
-    "Ninja FN101"
-   ],
-   "posted": "2026-12-25T07:22:33Z"
-  },
-  {
-   "node": "990413",
-   "title": "Devanti 20L Motion Sensor Bin (White) $31.96 Delivered @ WOW Shopping",
-   "link": "https://www.ozbargain.com.au/node/990413",
-   "url": "https://wowshopping.com.au/products/devanti-20l-automatic-sensor-bin-touchless-rubbish-waste-bin-white-kitchen",
-   "votes": 1,
-   "votes_neg": 0,
-   "comments": 3,
-   "expiry": "2027-01-05T00:00:00+11:00",
-   "categories": [
-    "Home & Garden",
-    "Boxing Day",
-    "Devanti",
-    "Rubbish Bin"
-   ],
-   "posted": "2026-12-25T07:16:56Z"
-  },
-  {
-   "node": "990412",
-   "title": "Golden Circle Orange Fruit Drink Poppers 250ml 6 Pack $2.89 ($2.60 S&S) + Delivery ($0 Prime/$59 Spend) @ Amazon AU (Excl. NT)",
-   "link": "https://www.ozbargain.com.au/node/990412",
-   "url": "https://www.amazon.com.au/dp/B07ZFK6YZP?smid=ANEGB3WVEVKZB",
-   "votes": 9,
-   "votes_neg": 0,
-   "comments": 6,
-   "expiry": "2026-12-31T00:00:00+11:00",
-   "categories": [
-    "Groceries",
-    "Boxing Day",
-    "Fruit Drink",
-    "Golden Circle"
-   ],
-   "posted": "2026-12-25T07:13:52Z"
-  },
-  {
-   "node": "990409",
-   "title": "Boost Mobile: $7.50 Cashback on 110GB 28-Day Prepaid SIM for $15 (Was $49) @ TopCashback AU",
-   "link": "https://www.ozbargain.com.au/node/990409",
-   "url": "https://www.topcashback.com.au/boost-mobile/",
-   "votes": 10,
-   "votes_neg": 0,
-   "comments": 2,
-   "expiry": "2026-12-29T00:00:00+11:00",
-   "categories": [
-    "Mobile",
-    "Boost Mobile",
-    "Boost Mobile $49 Pre-Paid Sim Starter Kit",
-    "Boxing Day",
-    "Cashback"
-   ],
-   "posted": "2026-12-25T06:44:57Z"
-  },
-  {
-   "node": "990408",
-   "title": "Shark FlexBreeze Fan with Misting Attachment FA225 $179.99 Delivered + 25% Cashback via ShopBack @ SharkNinja",
-   "link": "https://www.ozbargain.com.au/node/990408",
-   "url": "https://sharkninja.com.au/products/shark-flexbreeze-fan-with-misting-attachment",
-   "votes": 57,
-   "votes_neg": 0,
-   "comments": 24,
-   "expiry": "2026-12-27T00:00:00+11:00",
-   "categories": [
-    "Electrical & Electronics",
-    "Christmas",
-    "Fan",
-    "Pedestal Fan",
-    "Shark (brand)"
-   ],
-   "posted": "2026-12-25T06:15:04Z"
-  },
-  {
-   "node": "990406",
-   "title": "Arnott's Marie Biscuits 250g $1.70 ($1.53 S&S), Butternut Snap Cookies $2.12 ($1.91 S&S) + Delivery ($0 Prime/$59+) @ Amazon AU",
-   "link": "https://www.ozbargain.com.au/node/990406",
-   "url": "https://www.amazon.com.au/dp/B00VTJ83EG",
-   "votes": 23,
-   "votes_neg": 0,
-   "comments": 5,
-   "expiry": "2026-12-25T18:38:18+11:00",
-   "categories": [
-    "Groceries",
-    "Arnott's",
-    "Arnott's Butternut Snap",
-    "Arnott's Choc Ripple",
-    "Arnott's Granita"
-   ],
-   "posted": "2026-12-25T06:02:45Z"
-  },
-  {
-   "node": "990405",
-   "title": "Spend $500 Get $500 ChatGPT Ads Credit for New Advertisers @ OpenAI",
-   "link": "https://www.ozbargain.com.au/node/990405",
-   "url": "https://openai.com/ads/holiday/",
-   "votes": 5,
-   "votes_neg": 0,
-   "comments": 4,
-   "expiry": "2027-01-01T00:00:00+11:00",
-   "categories": [
-    "Computing",
-    "Boxing Day"
-   ],
-   "posted": "2026-12-25T05:58:42Z"
-  },
-  {
-   "node": "990400",
-   "title": "[PC] TrayCade (10 Retro Arcade Game) - Free (Was $10.45) @ Microsoft Store",
-   "link": "https://www.ozbargain.com.au/node/990400",
-   "url": "https://apps.microsoft.com/detail/9p9hmlt279w4?gl=AU&hl=en-US",
-   "votes": 33,
-   "votes_neg": 0,
-   "comments": 0,
-   "expiry": "",
-   "categories": [
-    "Gaming",
-    "Boxing Day",
-    "PC Game",
-    "Video Game"
-   ],
-   "posted": "2026-12-25T04:07:27Z"
-  },
-  {
-   "node": "990399",
-   "title": "adidas Adizero Evo SL Woven 50th Anniversary Edition Mens Shoes $109.99 + Delivery ($0 C&C / $160 Order) @ The Athlete's Foot",
-   "link": "https://www.ozbargain.com.au/node/990399",
-   "url": "https://www.theathletesfoot.com.au/adizero-evo-sl-woven-50th-anniversary-edition-mens-core-black-bright-royal-gold-met.html",
-   "votes": 28,
-   "votes_neg": 0,
-   "comments": 18,
-   "expiry": "2026-12-29T00:00:00+11:00",
-   "categories": [
-    "Sports & Outdoors",
-    "adidas",
-    "adidas Adizero Evo SL",
-    "Boxing Day",
-    "Footwear"
-   ],
-   "posted": "2026-12-25T04:00:23Z"
-  },
-  {
-   "node": "990398",
-   "title": "Lexar Professional Silver GO 512GB microSDXC UHS-I V30 U3 A2 Memory Card $149 + Delivery ($0 C&C/ $150 Order) @ Centre Com",
-   "link": "https://www.ozbargain.com.au/node/990398",
-   "url": "https://www.centrecom.com.au/lexar-professional-silver-go-512gb-microsdxc-uhs-i-v30-u3-a2-memory-card",
-   "votes": 37,
-   "votes_neg": 0,
-   "comments": 16,
-   "expiry": "2026-12-27T10:00:00+11:00",
-   "categories": [
-    "Computing",
-    "512GB",
-    "Boxing Day",
-    "Lexar",
-    "Lexar Professional SILVER GO microSDXC UHS-I Card"
-   ],
-   "posted": "2026-12-25T03:59:14Z"
-  },
-  {
-   "node": "990394",
-   "title": "Telefunken 85\" 4K QLED Smart TV (T85UQ7700) $888 Delivered @ Appliances Online",
-   "link": "https://www.ozbargain.com.au/node/990394",
-   "url": "https://www.appliancesonline.com.au/product/telefunken-85-inch-4k-uhd-qled-smart-tv-t85uq7700-2026/",
-   "votes": 37,
-   "votes_neg": 0,
-   "comments": 21,
-   "expiry": "",
-   "categories": [
-    "Electrical & Electronics",
-    "85inch",
-    "Boxing Day",
-    "LCD TV",
-    "QLED TV"
-   ],
-   "posted": "2026-12-25T03:16:34Z"
   }
  ]
 }
