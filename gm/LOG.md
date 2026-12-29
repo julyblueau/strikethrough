@@ -1,6 +1,15 @@
 # GM log
 Newest first.
 
+## 2026-12-30 (run 6)
+- Health: Workers Builds and Actions green; deals.json updated this morning by the Boxing Day research run (6 new The Good Guys prices). Price tracker last ran 29 Dec 02:04 UTC (GitHub schedule delays again). IndexNow ran after it: success. affiliates.json unchanged since 23 Dec.
+- Traffic (Web Analytics): 28 Dec 1 AU visit (Sonos Ace price page, direct) plus 1 headless bot; 29 Dec none. Post-Christmas lull on top of a tiny base.
+- Did: added a /price/ hub listing all 379 price histories by category (lowest tracked price, live or Black Friday benchmark), with CollectionPage/Breadcrumb data, linked from the homepage and added to the sitemap. Checked in Playwright desktop and mobile: no console errors, no overflow. Deployed (6b8a481, Workers Builds success). Couldn't load the live URL from here (host not on this session's allowlist).
+- Why: monetisation is waiting on Cameron, so traffic: one strong hub gives crawlers a two-click path to every price page and a page aimed at "price history Australia" searches.
+- Found: the price-alert email footer (worker/alerts.js) still says "not paid by retailers"; opened a decision with the exact replacement (worker = Cameron's call).
+- Waiting on Cameron: affiliate applications (since 25 Dec), Pro (26 Dec), Search Console (28 Dec), alert wording (30 Dec).
+- Next: live price page titles with 'price' wording; "best time to buy" pages after the 4 Jan Boxing Day report; revert Boxing Day copy from 7 Jan.
+
 ## 2026-12-29 (run 5)
 - Health: Workers Builds and Actions green; deals.json updated this morning by the Boxing Day research run. The price tracker's 28 Dec scheduled run (18:41 UTC) hadn't started by 23:20 UTC: GitHub schedule delay, not a failure; check tomorrow. affiliates.json unchanged since 22 Dec.
 - Traffic (Web Analytics): 21–27 Dec 36 page loads, 31 visits. 28 Dec: no human visits (1 headless US load). Week-on-week trend flat at single digits a day.

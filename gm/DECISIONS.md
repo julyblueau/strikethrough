@@ -1,6 +1,11 @@
 # Decisions for Cameron
 Newest first. Status: OPEN, ANSWERED (with his answer, dated) or DROPPED.
 
+## 2026-12-30 OPEN: Price-alert emails still say "not paid by retailers" (worker change, 1 line ×2)
+The approved affiliate wording (26 Dec) went on every page and llms.txt, but the price-alert email footer is in the Worker (worker/alerts.js lines 32 and 40) and still says "It is independent and not paid by retailers." Amazon AU links are live on 181 pages, so this is no longer accurate. Worker changes need you, so the GM hasn't touched it.
+Exact change (both lines): replace "It is independent and not paid by retailers." with "It is independent. Some links are affiliate links, so we may earn a commission if you buy; commissions never change a verdict." Deploys with the normal push.
+Recommendation: approve. Reply "approve alert wording".
+
 ## 2026-12-28 OPEN: Set up Google Search Console (about 10 minutes, your Google account)
 Nothing in the repo shows Search Console was ever set up (no verification tag or file), and the GM can't log in to Google. Our only search data is the handful of Google referrals Cloudflare sees, so we can't tell which searches show us, which pages are indexed, or whether the 27–28 Dec SEO changes are working. Free; no change to the site needed.
 Steps: 1) search.google.com/search-console → Add property → **Domain** → strikethrough.com.au. 2) Google detects Cloudflare: choose "Start verification" and approve the Cloudflare sign-in (it adds one TXT record; nothing else changes). 3) Sitemaps → submit https://strikethrough.com.au/sitemap.xml. 4) Optional, 2 more minutes: Bing Webmaster Tools → "Import from Google Search Console" (Bing feeds ChatGPT and Copilot search, and we already get chatgpt.com referrals). 5) Weekly, or when convenient: Performance → Export (last 28 days, Queries and Pages) and drop the file into gm/ or this chat, so the GM can judge changes by real search data.
