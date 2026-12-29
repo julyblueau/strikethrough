@@ -141,9 +141,9 @@
       "date": "2026-11-27"
     },
     "RTL_PAGE": {
-      "name": "Retailer product pages (Strikethrough price tracker, 29 Dec)",
+      "name": "Retailer product pages (Strikethrough price tracker, 30 Dec)",
       "url": "https://strikethrough.com.au/method/",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "CROCS_CM": {
       "name": "Crocs AU Cyber Sale (product pages, checked 30 Nov)",
@@ -1484,34 +1484,6 @@
       "Navy. The newer Galaxy S26 is $1,098",
       "RTL_PAGE",
       "https://www.thegoodguys.com.au/samsung-galaxy-s25-256gb-navy-11901334136"
-    ],
-    [
-      "moto-edge-70-256",
-      "Motorola Edge 70 5G (256GB)",
-      "Motorola",
-      "Phones & Wearables",
-      "The Good Guys",
-      899,
-      599,
-      "none",
-      "",
-      "Bronze Green or Gadget Grey; online only",
-      "RTL_2612",
-      "https://www.thegoodguys.com.au/motorola-edge-70-5g-256gb-bronze-green-11901361284"
-    ],
-    [
-      "oura-ring-5",
-      "Oura Ring 5 (Silver)",
-      "Oura",
-      "Phones & Wearables",
-      "Myer",
-      649,
-      499,
-      "higher_before",
-      449.0,
-      "Was $449 on Black Friday. $499 is the lowest price shown; some sizes may cost more",
-      "RTL_2612",
-      "https://www.myer.com.au/p/oura-oura-ring-5-in-silver--jz90-61403-06"
     ],
     [
       "dyson-spot-scrub",

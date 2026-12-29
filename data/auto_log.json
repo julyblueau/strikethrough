@@ -1363,5 +1363,17 @@
   "change": "up",
   "from": 248.0,
   "to": 299.0
+ },
+ {
+  "date": "2026-12-30",
+  "deal": "moto-edge-70-256@The Good Guys",
+  "change": "retired",
+  "why": "not re-checked since 2026-12-26"
+ },
+ {
+  "date": "2026-12-30",
+  "deal": "oura-ring-5@Myer",
+  "change": "retired",
+  "why": "not re-checked since 2026-12-26"
  }
 ]
