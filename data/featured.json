@@ -1,8 +1,8 @@
 {
  "note": "Editor's picks for 'Today's best 3'. Use deal ids (product_key@Retailer). Picks that stop being a good deal are skipped automatically; empty slots fill from the ranking.",
- "updated": "2026-12-27",
+ "updated": "2026-12-30",
  "ids": [
-  "lg-75-qned86b@The Good Guys",
+  "lg-65-c6@The Good Guys",
   "dyson-spot-scrub@Dyson AU",
   "pixel-11@Kogan"
  ]

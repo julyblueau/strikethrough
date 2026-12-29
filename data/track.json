@@ -975,13 +975,9 @@
   "url": "https://www.jbhifi.com.au/products/nutribullet-portable-blender-black"
  },
  "nutribullet-portable@The Good Guys": {
-  "auto": true,
-  "checked": "2026-11-29",
   "url": "https://www.thegoodguys.com.au/nutribullet-portable-blender-black-nb07400k"
  },
  "nutribullet-turbo-ultimate@The Good Guys": {
-  "auto": true,
-  "checked": "2026-11-29",
   "url": "https://www.thegoodguys.com.au/nutribullet-turbo-ultimate-pack-black-nbt07400-1009ak"
  },
  "oura-ring-5@JB Hi-Fi": {
@@ -1490,5 +1486,17 @@
  "westinghouse-600-oven@Harvey Norman": {
   "seen": null,
   "tried": "2026-11-30"
+ },
+ "philips-na381-flexdraw@The Good Guys": {
+  "url": "https://www.thegoodguys.com.au/philips-10-litre-3000-series-flex-draw-xxxl-air-fryer-na38110"
+ },
+ "ninja-slushi-max@The Good Guys": {
+  "url": "https://www.thegoodguys.com.au/ninja-slushi-max-smart-frozen-drink-maker-cyberspace-fs605blanz"
+ },
+ "ninja-detect-duo-tb301@The Good Guys": {
+  "url": "https://www.thegoodguys.com.au/ninja-detect-power-blender-duo-black-tb301"
+ },
+ "bose-sport-open@The Good Guys": {
+  "url": "https://www.thegoodguys.com.au/bose-sport-open-earbuds-black-901149-0010"
  }
 }

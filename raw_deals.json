@@ -229,6 +229,11 @@
       "name": "Retailer sale and product pages – Boxing Day (checked 28 Dec)",
       "url": "https://www.thegoodguys.com.au/deals/boxing-day-dyson",
       "date": "2026-12-28"
+    },
+    "RTL_3012": {
+      "name": "Retailer sale and product pages – Boxing Day (checked 30 Dec)",
+      "url": "https://www.thegoodguys.com.au/buy/popular-boxing-day-deals",
+      "date": "2026-12-30"
     }
   },
   "house_brands": {
@@ -1787,6 +1792,90 @@
       "Grey, Wi-Fi. Was $299 on Black Friday",
       "RTL_PAGE",
       "https://www.bigw.com.au/product/samsung-galaxy-tab-a11-wifi-128gb-grey/p/6057725"
+    ],
+    [
+      "nutribullet-turbo-ultimate",
+      "NutriBullet Turbo Ultimate Pack",
+      "NutriBullet",
+      "Kitchen Appliances",
+      "The Good Guys",
+      129,
+      99,
+      "higher_before",
+      98.0,
+      "Black. Was $98 on Black Friday; deal ends 6 Jan",
+      "RTL_PAGE",
+      "https://www.thegoodguys.com.au/nutribullet-turbo-ultimate-pack-black-nbt07400-1009ak"
+    ],
+    [
+      "nutribullet-portable",
+      "NutriBullet Portable Blender (Black)",
+      "NutriBullet",
+      "Kitchen Appliances",
+      "The Good Guys",
+      79,
+      39,
+      "higher_before",
+      38.0,
+      "Was $38 on Black Friday; deal ends 6 Jan",
+      "RTL_PAGE",
+      "https://www.thegoodguys.com.au/nutribullet-portable-blender-black-nb07400k"
+    ],
+    [
+      "philips-na381-flexdraw",
+      "Philips 3000 Series 10L Flex Draw XXXL Air Fryer (NA381/10)",
+      "Philips",
+      "Kitchen Appliances",
+      "The Good Guys",
+      349,
+      198,
+      "none",
+      "",
+      "Deal ends 3 Jan",
+      "RTL_PAGE",
+      "https://www.thegoodguys.com.au/philips-10-litre-3000-series-flex-draw-xxxl-air-fryer-na38110"
+    ],
+    [
+      "ninja-slushi-max",
+      "Ninja Slushi Max Smart Frozen Drink Maker (FS605)",
+      "Ninja",
+      "Kitchen Appliances",
+      "The Good Guys",
+      465,
+      398,
+      "none",
+      "",
+      "Cyberspace; deal ends 7 Jan",
+      "RTL_PAGE",
+      "https://www.thegoodguys.com.au/ninja-slushi-max-smart-frozen-drink-maker-cyberspace-fs605blanz"
+    ],
+    [
+      "ninja-detect-duo-tb301",
+      "Ninja Detect Duo Power Blender Pro + Single Serve (TB301)",
+      "Ninja",
+      "Kitchen Appliances",
+      "The Good Guys",
+      229,
+      148,
+      "none",
+      "",
+      "Black; deal ends 7 Jan",
+      "RTL_PAGE",
+      "https://www.thegoodguys.com.au/ninja-detect-power-blender-duo-black-tb301"
+    ],
+    [
+      "bose-sport-open",
+      "Bose Sport Open Earbuds",
+      "Bose",
+      "Headphones & Audio",
+      "The Good Guys",
+      349,
+      295,
+      "none",
+      "",
+      "Black; deal ends 31 Dec",
+      "RTL_PAGE",
+      "https://www.thegoodguys.com.au/bose-sport-open-earbuds-black-901149-0010"
     ]
   ],
   "community": {
