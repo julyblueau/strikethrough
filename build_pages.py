@@ -471,6 +471,56 @@ for cat, items in ended_by_cat.items():
     lastmod[urls[-1]] = max(TEMPLATE_DATE, max(b["seen"] for _, b in items))
 ended_cats = {slugify(c) for c in ended_by_cat}
 
+# ---- /price/ hub (GM, 30 Dec 2026): every price history on one crawlable page, by category ----
+hub = {}
+for k, rs in by_key.items():
+    b = min(rs, key=lambda r: r["now"])
+    hub.setdefault(b["category"], []).append((b["product"], k, b["now"], b["retailer"], True))
+for cat, items in ended_by_cat.items():
+    for k, b in items:
+        hub.setdefault(cat, []).append((b["product"], k, b["now"], b["retailer"], False))
+n_hub = sum(len(v) for v in hub.values())
+n_live_hub = sum(1 for v in hub.values() for x in v if x[4])
+hub_secs = []
+for cat in sorted(hub):
+    items = sorted(hub[cat], key=lambda x: x[0].lower())
+    cards = "".join(f'<a href="/price/{e(k)}/">{e(n)}<b>{money(p)} at {e(st)}</b>'
+                    f'<span class="m">{"On sale now" if live else "Lowest tracked, Black Friday 2026"}</span></a>'
+                    for n, k, p, st, live in items)
+    hub_secs.append(f'<h2 class="s" id="{slugify(cat)}"><a href="/deals/{slugify(cat)}/">{e(cat)}</a> '
+                    f'<span class="m">({len(items)})</span></h2><div class="rel">{cards}</div>')
+jump = " · ".join(f'<a href="#{slugify(c)}">{e(c)}</a>' for c in sorted(hub))
+hub_title = "Price History Australia: Lowest Tracked Prices | Strikethrough"
+hub_desc = clip(f"Price history for {n_hub} products sold in Australia: the lowest price we've tracked for each, "
+                f"across TVs, vacuums, headphones, phones, appliances and more. {n_live_hub} are on sale now. Last checked {latest_h}.")
+hub_ld = json.dumps([{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Price history Australia",
+                      "url": f"{SITE}/price/", "description": hub_desc},
+                     {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+                         {"@type": "ListItem", "position": 1, "name": "Strikethrough", "item": f"{SITE}/"},
+                         {"@type": "ListItem", "position": 2, "name": "Price history", "item": f"{SITE}/price/"}]}],
+                    ensure_ascii=False).replace("</", "<\\/")
+(price_dir / "index.html").write_text(f"""<!DOCTYPE html>
+<html lang="en-AU"><head><meta charset="utf-8">
+{GTM_HEAD}
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(hub_title)}</title><meta name="description" content="{e(hub_desc)}">{head_common()}
+<link rel="canonical" href="{SITE}/price/"><meta property="og:title" content="{e(hub_title)}"><meta property="og:description" content="{e(hub_desc)}"><meta property="og:type" content="website"><meta property="og:url" content="{SITE}/price/">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>{CSS}.rel .m{{display:block;font-size:12px;margin-top:2px}}h2.s a{{text-decoration:none}}</style>
+<script type="application/ld+json">{hub_ld}</script></head><body>
+{GTM_BODY}<div class="w">
+<a class="logo" href="/">Strike<s>through</s></a>
+<nav class="bc" aria-label="Breadcrumb"><a href="/">Home</a> › <span>Price history</span></nav>
+<h1>Price history, Australia</h1>
+<p class="lede">The lowest price we've tracked for {n_hub} products at Australian stores. {n_live_hub} are on sale now and re-checked every morning; the rest are Black Friday 2026 prices, kept as a benchmark for the next sale.</p>
+<a class="cta" href="/#deals">See deals on sale now</a>
+<p class="m">{jump}</p>
+{''.join(hub_secs)}
+<p class="fine">Prices last checked {e(latest_h)} for deals on sale now; ended prices are as last checked during the sale. Strikethrough is independent. Some links are affiliate links, so we may earn a commission if you buy; commissions never change a verdict or a score. <a href="/method/">Method</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/contact/">Contact &amp; corrections</a></p>
+</div></body></html>""")
+urls.insert(1, f"{SITE}/price/")
+lastmod[f"{SITE}/price/"] = latest
+
 # remove product pages that are no longer tracked
 for d in price_dir.iterdir():
     if d.is_dir() and d.name not in made:
@@ -485,7 +535,8 @@ top_keys = sorted(by_key, key=lambda k: -max(x["score"] for x in by_key[k]))[:24
 links = ('<details class="fl"><summary>Browse deals by category</summary><p>'
          + " · ".join(f'<a href="/deals/{slugify(c)}/">{e(c)}</a>' for c in cats) + '</p></details>'
          + '<details class="fl"><summary>Popular price checks</summary><p>'
-         + " · ".join(f'<a href="/price/{e(k)}/">{e(by_key[k][0]["product"])}</a>' for k in top_keys) + '</p></details>')
+         + " · ".join(f'<a href="/price/{e(k)}/">{e(by_key[k][0]["product"])}</a>' for k in top_keys)
+         + f' · <a href="/price/">All {n_hub} price histories</a></p></details>')
 ng = sum(1 for r in rows if LABEL.get(r["verdict"], ("", ""))[1] == "good")
 nf = sum(1 for r in rows if LABEL.get(r["verdict"], ("", ""))[1] == "flag")
 nret = len({r["retailer"] for r in rows})
