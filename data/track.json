@@ -23,7 +23,7 @@
   "seen": [
    "(no sitemap match in 0 urls)"
   ],
-  "tried": "2026-11-30"
+  "tried": "2026-12-29"
  },
  "airpods-pro-3@The Good Guys": {
   "checked": "2026-12-21",
@@ -56,6 +56,10 @@
   "auto": true,
   "checked": "2026-11-29",
   "url": "https://www.jbhifi.com.au/products/blink-outdoor-4-security-camera-black-5-pack"
+ },
+ "bose-qc-ultra-2@JB Hi-Fi": {
+  "checked": "2026-12-29",
+  "url": "https://www.jbhifi.com.au/products/bose-quietcomfort-ultra-noise-cancelling-headphones-gen-2-black"
  },
  "bose-tv-speaker@JB Hi-Fi": {
   "auto": true,
@@ -186,7 +190,7 @@
  },
  "dyson-airstrait@Dyson AU": {
   "seen": null,
-  "tried": "2026-12-27"
+  "tried": "2026-12-29"
  },
  "dyson-airstrait@The Good Guys": {
   "checked": "2026-12-23",
@@ -214,7 +218,7 @@
  },
  "dyson-airwrap-origin@Dyson AU": {
   "seen": null,
-  "tried": "2026-12-27"
+  "tried": "2026-12-29"
  },
  "dyson-clean-wash-hygiene@Dyson AU": {
   "seen": null,
@@ -238,7 +242,7 @@
  },
  "dyson-pencilwash@Dyson AU": {
   "seen": null,
-  "tried": "2026-12-27"
+  "tried": "2026-12-29"
  },
  "dyson-pencilwash@The Good Guys": {
   "checked": "2026-12-28",
@@ -246,7 +250,7 @@
  },
  "dyson-r2-nurovi@Dyson AU": {
   "seen": null,
-  "tried": "2026-12-27"
+  "tried": "2026-12-29"
  },
  "dyson-r2-nurovi@The Good Guys": {
   "checked": "2026-12-28",
@@ -254,7 +258,7 @@
  },
  "dyson-spot-scrub@Dyson AU": {
   "seen": null,
-  "tried": "2026-12-27"
+  "tried": "2026-12-29"
  },
  "dyson-spot-scrub@JB Hi-Fi": {
   "checked": "2026-12-20",
@@ -262,7 +266,7 @@
  },
  "dyson-supersonic-nural@Dyson AU": {
   "seen": null,
-  "tried": "2026-12-27"
+  "tried": "2026-12-29"
  },
  "dyson-supersonic-nural@The Good Guys": {
   "checked": "2026-12-23",
@@ -270,7 +274,7 @@
  },
  "dyson-supersonic@Dyson AU": {
   "seen": null,
-  "tried": "2026-12-27"
+  "tried": "2026-12-29"
  },
  "dyson-supersonic@The Good Guys": {
   "checked": "2026-12-28",
@@ -278,7 +282,7 @@
  },
  "dyson-v10-konical@Dyson AU": {
   "seen": null,
-  "tried": "2026-12-27"
+  "tried": "2026-12-29"
  },
  "dyson-v10-konical@The Good Guys": {
   "checked": "2026-12-28",
@@ -286,7 +290,7 @@
  },
  "dyson-v15-detect-abs-dok@Dyson AU": {
   "seen": null,
-  "tried": "2026-12-27"
+  "tried": "2026-12-29"
  },
  "dyson-v15-detect-absolute@The Good Guys": {
   "checked": "2026-12-23",
@@ -317,7 +321,7 @@
  },
  "dyson-v8-cyclone@Dyson AU": {
   "seen": null,
-  "tried": "2026-12-27"
+  "tried": "2026-12-29"
  },
  "dyson-v8-cyclone@The Good Guys": {
   "auto": true,
@@ -452,7 +456,7 @@
   "seen": [
    "(no sitemap match in 0 urls)"
   ],
-  "tried": "2026-11-30"
+  "tried": "2026-12-29"
  },
  "galaxy-tab-a11-plus@JB Hi-Fi": {
   "rejected": "https://www.jbhifi.com.au/products/samsung-galaxy-tab-a11-11-5g-128gb-grey",
@@ -991,7 +995,7 @@
   "seen": [
    "(no sitemap match in 0 urls)"
   ],
-  "tried": "2026-12-27"
+  "tried": "2026-12-29"
  },
  "philips-2000-airfryer@JB Hi-Fi": {
   "rejected": "https://www.jbhifi.com.au/products/philips-2000-series-6-2l-air-fryer-xl-black",
@@ -1028,7 +1032,7 @@
  },
  "pixel-11-pro-xl@Kogan": {
   "seen": null,
-  "tried": "2026-12-27"
+  "tried": "2026-12-29"
  },
  "pixel-11-pro@JB Hi-Fi": {
   "checked": "2026-12-25",
@@ -1040,7 +1044,7 @@
  },
  "pixel-11@Kogan": {
   "seen": null,
-  "tried": "2026-12-27"
+  "tried": "2026-12-29"
  },
  "pixel-buds-pro-2@JB Hi-Fi": {
   "url": "https://jbhifi.com.au/products/google-pixel-buds-pro-2-hazel"
@@ -1486,9 +1490,5 @@
  "westinghouse-600-oven@Harvey Norman": {
   "seen": null,
   "tried": "2026-11-30"
- },
- "bose-qc-ultra-2@JB Hi-Fi": {
-  "checked": "2026-12-29",
-  "url": "https://www.jbhifi.com.au/products/bose-quietcomfort-ultra-noise-cancelling-headphones-gen-2-black"
  }
 }
