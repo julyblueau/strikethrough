@@ -3,7 +3,8 @@
 ## Goal
 Revenue for Cameron. Revenue = visitors × share who click out to a retailer × share of those clicks on a paid affiliate link × commission. Today the last factor is ~0.
 
-## Where things stand (30 Dec 2026, GM run 6)
+## Where things stand (31 Dec 2026, GM run 7)
+- 31 Dec: new /sales-calendar/ page (strikethrough.com.au/sales-calendar/): crawlable 2027 sale dates (EOFY, Click Frenzy, Prime Day, Singles Day, Black Friday 26 Nov 2027) with FAQ data, live Boxing Day deal count and Black Friday 2026 results; linked from the homepage and in the sitemap. Aims at January 'sales calendar 2027' / 'when is Black Friday 2027' searches. No human visits seen 29–30 Dec.
 - 30 Dec: new /price/ hub (strikethrough.com.au/price/): all 379 price histories on one crawlable page by category, lowest tracked price each, linked from the homepage and in the sitemap; aims at "price history Australia" searches. Found the alert emails still say "not paid by retailers": decision opened (worker change).
 - Traffic is near zero after Christmas: 28 Dec 1 AU visit (Sonos Ace price page, direct), 29 Dec none.
 - 29 Dec: sitemap lastmod is now each page's real content date (88 live pages dated by last price check; 305 ended pages 28 Dec; fixed pages their own dates), instead of the build date on all 398. New read-only IndexNow workflow pings Bing/Yandex with changed pages after each price tracker run (Bing feeds ChatGPT search and Copilot; we already get chatgpt.com referrals). No sign-up needed: a key file proves ownership. Google still needs Search Console (decision open).
@@ -30,9 +31,10 @@ Monetisation (main focus)
 Traffic (standing second priority, Cameron 26 Dec)
 4. SEO: Search Console (decision open 28 Dec, needs Cameron). Sitemap dates + IndexNow done 29 Dec: check Bing referrals and chatgpt.com/copilot referrals weekly. Next: live price pages' titles with 'price' wording; "best time to buy <category>" pages once the 4 Jan Boxing Day report gives a second season of data.
 5. PR: finalise the Boxing Day vs Black Friday media pitch (reminder 27 Dec) and build an outlet/journalist list for Cameron to send to; the 4 Jan research run offers the "Boxing Day vs Black Friday" report page, which is the hook.
-6. Housekeeping: revert Boxing Day copy from 7 Jan (REFRESH.md).
+6. Housekeeping: revert Boxing Day copy from 7 Jan (REFRESH.md). After 6 Jan the calendar's Boxing Day row shows 'Ended': add Boxing Day 2027 (26 Dec 2027) and any announced Click Frenzy dates to build_calendar.py.
+7. Calendar data gaps: the calendar has no Australia Day or Amazon Prime Big Deal Days (Oct) rows; add once dates are sourced.
 
-Done: /price/ hub (30 Dec); footer affiliate wording sitewide (26 Dec); real sitemap dates + IndexNow (29 Dec); ended-page retitle for price searches (27 Dec, 296 pages); internal links to every ended price page (28 Dec). Measure Google landings to /price/ pages week by week.
+Done: /sales-calendar/ (31 Dec); /price/ hub (30 Dec); footer affiliate wording sitewide (26 Dec); real sitemap dates + IndexNow (29 Dec); ended-page retitle for price searches (27 Dec, 296 pages); internal links to every ended price page (28 Dec). Measure Google landings to /price/ pages week by week.
 Next traffic idea: live price pages' titles ('<name>: $X at <store>') could get the same 'price' wording once the ended-page test shows a result.
 
 ## Media contacts (sourced 27 Dec 2026, published addresses only unless marked)
@@ -56,4 +58,4 @@ Also worth adding later: outbound clicks (GA4 events or a click-count endpoint) 
 | 7 Dec–13 Dec | ~10 | ~150 | — | 130 automated US loads on 7 Dec |
 | 14 Dec–20 Dec | ~10 | ~10 | — | |
 | 21 Dec–27 Dec | 31 (all, unsampled read 28 Dec) | 36 | 7 (5 AU) | Google landings all on ended-deal /price/ pages (Philips air fryer ×2, Moto Edge ×2, Samsung M90H, Nutribullet, Tineco). Also 1 chatgpt.com, 1 LinkedIn. Boxing Day copy 25 Dec; retailer links on ended pages 26 Dec; ended pages retitled 27 Dec |
-| 28 Dec–3 Jan | 1 so far (28–29 Dec) | 2 (1 headless bot) | 0 | Read 30 Dec 10am AEDT. 28 Dec: 1 AU visit, /price/sonos-ace/, direct. Sitemap dates + IndexNow 29 Dec; /price/ hub 30 Dec |
+| 28 Dec–3 Jan | 1 so far (28–30 Dec) | 2 (1 headless bot) | 0 | Read 31 Dec 10am AEDT (sampled): nothing 29–30 Dec. /sales-calendar/ 31 Dec. 28 Dec: 1 AU visit, /price/sonos-ace/, direct. Sitemap dates + IndexNow 29 Dec; /price/ hub 30 Dec |

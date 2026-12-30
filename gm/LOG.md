@@ -1,6 +1,14 @@
 # GM log
 Newest first.
 
+## 2026-12-31 (run 7)
+- Health: Workers Builds and Actions green; deals.json updated this morning by the Boxing Day research run (7 new The Good Guys prices, 15 ended deals removed). Price tracker last ran 29 Dec 23:55 UTC; 30 Dec scheduled run not started yet (GitHub delay). affiliates.json unchanged since 25 Dec.
+- Traffic (Web Analytics, sampled): no human visits 29–30 Dec; week so far 1 visit (28 Dec).
+- Did: added /sales-calendar/ ("Australian sales calendar 2027"): the homepage calendar is drawn by JavaScript, so search engines saw no sale dates. The new static page lists every event in data/calendar.json with status, what usually drops, our live Boxing Day count and Black Friday 2026 results (421 checked, 110 at/near lowest tracked, 82 with a catch), plus FAQ structured data per event. Linked from the homepage calendar section and SEO links; in the sitemap. Playwright desktop + mobile: no console errors, no overflow. Deployed (dcf3b7a, Workers Builds success).
+- Why: monetisation still waits on Cameron; January is when people search next year's sale dates, and no other page of ours targets that.
+- Waiting on Cameron: affiliate applications (since 25 Dec), Pro (26 Dec), Search Console (28 Dec), alert wording (30 Dec).
+- Next: after 6 Jan add Boxing Day 2027 and any announced dates to build_calendar.py; revert Boxing Day copy from 7 Jan; "best time to buy" pages after the 4 Jan report.
+
 ## 2026-12-30 (run 6)
 - Health: Workers Builds and Actions green; deals.json updated this morning by the Boxing Day research run (6 new The Good Guys prices). Price tracker last ran 29 Dec 02:04 UTC (GitHub schedule delays again). IndexNow ran after it: success. affiliates.json unchanged since 23 Dec.
 - Traffic (Web Analytics): 28 Dec 1 AU visit (Sonos Ace price page, direct) plus 1 headless bot; 29 Dec none. Post-Christmas lull on top of a tiny base.
