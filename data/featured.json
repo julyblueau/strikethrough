@@ -1,9 +1,9 @@
 {
  "note": "Editor's picks for 'Today's best 3'. Use deal ids (product_key@Retailer). Picks that stop being a good deal are skipped automatically; empty slots fill from the ranking.",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "ids": [
   "lg-65-c6@The Good Guys",
-  "dyson-spot-scrub@Dyson AU",
-  "pixel-11@Kogan"
+  "ecovacs-t50-pro-omni@JB Hi-Fi",
+  "breville-barista-pro@The Good Guys"
  ]
 }
