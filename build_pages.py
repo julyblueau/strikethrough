@@ -521,6 +521,97 @@ hub_ld = json.dumps([{"@context": "https://schema.org", "@type": "CollectionPage
 urls.insert(1, f"{SITE}/price/")
 lastmod[f"{SITE}/price/"] = latest
 
+# ---- /sales-calendar/ (GM, 31 Dec 2026): crawlable sale calendar for "sales calendar 2027", ----
+# "when is Black Friday 2027" and "EOFY sales 2027" searches. Built from data/calendar.json
+# (build_calendar.py) and our own deal data; the homepage calendar is drawn by JavaScript.
+import datetime as _dt
+CAL_DATE = "2026-12-31"
+_cal = json.loads((HERE / "data" / "calendar.json").read_text())["rows"]
+_today = _dt.date.fromisoformat(latest)
+_arch = json.loads(_arch_path.read_text())["rows"] if _arch_path.exists() else []
+_bf_good = sum(1 for r in _arch if LABEL.get(r["verdict"], ("", ""))[1] == "good")
+_bf_flag = sum(1 for r in _arch if LABEL.get(r["verdict"], ("", ""))[1] == "flag")
+_live_good = sum(1 for r in rows if LABEL.get(r["verdict"], ("", ""))[1] == "good")
+
+
+def _d(s):
+    return _dt.date.fromisoformat(s) if s else None
+
+
+def _fmt(d):
+    return d.strftime("%a %-d %B %Y")
+
+
+cal_rows, cal_qas = [], []
+for ev in _cal:
+    s, en = _d(ev["start"]), _d(ev["end"])
+    if s and en and s <= _today <= en:
+        status = '<span class="good">On now</span>'
+    elif en and en < _today:
+        status = "Ended"
+    elif s:
+        status = _fmt(s) + (f" – {_fmt(en)}" if en and en != s else "")
+    else:
+        status = "Dates TBC"
+    note = ""
+    if ev["event"].startswith("Boxing Day") and status.startswith("<span"):
+        note = (f'<br><span class="m">We\'re tracking {len(rows)} deals now; {_live_good} are the lowest price we\'ve tracked or close to it. '
+                f'<a href="/#deals">See them</a></span>')
+    if ev["event"].startswith("Black Friday") and _arch:
+        note = (f'<br><span class="m">Last year we checked {len(_arch)} Black Friday 2026 deals: {_bf_good} were at or near the lowest price we tracked, '
+                f'{_bf_flag} had a catch. <a href="/report/black-friday-2026/">Read the report</a></span>')
+    cal_rows.append(f'<tr><td><b>{e(ev["event"])}</b>{note}</td><td>{e(ev["when"])}</td><td>{e(ev["what"])}</td><td class="n">{status}</td></tr>')
+    if s and ev["fixed"] and (not en or en >= _today):
+        yr = s.year
+        if s == en or not en:
+            a = f"{ev['event']} {yr} falls on {_fmt(s)}."
+        else:
+            a = f"{ev['event']} {yr} runs from {_fmt(s)} to {_fmt(en)}."
+        a += f" Expect discounts on {ev['what'][0].lower() + ev['what'][1:]}."
+        qn = {"Boxing Day sales": "are the Boxing Day sales", "End of financial year (EOFY)": "are the EOFY sales",
+              "Black Friday & Cyber Monday": "are Black Friday and Cyber Monday"}.get(ev["event"], "is " + ev["event"])
+        cal_qas.append((f"When {qn} {yr} in Australia?", a))
+    elif not s:
+        cal_qas.append((f"When is {ev['event']} {_today.year + (1 if _today.month == 12 else 0)} in Australia?",
+                        f"{ev['when']}. Retailers announce the exact dates a few weeks ahead; this page shows them once they're confirmed."))
+cal_qas.append(("How do I know if a sale price is a real discount?",
+                "Compare the sale price with what the product sold for recently at the same store and at other Australian stores, "
+                "not only with the was-price on the ticket. Strikethrough does this for every deal it lists and explains each verdict on the product's price page."))
+cal_title = "Australian Sales Calendar 2027: Sale Dates and What to Buy | Strikethrough"
+cal_desc = clip("Australia's big sales for 2027 in one place: Boxing Day, Click Frenzy, EOFY in June, Amazon Prime Day, "
+                "Singles Day and Black Friday (Fri 26 November 2027), with what usually goes on sale.")
+cal_ld = json.dumps([{"@context": "https://schema.org", "@type": "WebPage", "name": "Australian sales calendar 2027",
+                      "url": f"{SITE}/sales-calendar/", "description": cal_desc, "dateModified": CAL_DATE},
+                     {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+                         {"@type": "ListItem", "position": 1, "name": "Strikethrough", "item": f"{SITE}/"},
+                         {"@type": "ListItem", "position": 2, "name": "Sales calendar", "item": f"{SITE}/sales-calendar/"}]},
+                     faq_ld(cal_qas)], ensure_ascii=False).replace("</", "<\\/")
+_cal_dir = HERE / "sales-calendar"
+_cal_dir.mkdir(exist_ok=True)
+(_cal_dir / "index.html").write_text(f"""<!DOCTYPE html>
+<html lang="en-AU"><head><meta charset="utf-8">
+{GTM_HEAD}
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(cal_title)}</title><meta name="description" content="{e(cal_desc)}">{head_common()}
+<link rel="canonical" href="{SITE}/sales-calendar/"><meta property="og:title" content="{e(cal_title)}"><meta property="og:description" content="{e(cal_desc)}"><meta property="og:type" content="website"><meta property="og:url" content="{SITE}/sales-calendar/">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>{CSS}td .m{{display:inline-block;margin-top:4px}}@media(max-width:600px){{.cal thead{{display:none}}.cal tr{{display:block;border-bottom:1px solid var(--line);padding:8px 0}}.cal td{{display:block;border:0;padding:3px 0}}}}</style>
+<script type="application/ld+json">{cal_ld}</script></head><body>
+{GTM_BODY}<div class="w">
+<a class="logo" href="/">Strike<s>through</s></a>
+<nav class="bc" aria-label="Breadcrumb"><a href="/">Home</a> › <span>Sales calendar</span></nav>
+<h1>Australian sales calendar 2027</h1>
+<p class="lede">The big sale events in Australia over the next year, and what usually goes on sale in each. Some dates are fixed by the calendar; the rest are set by retailers a few weeks ahead, so we show the usual month until they're announced.</p>
+<a class="cta" href="/#deals">See deals on sale now</a><a class="cta ghost" href="/price/">Price history</a>
+<table class="cal"><thead><tr><th>Sale</th><th>When</th><th>What usually drops</th><th>Dates</th></tr></thead><tbody>{''.join(cal_rows)}</tbody></table>
+<h2 class="s">Before you buy in a sale</h2>
+<p class="m" style="font-size:15px;max-width:70ch">A was-price on a ticket tells you what the store says it charged, not what the product usually sells for. We check each deal against its recent price at the same store and at other Australian stores, so you can see whether a sale price is the lowest it has been. Look up any product in our <a href="/price/">price histories</a>, or browse deals by category: {" · ".join(f'<a href="/deals/{slugify(c)}/">{e(c)}</a>' for c in cats)}.</p>
+{faq_html(cal_qas)}
+<p class="fine">Sale dates as known on {_fmt(_dt.date.fromisoformat(CAL_DATE))}; deal counts as last checked {e(latest_h)}. Strikethrough is independent. Some links are affiliate links, so we may earn a commission if you buy; commissions never change a verdict or a score. <a href="/method/">Method</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/contact/">Contact &amp; corrections</a></p>
+</div></body></html>""")
+urls.insert(2, f"{SITE}/sales-calendar/")
+lastmod[f"{SITE}/sales-calendar/"] = max(CAL_DATE, latest)
+
 # remove product pages that are no longer tracked
 for d in price_dir.iterdir():
     if d.is_dir() and d.name not in made:
@@ -536,7 +627,7 @@ links = ('<details class="fl"><summary>Browse deals by category</summary><p>'
          + " · ".join(f'<a href="/deals/{slugify(c)}/">{e(c)}</a>' for c in cats) + '</p></details>'
          + '<details class="fl"><summary>Popular price checks</summary><p>'
          + " · ".join(f'<a href="/price/{e(k)}/">{e(by_key[k][0]["product"])}</a>' for k in top_keys)
-         + f' · <a href="/price/">All {n_hub} price histories</a></p></details>')
+         + f' · <a href="/price/">All {n_hub} price histories</a> · <a href="/sales-calendar/">Sales calendar 2027</a></p></details>')
 ng = sum(1 for r in rows if LABEL.get(r["verdict"], ("", ""))[1] == "good")
 nf = sum(1 for r in rows if LABEL.get(r["verdict"], ("", ""))[1] == "flag")
 nret = len({r["retailer"] for r in rows})
