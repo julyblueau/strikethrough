@@ -20,8 +20,8 @@ aff = json.loads((HERE / "affiliates.json").read_text()) if (HERE / "affiliates.
 _live_keys = {r["product_key"] for r in rows}
 _arch_path = HERE / "data" / "season-2026" / "deals.json"
 ENDED_BY_CAT = {}
+_ak = {}  # product_key -> Black Friday 2026 rows (also used on live price pages, GM 1 Jan 2027)
 if _arch_path.exists():
-    _ak = {}
     for _r in json.loads(_arch_path.read_text())["rows"]:
         _ak.setdefault(_r["product_key"], []).append(_r)
     for _k, _rs in _ak.items():
@@ -116,7 +116,7 @@ h1{font-family:"Inter Tight",Inter,sans-serif;font-weight:700;font-size:clamp(34
 table{width:100%;border-collapse:collapse;margin:14px 0;font-size:15px}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line)}th{color:var(--mute);font-weight:500;font-size:13px}td.n{white-space:nowrap;font-variant-numeric:tabular-nums}
 .sum{border:1px solid var(--line);background:var(--card);border-radius:20px;padding:16px 18px;margin:8px 0 18px}.sum .big{font-family:"Inter Tight",Inter,sans-serif;font-weight:700;font-size:34px}
 h2.s{font-size:20px;margin:30px 0 6px}.qa{border-bottom:1px solid var(--line);padding:10px 0}.qa summary{cursor:pointer;font-weight:600;list-style:none}.qa summary::-webkit-details-marker{display:none}.qa summary::after{content:" +";color:var(--mute)}.qa[open] summary::after{content:" –"}.qa p{color:var(--mute);margin:8px 0 2px}.rel{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin-top:10px}.rel a{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:10px 12px;text-decoration:none;font-size:14px}.rel b{display:block;font-size:16px;margin-top:2px}
-@media(max-width:600px){.d{grid-template-columns:72px minmax(0,1fr)}.pic{width:72px;height:56px}.p{grid-column:2;text-align:left}}"""
+@media(max-width:600px){table{font-size:14px}th,td{padding:8px 5px}.d{grid-template-columns:72px minmax(0,1fr)}.pic{width:72px;height:56px}.p{grid-column:2;text-align:left}}"""
 
 cats = sorted({r["category"] for r in rows})
 latest = max(r["seen"] for r in rows)
@@ -287,6 +287,34 @@ for key, rs in by_key.items():
         first = __import__("datetime").date.fromisoformat(hist[0][0][:10]).strftime("%-d %B")
         hnote = (f'<p class="m">We have tracked {e(best["retailer"])}\'s price since {first}: lowest {money(min(ph))}, '
                  f'highest {money(max(ph))}, now {money(best["now"])}.</p>')
+    # Black Friday 2026 benchmark for products on sale again (GM, 1 Jan 2027): without this the live page
+    # dropped the season record its ended page had. Factual comparison only; verdicts are unchanged.
+    bf = sorted(_ak.get(key, []), key=lambda r: r["now"])
+    bf_html = ""
+    if bf:
+        b0 = bf[0]
+        b_seen = __import__("datetime").date.fromisoformat(b0["seen"]).strftime("%-d %B %Y")
+        gap = lo - b0["now"]
+        if abs(gap) <= max(2, 0.01 * b0["now"]):
+            cmp_txt = f"about the same as the lowest we tracked during Black Friday 2026: {money(b0['now'])} at {b0['retailer']}"
+            cmp_ans = f"About the same. The lowest price we track now is {money(lo)}; during Black Friday 2026 it was {money(b0['now'])} at {b0['retailer']} (last checked {b_seen})."
+        elif gap < 0:
+            cmp_txt = f"{money(round(-gap))} less than the lowest we tracked during Black Friday 2026: {money(b0['now'])} at {b0['retailer']}"
+            cmp_ans = f"Yes. The lowest price we track now is {money(lo)} at {best['retailer']}, {money(round(-gap))} less than the Black Friday 2026 low of {money(b0['now'])} at {b0['retailer']} (last checked {b_seen})."
+        else:
+            cmp_txt = f"{money(round(gap))} more than the lowest we tracked during Black Friday 2026: {money(b0['now'])} at {b0['retailer']}"
+            cmp_ans = f"No. It was {money(round(gap))} cheaper during Black Friday 2026: {money(b0['now'])} at {b0['retailer']} (last checked {b_seen}), against {money(lo)} at {best['retailer']} now."
+        def bflink(r):
+            href, is_aff = affiliate(r)
+            if not href:
+                return ""
+            rel = "sponsored nofollow noopener" if is_aff else "nofollow noopener"
+            return f'<a class="buy" href="{e(href)}" rel="{rel}" target="_blank" data-retailer="{e(r["retailer"])}" data-product="{e(name)}">Today&rsquo;s price</a>'
+        btrs = "".join(f'<tr><td>{e(r["retailer"])}</td><td class="n"><b>{money(r["now"])}</b></td><td class="n">{money(r["was"])}</td>'
+                       f'<td class="n">{__import__("datetime").date.fromisoformat(r["seen"]).strftime("%-d %b")}</td><td>{bflink(r)}</td></tr>' for r in bf)
+        bf_html = (f'<h2 class="s">Now vs Black Friday 2026</h2><p class="m">Today&rsquo;s lowest price, {money(lo)}, is {e(cmp_txt)}. '
+                   f'Those Black Friday sales have ended; the prices below are as last checked during the sale.</p>'
+                   f'<table><thead><tr><th>Store</th><th>Black Friday price</th><th>Was</th><th>Last checked</th><th></th></tr></thead><tbody>{btrs}</tbody></table>')
     def note(r):
         extra = r.get("history_note") or ""
         txt = r.get("reason") or ""
@@ -320,8 +348,10 @@ for key, rs in by_key.items():
         qas.append((f"Is the advertised discount on {name} real?",
                     f"{best['retailer']} advertises {round(best['claimed_pct'])}% off. " + ("That matches what we measure against other stores' was-prices." if same else
                     f"Measured from the lowest was-price any store uses for this product, the real discount is {round(best['real_pct'])}%.")))
+    if bf:
+        qas.append((f"Is {name} cheaper now than on Black Friday?", cmp_ans))
     ldjson = json.dumps([prod, crumbs, faq_ld(qas)], ensure_ascii=False).replace("</", "<\\/")
-    has_aff = any(affiliate(r)[1] for r in rs)
+    has_aff = any(affiliate(r)[1] for r in rs + bf)
     disc = f'<p class="fine">{e(aff.get("disclosure", ""))}</p>' if has_aff else ""
     page = f"""<!DOCTYPE html>
 <html lang="en-AU"><head><meta charset="utf-8">
@@ -343,6 +373,7 @@ for key, rs in by_key.items():
 <table><thead><tr><th>Store</th><th>Now</th><th>Was</th><th>Real discount</th><th>Verdict</th><th></th></tr></thead><tbody>{''.join(trs)}</tbody></table>
 <p class="m">Prices last checked <time datetime="{seen}">{e(seen_h)}</time>. "Real discount" is measured from the lowest was-price any store uses for this product, not each store's own.</p>
 {f'<h2 class="s">Notes</h2><ul class="m">{reasons}</ul>' if reasons else ''}
+{bf_html}
 {faq_html(qas)}
 <h2 class="s">How we check</h2>
 <p class="m">We compare the same product across Australian retailers and against its recent price history. A price more than 2% above the cheapest store is marked "Lower elsewhere". If one store's was-price is more than 10% above another's, we measure the discount from the lower one. <a href="/method/">More on our method</a>.</p>
