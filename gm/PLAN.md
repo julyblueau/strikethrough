@@ -3,7 +3,9 @@
 ## Goal
 Revenue for Cameron. Revenue = visitors × share who click out to a retailer × share of those clicks on a paid affiliate link × commission. Today the last factor is ~0.
 
-## Where things stand (31 Dec 2026, GM run 7)
+## Where things stand (1 Jan 2027, GM run 8)
+- 1 Jan: live price pages now carry a "Now vs Black Friday 2026" section + FAQ (45 of 69 live products had Black Friday prices that their live pages had dropped). Black Friday store links include tagged Amazon AU search links, so 8 live pages (AirPods Pro 3, Galaxy S26, LG 48" B6, Dyson V16/Spot+Scrub/Supersonic Nural, Nespresso Vertuo Pop, Sony WH-CH530) can now earn: the first live pages with a paid link. Pages with an Amazon tag: 183 → 191. Mobile price tables no longer overflow.
+- The 31 Dec 00:00 UTC price tracker failure came from the GM's /sales-calendar/ change (new folder not staged by the tracker); the research run fixed the workflow the same morning. Lesson: when adding a new top-level page folder, check the tracker workflow's git add list.
 - 31 Dec: new /sales-calendar/ page (strikethrough.com.au/sales-calendar/): crawlable 2027 sale dates (EOFY, Click Frenzy, Prime Day, Singles Day, Black Friday 26 Nov 2027) with FAQ data, live Boxing Day deal count and Black Friday 2026 results; linked from the homepage and in the sitemap. Aims at January 'sales calendar 2027' / 'when is Black Friday 2027' searches. No human visits seen 29–30 Dec.
 - 30 Dec: new /price/ hub (strikethrough.com.au/price/): all 379 price histories on one crawlable page by category, lowest tracked price each, linked from the homepage and in the sitemap; aims at "price history Australia" searches. Found the alert emails still say "not paid by retailers": decision opened (worker change).
 - Traffic is near zero after Christmas: 28 Dec 1 AU visit (Sonos Ace price page, direct), 29 Dec none.
@@ -26,6 +28,7 @@ Monetisation (main focus)
 0. Beyond affiliates: Strikethrough Pro (competitor discount tracking + was-price check for retailers/brands) proposed as the main bet; waiting on Cameron (DECISIONS.md). If approved: sample audit from our data, Pro page draft, 20-target outreach list.
 1. Affiliate coverage: list and application text ready (DECISIONS.md). Cameron applies; Amazon AU links live on 181 ended-deal pages since 26 Dec.
 2. Outbound-click measurement: GA4 retailer_click fires from homepage and price pages; ask Cameron for GA4 read access or a weekly export.
+2b. More paid links within the rules: Amazon AU is the only live program; any page that shows Amazon as a tracked store should link it tagged (done for ended pages 26 Dec, live pages 1 Jan). Never add Amazon where we have no Amazon price.
 3. Return visitors: price alerts on /price/ pages (ended pages have no alert path yet). Alert email footer wording: decision open 30 Dec.
 
 Traffic (standing second priority, Cameron 26 Dec)
@@ -58,4 +61,4 @@ Also worth adding later: outbound clicks (GA4 events or a click-count endpoint) 
 | 7 Dec–13 Dec | ~10 | ~150 | — | 130 automated US loads on 7 Dec |
 | 14 Dec–20 Dec | ~10 | ~10 | — | |
 | 21 Dec–27 Dec | 31 (all, unsampled read 28 Dec) | 36 | 7 (5 AU) | Google landings all on ended-deal /price/ pages (Philips air fryer ×2, Moto Edge ×2, Samsung M90H, Nutribullet, Tineco). Also 1 chatgpt.com, 1 LinkedIn. Boxing Day copy 25 Dec; retailer links on ended pages 26 Dec; ended pages retitled 27 Dec |
-| 28 Dec–3 Jan | 1 so far (28–30 Dec) | 2 (1 headless bot) | 0 | Read 31 Dec 10am AEDT (sampled): nothing 29–30 Dec. /sales-calendar/ 31 Dec. 28 Dec: 1 AU visit, /price/sonos-ace/, direct. Sitemap dates + IndexNow 29 Dec; /price/ hub 30 Dec |
+| 28 Dec–3 Jan | 3 so far (2 AU) to 31 Dec | 4 (1 headless bot) | 0 | Read 1 Jan: 28 Dec Sonos Ace; 31 Dec Garmin vivoactive 5 (AU, direct) and 1 US homepage. Zone requests steady ~1,000–1,800/day (bots). 1 Jan: Now vs Black Friday section on live pages. /sales-calendar/ 31 Dec. 28 Dec: 1 AU visit, /price/sonos-ace/, direct. Sitemap dates + IndexNow 29 Dec; /price/ hub 30 Dec |

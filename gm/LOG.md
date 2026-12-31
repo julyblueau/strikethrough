@@ -1,6 +1,14 @@
 # GM log
 Newest first.
 
+## 2027-01-01 (run 8)
+- Health: Workers Builds and Actions green; deals.json updated this morning by the Boxing Day research run (76 live rows). One price tracker failure (31 Dec 00:00 UTC) traced to the GM's /sales-calendar/ folder not being staged by the tracker; already fixed by the research run (7cd1ba5), later runs green. affiliates.json unchanged since 25 Dec.
+- Traffic (Web Analytics): 28 Dec–1 Jan 3 visits (2 AU, both direct to /price/ pages; 1 US homepage). Still near zero.
+- Did: live price pages had lost their Black Friday 2026 record once a product went back on sale. Added "Now vs Black Friday 2026" (today's low vs the Black Friday low, the Black Friday stores with today's-price links) and an FAQ answer to the 45 live pages with Black Friday data. 8 of them gain tagged Amazon AU links: the first live pages that can earn. Also fixed a few px of table overflow on mobile. Playwright desktop + mobile: no console errors, no overflow. Deployed (aa10be6, Workers Builds success).
+- Why: affiliate coverage is the bottleneck and applications still wait on Cameron; this adds paid links only where Amazon is a store we actually tracked, and gives "Boxing Day vs Black Friday" content for search.
+- Waiting on Cameron: affiliate applications (7 days today, flagged once as blocking), Pro (26 Dec), Search Console (28 Dec), alert wording (30 Dec).
+- Next: 4 Jan Boxing Day report → "best time to buy" pages; after 6 Jan add Boxing Day 2027 to the calendar; revert Boxing Day copy from 7 Jan.
+
 ## 2026-12-31 (run 7)
 - Health: Workers Builds and Actions green; deals.json updated this morning by the Boxing Day research run (7 new The Good Guys prices, 15 ended deals removed). Price tracker last ran 29 Dec 23:55 UTC; 30 Dec scheduled run not started yet (GitHub delay). affiliates.json unchanged since 25 Dec.
 - Traffic (Web Analytics, sampled): no human visits 29–30 Dec; week so far 1 visit (28 Dec).
