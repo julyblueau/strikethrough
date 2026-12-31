@@ -239,6 +239,11 @@
       "name": "Retailer sale and product pages – Boxing Day (checked 31 Dec)",
       "url": "https://www.thegoodguys.com.au/deals/boxing-day-samsung",
       "date": "2026-12-31"
+    },
+    "RTL_0101": {
+      "name": "Dyson AU deals page – Boxing Day (checked 1 Jan)",
+      "url": "https://www.dyson.com.au/deals",
+      "date": "2027-01-01"
     }
   },
   "house_brands": {
@@ -437,7 +442,7 @@
       3299.0,
       "higher_before",
       2466.0,
-      "Was $2,466 on 31 Dec",
+      "Was $2,466 on Black Friday and until 31 Dec",
       "RTL_PAGE"
     ],
     [
@@ -449,8 +454,8 @@
       2495,
       1895.0,
       "higher_before",
-      1273.0,
-      "Was $1,273 on 31 Dec",
+      1345.0,
+      "Was $1,345 on Black Friday ($1,273 until 31 Dec)",
       "RTL_PAGE"
     ],
     [
@@ -501,8 +506,8 @@
       1695,
       1045.0,
       "higher_before",
-      995.0,
-      "Was $995 on 31 Dec",
+      1017.0,
+      "Was $1,017 on Black Friday ($995 until 31 Dec)",
       "RTL_PAGE"
     ],
     [
@@ -514,8 +519,8 @@
       4995,
       3977.0,
       "higher_before",
-      2444.0,
-      "Was $2,444 on 31 Dec",
+      2495.0,
+      "Was $2,495 on Black Friday ($2,444 until 31 Dec). The Good Guys had it for $2,378 on Black Friday",
       "RTL_PAGE"
     ],
     [
@@ -527,8 +532,8 @@
       4995,
       4195.0,
       "higher_before",
-      2745.0,
-      "Was $2,745 on 31 Dec",
+      2888.0,
+      "Was $2,888 on Black Friday ($2,745 until 31 Dec)",
       "RTL_PAGE"
     ],
     [
@@ -777,7 +782,7 @@
       849,
       "none",
       "",
-      "Ceramic Pink. The Good Guys' was-price ($898) is lower than Dyson's RRP ($999)",
+      "Ceramic Pink. The Good Guys' was-price ($898) is lower than Dyson's RRP ($999); Dyson has it for $847",
       "RTL_PAGE",
       "https://www.thegoodguys.com.au/dyson-airwrap-co-anda-2x-ceramic-pink-492472-01"
     ],
@@ -791,7 +796,7 @@
       2712.0,
       "none",
       "",
-      "The Good Guys also has it for $3,295 (deal ends 1 Jan)",
+      "",
       "RTL_PAGE",
       "https://www.jbhifi.com.au/products/samsung-65-s90h-oled-4k-smart-ai-tv-2026"
     ],
@@ -917,7 +922,7 @@
       745,
       "none",
       "",
-      "Without the Dok (Dyson sells the V15 + Dok for $795)",
+      "Without the Dok (Dyson sells the V15 + Dok for $794)",
       "RTL_PAGE",
       "https://www.thegoodguys.com.au/dyson-v15-detect-absolute-cordless-vacuum-626408-01"
     ],
@@ -931,7 +936,7 @@
       295,
       "none",
       "",
-      "Same price as Dyson",
+      "",
       "RTL_PAGE",
       "https://www.thegoodguys.com.au/dyson-v8-advanced-plus-car-cleaning-kit-cordless-vacuum-626439-01"
     ],
@@ -1043,7 +1048,7 @@
       475,
       "none",
       "",
-      "Deal ends 3 Jan. Dyson sells it for $449; was-price is Dyson's RRP",
+      "Deal ends 3 Jan. Same price as Dyson; was-price is Dyson's RRP",
       "RTL_PAGE",
       "https://www.thegoodguys.com.au/dyson-v10-konical-cordless-vacuum-626407-01"
     ],
@@ -1057,7 +1062,7 @@
       397,
       "none",
       "",
-      "Deal ends 6 Jan. Same price as Dyson, which had it for $349 on Black Friday; was-price is Dyson's RRP",
+      "Deal ends 6 Jan. Dyson had it for $349 on Black Friday; was-price is Dyson's RRP",
       "RTL_PAGE",
       "https://www.thegoodguys.com.au/dyson-pencilwash-hard-floor-cleaner-637245-01"
     ],
@@ -1071,7 +1076,7 @@
       399,
       "none",
       "",
-      "Prussian Blue/Rich Copper; deal ends 6 Jan. Dyson has it for $394; was-price is Dyson's RRP",
+      "Prussian Blue/Rich Copper; deal ends 6 Jan. Same price as Dyson; was-price is Dyson's RRP",
       "RTL_PAGE",
       "https://www.thegoodguys.com.au/dyson-supersonic-hair-dryer-prussian-blue-113297-01"
     ],
@@ -1270,6 +1275,104 @@
       "Stainless steel; deal ends 6 Jan",
       "RTL_PAGE",
       "https://www.thegoodguys.com.au/samsung-495l-french-door-refrigerator-srf5300sd"
+    ],
+    [
+      "dyson-spot-scrub",
+      "Dyson Spot+Scrub Ai robot vacuum",
+      "Dyson",
+      "Vacuums & Floorcare",
+      "Dyson AU",
+      1999,
+      1074,
+      "none",
+      "",
+      "$3 under its Black Friday price ($1,077)",
+      "RTL_0101",
+      "https://www.dyson.com.au/spot-scrub-ai-218087-01-black"
+    ],
+    [
+      "dyson-v15-detect-abs-dok",
+      "Dyson V15 Detect Absolute + Dok",
+      "Dyson",
+      "Vacuums & Floorcare",
+      "Dyson AU",
+      1299,
+      794,
+      "higher_before",
+      745.0,
+      "Was $745 on Black Friday",
+      "RTL_0101",
+      "https://www.dyson.com.au/dyson-v15-detect-absolute-dok-626412-01"
+    ],
+    [
+      "dyson-airstrait",
+      "Dyson Airstrait",
+      "Dyson",
+      "Hair & Beauty Tools",
+      "Dyson AU",
+      649,
+      499,
+      "none",
+      "",
+      "Ceramic Pink/Rose Gold. $95 under The Good Guys' Black Friday price ($594). The Good Guys also has it for $499",
+      "RTL_0101",
+      "https://www.dyson.com.au/airstrait-493316-01-ceramic-pink"
+    ],
+    [
+      "dyson-v8-cyclone",
+      "Dyson V8 Cyclone",
+      "Dyson",
+      "Vacuums & Floorcare",
+      "Dyson AU",
+      649,
+      289,
+      "higher_before",
+      268.0,
+      "Was $268 on Black Friday",
+      "RTL_0101",
+      "https://www.dyson.com.au/dyson-v8-cyclone-626406-01"
+    ],
+    [
+      "dyson-r2-nurovi",
+      "Dyson R2 Nurovi Wash+Dry robot",
+      "Dyson",
+      "Vacuums & Floorcare",
+      "Dyson AU",
+      1449,
+      687,
+      "none",
+      "",
+      "Light Grey/Vinca Blue. $112 cheaper than on Black Friday ($799)",
+      "RTL_0101",
+      "https://www.dyson.com.au/r2-nurovi-wash-dry-664872-01-light-grey-vinca-blue"
+    ],
+    [
+      "dyson-supersonic",
+      "Dyson Supersonic hair dryer",
+      "Dyson",
+      "Hair & Beauty Tools",
+      "Dyson AU",
+      599,
+      399,
+      "none",
+      "",
+      "Prussian Blue/Rich Copper. The Good Guys has the same price",
+      "RTL_0101",
+      "https://www.dyson.com.au/dyson-supersonic-hair-dryer-113297-01-prussian-blue-rich-copper"
+    ],
+    [
+      "dyson-v10-konical",
+      "Dyson V10 Konical",
+      "Dyson",
+      "Vacuums & Floorcare",
+      "Dyson AU",
+      799,
+      475,
+      "none",
+      "",
+      "Vinca/Black. The Good Guys has the same price",
+      "RTL_0101",
+      "https://www.dyson.com.au/v10-konical-vacuum-cleaner-626407-01-vinca-black"
     ]
   ],
   "community": {
