@@ -141,9 +141,9 @@
       "date": "2026-11-27"
     },
     "RTL_PAGE": {
-      "name": "Retailer product pages (Strikethrough price tracker, 30 Dec)",
+      "name": "Retailer product pages (Strikethrough price tracker, 1 Jan)",
       "url": "https://strikethrough.com.au/method/",
-      "date": "2026-12-30"
+      "date": "2027-01-01"
     },
     "CROCS_CM": {
       "name": "Crocs AU Cyber Sale (product pages, checked 30 Nov)",
@@ -323,19 +323,6 @@
   },
   "deals": [
     [
-      "hisense-100-q7sau",
-      "Hisense 100\" Q7SAU 4K Hi-QLED TV",
-      "Hisense",
-      "TVs & Home Theatre",
-      "The Good Guys",
-      3977,
-      2445.0,
-      "higher_before",
-      2378.0,
-      "Was $2,378 on Black Friday",
-      "RTL_PAGE"
-    ],
-    [
       "breville-barista-pro",
       "Breville Barista Pro",
       "Breville",
@@ -447,10 +434,10 @@
       "TVs & Home Theatre",
       "The Good Guys",
       3995,
+      3299.0,
+      "higher_before",
       2466.0,
-      "none",
-      "",
-      "Same price as Black Friday",
+      "Was $2,466 on 31 Dec",
       "RTL_PAGE"
     ],
     [
@@ -460,10 +447,10 @@
       "TVs & Home Theatre",
       "The Good Guys",
       2495,
+      1895.0,
+      "higher_before",
       1273.0,
-      "none",
-      "",
-      "$72 cheaper than on Black Friday ($1,345)",
+      "Was $1,273 on 31 Dec",
       "RTL_PAGE"
     ],
     [
@@ -506,29 +493,16 @@
       "RTL_PAGE"
     ],
     [
-      "tcl-65-c7l",
-      "TCL 65\" C7L SQD-Mini LED",
-      "TCL",
-      "TVs & Home Theatre",
-      "JB Hi-Fi",
-      1895,
-      1274.0,
-      "none",
-      "",
-      "$71 cheaper than on Black Friday ($1,345)",
-      "RTL_PAGE"
-    ],
-    [
       "tcl-65-p8ls",
       "TCL 65\" P8LS QD-Mini LED",
       "TCL",
       "TVs & Home Theatre",
       "JB Hi-Fi",
       1695,
+      1045.0,
+      "higher_before",
       995.0,
-      "none",
-      "",
-      "$22 cheaper than on Black Friday ($1,017)",
+      "Was $995 on 31 Dec",
       "RTL_PAGE"
     ],
     [
@@ -538,23 +512,10 @@
       "TVs & Home Theatre",
       "JB Hi-Fi",
       4995,
+      3977.0,
+      "higher_before",
       2444.0,
-      "none",
-      "",
-      "$51 cheaper than on Black Friday ($2,495). The Good Guys had it for $2,378 on Black Friday",
-      "RTL_PAGE"
-    ],
-    [
-      "sonos-beam-2",
-      "Sonos Beam (Gen 2)",
-      "Sonos",
-      "TVs & Home Theatre",
-      "JB Hi-Fi",
-      799,
-      548.0,
-      "none",
-      "",
-      "",
+      "Was $2,444 on 31 Dec",
       "RTL_PAGE"
     ],
     [
@@ -564,23 +525,10 @@
       "TVs & Home Theatre",
       "The Good Guys",
       4995,
-      2745.0,
+      4195.0,
       "higher_before",
-      2888.0,
-      "Was $2,888 on Black Friday",
-      "RTL_PAGE"
-    ],
-    [
-      "ring-doorbell-2k-battery",
-      "Ring Battery Video Doorbell 2K",
-      "Ring",
-      "Smart Home",
-      "JB Hi-Fi",
-      149,
-      74,
-      "none",
-      "",
-      "",
+      2745.0,
+      "Was $2,745 on 31 Dec",
       "RTL_PAGE"
     ],
     [
@@ -591,19 +539,6 @@
       "The Good Guys",
       999,
       798,
-      "none",
-      "",
-      "",
-      "RTL_PAGE"
-    ],
-    [
-      "blink-outdoor4-5pk",
-      "Blink Outdoor 4 (5-camera pack)",
-      "Blink",
-      "Smart Home",
-      "JB Hi-Fi",
-      379,
-      95,
       "none",
       "",
       "",
@@ -663,20 +598,6 @@
       "Black. Amazon AU had it for $1,380 on Black Friday. The Good Guys has it for $1,098 (deal ends 6 Jan)",
       "RTL_PAGE",
       "https://www.jbhifi.com.au/products/samsung-galaxy-s26-5g-256gb-black"
-    ],
-    [
-      "ue-boom-4",
-      "Ultimate Ears Boom 4",
-      "Ultimate Ears",
-      "Headphones & Audio",
-      "JB Hi-Fi",
-      229,
-      169,
-      "none",
-      "",
-      "Black",
-      "RTL_PAGE",
-      "https://www.jbhifi.com.au/products/ultimate-ears-boom-4-portable-bluetooth-speaker-black"
     ],
     [
       "sonos-ace",
@@ -833,34 +754,6 @@
       "https://www.jbhifi.com.au/products/lg-75-qned86b-evo-ai-mini-led-4k-smart-tv-2026"
     ],
     [
-      "tcl-75-c7l",
-      "TCL 75\" C7L SQD-Mini LED TV",
-      "TCL",
-      "TVs & Home Theatre",
-      "JB Hi-Fi",
-      2477,
-      1645,
-      "none",
-      "",
-      "$50 cheaper than on Black Friday ($1,695)",
-      "RTL_PAGE",
-      "https://www.jbhifi.com.au/products/tcl-75-c7l-sqd-mini-led-4k-uhd-google-tv-with-gemini-2026"
-    ],
-    [
-      "tcl-85-c8l",
-      "TCL 85\" C8L QD-Mini LED",
-      "TCL",
-      "TVs & Home Theatre",
-      "JB Hi-Fi",
-      4495,
-      2888,
-      "none",
-      "",
-      "",
-      "RTL_PAGE",
-      "https://www.jbhifi.com.au/products/tcl-85-c8l-premium-sqd-mini-led-4k-uhd-google-tv-with-gemini-2026"
-    ],
-    [
       "pixel-10-pro-fold",
       "Google Pixel 10 Pro Fold (256GB)",
       "Google",
@@ -873,20 +766,6 @@
       "Moonstone",
       "RTL_PAGE",
       "https://www.jbhifi.com.au/products/google-pixel-10-pro-fold-5g-256gb-moonstone"
-    ],
-    [
-      "dyson-spot-scrub",
-      "Dyson Spot+Scrub Ai robot vacuum",
-      "Dyson",
-      "Vacuums & Floorcare",
-      "JB Hi-Fi",
-      1999,
-      988,
-      "none",
-      "",
-      "Amazon AU had it for $1,075 on Black Friday",
-      "RTL_PAGE",
-      "https://www.jbhifi.com.au/products/dyson-spotscrubai-wet-and-dry-robot-vacuum"
     ],
     [
       "dyson-airwrap-coanda2x",
@@ -931,20 +810,6 @@
       "https://jbhifi.com.au/products/lg-65-oled-evo-ai-g6-4k-smart-tv-2026"
     ],
     [
-      "airpods-pro-3",
-      "Apple AirPods Pro 3",
-      "Apple",
-      "Headphones & Audio",
-      "The Good Guys",
-      429,
-      319,
-      "none",
-      "",
-      "Amazon AU had it for $279.99 on Black Friday. JB Hi-Fi is $318",
-      "RTL_PAGE",
-      "https://www.thegoodguys.com.au/apple-airpods-pro-3-mfhp4xa"
-    ],
-    [
       "samsung-55-s90h",
       "Samsung 55\" S90H OLED",
       "Samsung",
@@ -985,34 +850,6 @@
       "Was $1,845 on Black Friday",
       "RTL_PAGE",
       "https://www.jbhifi.com.au/products/samsung-75-qn80h-neo-qled-4k-mini-led-smart-ai-tv-2026"
-    ],
-    [
-      "sonos-arc-ultra",
-      "Sonos Arc Ultra",
-      "Sonos",
-      "TVs & Home Theatre",
-      "JB Hi-Fi",
-      1799,
-      1395,
-      "none",
-      "",
-      "Black. Same price as Black Friday",
-      "RTL_PAGE",
-      "https://www.jbhifi.com.au/products/sonos-arc-ultra-soundbar-black"
-    ],
-    [
-      "dreame-x2-stick",
-      "Dreame X2 cordless stick vacuum",
-      "Dreame",
-      "Vacuums & Floorcare",
-      "JB Hi-Fi",
-      799,
-      388,
-      "none",
-      "",
-      "Multi-Surface Cleaning model",
-      "RTL_PAGE",
-      "https://www.jbhifi.com.au/products/dreame-x2-cordless-stick-vacuum-with-multi-surface-cleaning"
     ],
     [
       "galaxy-s26-256",
@@ -1127,34 +964,6 @@
       "https://www.thegoodguys.com.au/dyson-supersonic-hair-dryer-nural-ceramic-pink-rose-gold-598979-01"
     ],
     [
-      "pixel-11",
-      "Google Pixel 11 (256GB)",
-      "Google",
-      "Phones & Wearables",
-      "Kogan",
-      1499,
-      1089,
-      "none",
-      "",
-      "Obsidian. Kogan First price; $1,147 for non-members. Same price as Black Friday. The was-price is another retailer's advertised price, quoted by Kogan",
-      "RTL_2712",
-      "https://www.kogan.com/au/buy/google-pixel-11-5g-256gb-obsidian-google/"
-    ],
-    [
-      "galaxy-tab-s10-ultra",
-      "Samsung Galaxy Tab S10 Ultra 14.6\" Wi-Fi (256GB)",
-      "Samsung",
-      "Tablets & eReaders",
-      "JB Hi-Fi",
-      1599,
-      1199,
-      "none",
-      "",
-      "Grey",
-      "RTL_PAGE",
-      "https://www.jbhifi.com.au/products/samsung-galaxy-tab-s10-ultra-14-6-wi-fi-256gb-grey"
-    ],
-    [
       "lg-85-qned70b",
       "LG 85\" QNED70B Mini LED 4K TV (2026)",
       "LG",
@@ -1167,48 +976,6 @@
       "85QNED70BSA. The Good Guys has the same price",
       "RTL_PAGE",
       "https://www.jbhifi.com.au/products/lg-85-qned70b-ai-mini-led-4k-smart-tv-2026"
-    ],
-    [
-      "tcl-98-c7l",
-      "TCL 98\" C7L SQD-Mini LED Google TV (2026)",
-      "TCL",
-      "TVs & Home Theatre",
-      "JB Hi-Fi",
-      5995,
-      3977,
-      "none",
-      "",
-      "98C7L. The Good Guys has the same price",
-      "RTL_PAGE",
-      "https://www.jbhifi.com.au/products/tcl-98-c7l-sqd-mini-led-4k-uhd-google-tv-with-gemini-2026"
-    ],
-    [
-      "pixel-11",
-      "Google Pixel 11 (256GB)",
-      "Google",
-      "Phones & Wearables",
-      "JB Hi-Fi",
-      1499,
-      1097,
-      "higher_before",
-      997.0,
-      "Obsidian. Was $997 on Black Friday. Kogan has it for $1,089 with Kogan First",
-      "RTL_PAGE",
-      "https://www.jbhifi.com.au/products/google-pixel-11-5g-256gb-obsidian"
-    ],
-    [
-      "pixel-11-pro",
-      "Google Pixel 11 Pro (256GB)",
-      "Google",
-      "Phones & Wearables",
-      "JB Hi-Fi",
-      1849,
-      1447,
-      "higher_before",
-      1347.0,
-      "Obsidian. Was $1,347 on Black Friday",
-      "RTL_PAGE",
-      "https://www.jbhifi.com.au/products/google-pixel-11-pro-5g-256gb-obsidian"
     ],
     [
       "shark-flexstyle",
@@ -1253,34 +1020,6 @@
       "https://www.jbhifi.com.au/products/sennheiser-momentum-wireless-4-denim-over-ear-anc-headphones"
     ],
     [
-      "pixel-watch-4-41",
-      "Google Pixel Watch 4 41mm (Wi-Fi)",
-      "Google",
-      "Phones & Wearables",
-      "JB Hi-Fi",
-      429,
-      347,
-      "none",
-      "",
-      "Matte Black/Obsidian. The 45mm is $407",
-      "RTL_PAGE",
-      "https://www.jbhifi.com.au/products/google-pixel-watch-4-wi-fi-41mm-matte-black-with-obsidian-active-band"
-    ],
-    [
-      "macbook-neo-13",
-      "MacBook Neo 13\" (A18 Pro, 256GB)",
-      "Apple",
-      "Computing & Gaming",
-      "The Good Guys",
-      1047,
-      997,
-      "none",
-      "",
-      "All colours. Amazon AU had it for $987 on Black Friday. The 512GB is $1,197 (was $1,247)",
-      "RTL_PAGE",
-      "https://www.thegoodguys.com.au/apple-macbook-neo-13-inches-a18-pro-chip-8gb-256gb-silver-mhfa4xa"
-    ],
-    [
       "galaxy-s25-256",
       "Samsung Galaxy S25 (256GB)",
       "Samsung",
@@ -1295,146 +1034,6 @@
       "https://www.thegoodguys.com.au/samsung-galaxy-s25-256gb-navy-11901334136"
     ],
     [
-      "dyson-spot-scrub",
-      "Dyson Spot+Scrub Ai robot vacuum",
-      "Dyson",
-      "Vacuums & Floorcare",
-      "Dyson AU",
-      1999,
-      987,
-      "none",
-      "",
-      "$90 cheaper than on Black Friday ($1,077). The Good Guys has it for $988",
-      "RTL_2712",
-      "https://www.dyson.com.au/spot-scrub-ai-218087-01-black"
-    ],
-    [
-      "dyson-airwrap-origin",
-      "Dyson Airwrap Origin",
-      "Dyson",
-      "Hair & Beauty Tools",
-      "Dyson AU",
-      649,
-      387,
-      "none",
-      "",
-      "Prussian Blue/Rich Copper. $118 under Amazon AU's Black Friday price ($505)",
-      "RTL_2712",
-      "https://www.dyson.com.au/dyson-airwrap-origin-hair-styler-647669-01-prussian-blue-copper"
-    ],
-    [
-      "dyson-v15-detect-abs-dok",
-      "Dyson V15 Detect Absolute + Dok",
-      "Dyson",
-      "Vacuums & Floorcare",
-      "Dyson AU",
-      1299,
-      785,
-      "higher_before",
-      745.0,
-      "Was $745 on Black Friday. Extra 10% off with code EXTRA10 on some items",
-      "RTL_2712",
-      "https://www.dyson.com.au/dyson-v15-detect-absolute-dok-626412-01"
-    ],
-    [
-      "dyson-airstrait",
-      "Dyson Airstrait",
-      "Dyson",
-      "Hair & Beauty Tools",
-      "Dyson AU",
-      649,
-      497,
-      "none",
-      "",
-      "Ceramic Pink/Rose Gold. $97 under The Good Guys' Black Friday price ($594)",
-      "RTL_2712",
-      "https://www.dyson.com.au/airstrait-493316-01-ceramic-pink"
-    ],
-    [
-      "dyson-v8-cyclone",
-      "Dyson V8 Cyclone",
-      "Dyson",
-      "Vacuums & Floorcare",
-      "Dyson AU",
-      649,
-      289,
-      "higher_before",
-      268.0,
-      "Was $268 on Black Friday. The Good Guys has it for $295",
-      "RTL_2712",
-      "https://www.dyson.com.au/dyson-v8-cyclone-626406-01"
-    ],
-    [
-      "dyson-r2-nurovi",
-      "Dyson R2 Nurovi Wash+Dry robot",
-      "Dyson",
-      "Vacuums & Floorcare",
-      "Dyson AU",
-      1449,
-      687,
-      "none",
-      "",
-      "Light Grey/Vinca Blue. $112 cheaper than on Black Friday ($799)",
-      "RTL_2712",
-      "https://www.dyson.com.au/r2-nurovi-wash-dry-664872-01-light-grey-vinca-blue"
-    ],
-    [
-      "dyson-supersonic-nural",
-      "Dyson Supersonic Nural",
-      "Dyson",
-      "Hair & Beauty Tools",
-      "Dyson AU",
-      699,
-      494,
-      "higher_before",
-      487.0,
-      "Prussian Blue. Was $487 on Black Friday",
-      "RTL_2712",
-      "https://www.dyson.com.au/dyson-supersonic-nural-hair-dryer-122732-01-prussian-blue"
-    ],
-    [
-      "dyson-supersonic",
-      "Dyson Supersonic hair dryer",
-      "Dyson",
-      "Hair & Beauty Tools",
-      "Dyson AU",
-      599,
-      394,
-      "none",
-      "",
-      "Prussian Blue/Rich Copper. The Good Guys has it for $399",
-      "RTL_2712",
-      "https://www.dyson.com.au/dyson-supersonic-hair-dryer-113297-01-prussian-blue-rich-copper"
-    ],
-    [
-      "pixel-11-pro-xl",
-      "Google Pixel 11 Pro XL (256GB)",
-      "Google",
-      "Phones & Wearables",
-      "Kogan",
-      2099,
-      1579,
-      "none",
-      "",
-      "Olive, Obsidian, Canyon or Fog. Was-price is Kogan's 'Don't Pay' reference price. The 512GB is $1,879",
-      "RTL_2712",
-      "https://www.kogan.com/au/buy/google-pixel-11-pro-xl-5g-256gb-obsidian-google/"
-    ],
-    [
-      "dyson-v10-konical",
-      "Dyson V10 Konical",
-      "Dyson",
-      "Vacuums & Floorcare",
-      "Dyson AU",
-      799,
-      449,
-      "none",
-      "",
-      "Vinca/Black. The Good Guys has it for $475",
-      "RTL_2812",
-      "https://www.dyson.com.au/v10-konical-vacuum-cleaner-626407-01-vinca-black"
-    ],
-    [
       "dyson-v10-konical",
       "Dyson V10 Konical",
       "Dyson",
@@ -1447,20 +1046,6 @@
       "Deal ends 3 Jan. Dyson sells it for $449; was-price is Dyson's RRP",
       "RTL_PAGE",
       "https://www.thegoodguys.com.au/dyson-v10-konical-cordless-vacuum-626407-01"
-    ],
-    [
-      "dyson-pencilwash",
-      "Dyson PencilWash (Copper)",
-      "Dyson",
-      "Vacuums & Floorcare",
-      "Dyson AU",
-      549,
-      397,
-      "higher_before",
-      349.0,
-      "Was $349 on Black Friday",
-      "RTL_2812",
-      "https://www.dyson.com.au/pencilwash-wet-floor-cleaner-637245-01"
     ],
     [
       "dyson-pencilwash",
@@ -1489,48 +1074,6 @@
       "Prussian Blue/Rich Copper; deal ends 6 Jan. Dyson has it for $394; was-price is Dyson's RRP",
       "RTL_PAGE",
       "https://www.thegoodguys.com.au/dyson-supersonic-hair-dryer-prussian-blue-113297-01"
-    ],
-    [
-      "airpods-max-2",
-      "Apple AirPods Max 2",
-      "Apple",
-      "Headphones & Audio",
-      "JB Hi-Fi",
-      999,
-      799,
-      "higher_before",
-      789.0,
-      "Orange. Was $789 on Black Friday",
-      "RTL_PAGE",
-      "https://www.jbhifi.com.au/products/apple-airpods-max-2-orange"
-    ],
-    [
-      "bose-qc-ultra-2",
-      "Bose QuietComfort Ultra headphones (2nd gen)",
-      "Bose",
-      "Headphones & Audio",
-      "JB Hi-Fi",
-      549,
-      499,
-      "none",
-      "",
-      "Black. Same price Amazon AU charged on Black Friday; JB Hi-Fi's was-price is below Bose's $699.95 RRP",
-      "RTL_PAGE",
-      "https://www.jbhifi.com.au/products/bose-quietcomfort-ultra-noise-cancelling-headphones-gen-2-black"
-    ],
-    [
-      "fire-tv-stick-4k-max",
-      "Amazon Fire TV Stick 4K Max",
-      "Amazon",
-      "TVs & Home Theatre",
-      "JB Hi-Fi",
-      149,
-      59,
-      "none",
-      "",
-      "Same price as Black Friday",
-      "RTL_PAGE",
-      "https://www.jbhifi.com.au/products/amazon-fire-tv-stick-4k-max-2024"
     ],
     [
       "airpods-pro-3",
@@ -1631,20 +1174,6 @@
       "https://www.thegoodguys.com.au/ninja-detect-power-blender-duo-black-tb301"
     ],
     [
-      "bose-sport-open",
-      "Bose Sport Open Earbuds",
-      "Bose",
-      "Headphones & Audio",
-      "The Good Guys",
-      349,
-      295,
-      "none",
-      "",
-      "Black; deal ends 31 Dec",
-      "RTL_PAGE",
-      "https://www.thegoodguys.com.au/bose-sport-open-earbuds-black-901149-0010"
-    ],
-    [
       "samsung-65-m70h",
       "Samsung 65\" M70H Mini LED 4K Smart TV (2026)",
       "Samsung",
@@ -1655,7 +1184,7 @@
       "none",
       "",
       "UA65M70HAWXXY; deal ends 1 Jan. JB Hi-Fi is also $896, without a was-price",
-      "RTL_3112",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/samsung-65-inches-m70h-mini-led-4k-smart-tv-2026-ua65m70hawxxy"
     ],
     [
@@ -1669,7 +1198,7 @@
       "none",
       "",
       "UA55M70HAWXXY; deal ends 1 Jan",
-      "RTL_3112",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/samsung-55-inches-m70h-mini-led-4k-smart-tv-2026-ua55m70hawxxy"
     ],
     [
@@ -1683,7 +1212,7 @@
       "none",
       "",
       "UA50M70HAWXXY; deal ends 1 Jan. $51 under Bing Lee's Black Friday price ($695)",
-      "RTL_3112",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/samsung-50-inches-m70h-mini-led-4k-smart-tv-2026-ua50m70hawxxy"
     ],
     [
@@ -1697,7 +1226,7 @@
       "none",
       "",
       "UA43M70HAWXXY; deal ends 1 Jan. $51 under Bing Lee's Black Friday price ($595)",
-      "RTL_3112",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/samsung-43-inches-m70h-mini-led-4k-smart-tv-2026-ua43m70hawxxy"
     ],
     [
@@ -1711,7 +1240,7 @@
       "none",
       "",
       "MRA75R85HAWXXY; deal ends 1 Jan",
-      "RTL_3112",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/samsung-75-inches-micro-rgb-r85h-4k-smart-ai-tv-2026-mra75r85hawxxy"
     ],
     [
@@ -1725,7 +1254,7 @@
       "none",
       "",
       "Black; deal ends 6 Jan",
-      "RTL_3112",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/samsung-galaxy-buds3-fe-black-sm-r420nzkaasa"
     ],
     [
@@ -1739,7 +1268,7 @@
       "none",
       "",
       "Stainless steel; deal ends 6 Jan",
-      "RTL_3112",
+      "RTL_PAGE",
       "https://www.thegoodguys.com.au/samsung-495l-french-door-refrigerator-srf5300sd"
     ]
   ],

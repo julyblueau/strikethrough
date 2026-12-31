@@ -1375,5 +1375,288 @@
   "deal": "oura-ring-5@Myer",
   "change": "retired",
   "why": "not re-checked since 2026-12-26"
+ },
+ {
+  "date": "2027-01-01",
+  "deal": "hisense-100-q7sau@The Good Guys",
+  "change": "ended",
+  "from": 2445.0,
+  "to": 3977.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2027-01-01",
+  "deal": "tcl-75-c8l@The Good Guys",
+  "change": "up",
+  "from": 2466.0,
+  "to": 3299.0
+ },
+ {
+  "date": "2027-01-01",
+  "deal": "tcl-65-c7l@The Good Guys",
+  "change": "up",
+  "from": 1273.0,
+  "to": 1895.0
+ },
+ {
+  "date": "2027-01-01",
+  "deal": "tcl-65-c7l@JB Hi-Fi",
+  "change": "ended",
+  "from": 1274.0,
+  "to": 1895.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2027-01-01",
+  "deal": "tcl-65-p8ls@JB Hi-Fi",
+  "change": "up",
+  "from": 995.0,
+  "to": 1045.0
+ },
+ {
+  "date": "2027-01-01",
+  "deal": "hisense-100-q7sau@JB Hi-Fi",
+  "change": "up",
+  "from": 2444.0,
+  "to": 3977.0
+ },
+ {
+  "date": "2027-01-01",
+  "deal": "sonos-beam-2@JB Hi-Fi",
+  "change": "ended",
+  "from": 548.0,
+  "to": 799.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2027-01-01",
+  "deal": "tcl-98-p8ls@The Good Guys",
+  "change": "up",
+  "from": 2745.0,
+  "to": 4195.0
+ },
+ {
+  "date": "2027-01-01",
+  "deal": "ring-doorbell-2k-battery@JB Hi-Fi",
+  "change": "ended",
+  "from": 74.0,
+  "to": 149.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2027-01-01",
+  "deal": "blink-outdoor4-5pk@JB Hi-Fi",
+  "change": "ended",
+  "from": 95.0,
+  "to": 379.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2027-01-01",
+  "deal": "ue-boom-4@JB Hi-Fi",
+  "change": "ended",
+  "from": 169.0,
+  "to": 229.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2027-01-01",
+  "deal": "tcl-75-c7l@JB Hi-Fi",
+  "change": "ended",
+  "from": 1645.0,
+  "to": 2595.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2027-01-01",
+  "deal": "tcl-85-c8l@JB Hi-Fi",
+  "change": "ended",
+  "from": 2888.0,
+  "to": 4495.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2027-01-01",
+  "deal": "dyson-spot-scrub@JB Hi-Fi",
+  "change": "ended",
+  "from": 988.0,
+  "to": 1999.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2027-01-01",
+  "deal": "airpods-pro-3@The Good Guys",
+  "change": "ended",
+  "from": 319.0,
+  "to": 429.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2027-01-01",
+  "deal": "sonos-arc-ultra@JB Hi-Fi",
+  "change": "ended",
+  "from": 1395.0,
+  "to": 1799.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2027-01-01",
+  "deal": "dreame-x2-stick@JB Hi-Fi",
+  "change": "ended",
+  "from": 388.0,
+  "to": 799.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2027-01-01",
+  "deal": "pixel-11@Kogan",
+  "change": "retired",
+  "why": "not re-checked since 2026-12-27"
+ },
+ {
+  "date": "2027-01-01",
+  "deal": "galaxy-tab-s10-ultra@JB Hi-Fi",
+  "change": "ended",
+  "from": 1199.0,
+  "to": 1599.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2027-01-01",
+  "deal": "tcl-98-c7l@JB Hi-Fi",
+  "change": "ended",
+  "from": 3977.0,
+  "to": 5995.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2027-01-01",
+  "deal": "pixel-11@JB Hi-Fi",
+  "change": "ended",
+  "from": 1097.0,
+  "to": 1599.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2027-01-01",
+  "deal": "pixel-11-pro@JB Hi-Fi",
+  "change": "ended",
+  "from": 1447.0,
+  "to": 1949.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2027-01-01",
+  "deal": "pixel-watch-4-41@JB Hi-Fi",
+  "change": "ended",
+  "from": 347.0,
+  "to": 579.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2027-01-01",
+  "deal": "macbook-neo-13@The Good Guys",
+  "change": "ended",
+  "from": 997.0,
+  "to": 1047.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2027-01-01",
+  "deal": "dyson-spot-scrub@Dyson AU",
+  "change": "retired",
+  "why": "not re-checked since 2026-12-27"
+ },
+ {
+  "date": "2027-01-01",
+  "deal": "dyson-airwrap-origin@Dyson AU",
+  "change": "retired",
+  "why": "not re-checked since 2026-12-27"
+ },
+ {
+  "date": "2027-01-01",
+  "deal": "dyson-v15-detect-abs-dok@Dyson AU",
+  "change": "retired",
+  "why": "not re-checked since 2026-12-27"
+ },
+ {
+  "date": "2027-01-01",
+  "deal": "dyson-airstrait@Dyson AU",
+  "change": "retired",
+  "why": "not re-checked since 2026-12-27"
+ },
+ {
+  "date": "2027-01-01",
+  "deal": "dyson-v8-cyclone@Dyson AU",
+  "change": "retired",
+  "why": "not re-checked since 2026-12-27"
+ },
+ {
+  "date": "2027-01-01",
+  "deal": "dyson-r2-nurovi@Dyson AU",
+  "change": "retired",
+  "why": "not re-checked since 2026-12-27"
+ },
+ {
+  "date": "2027-01-01",
+  "deal": "dyson-supersonic-nural@Dyson AU",
+  "change": "retired",
+  "why": "not re-checked since 2026-12-27"
+ },
+ {
+  "date": "2027-01-01",
+  "deal": "dyson-supersonic@Dyson AU",
+  "change": "retired",
+  "why": "not re-checked since 2026-12-27"
+ },
+ {
+  "date": "2027-01-01",
+  "deal": "pixel-11-pro-xl@Kogan",
+  "change": "retired",
+  "why": "not re-checked since 2026-12-27"
+ },
+ {
+  "date": "2027-01-01",
+  "deal": "dyson-v10-konical@Dyson AU",
+  "change": "retired",
+  "why": "not re-checked since 2026-12-28"
+ },
+ {
+  "date": "2027-01-01",
+  "deal": "dyson-pencilwash@Dyson AU",
+  "change": "retired",
+  "why": "not re-checked since 2026-12-28"
+ },
+ {
+  "date": "2027-01-01",
+  "deal": "airpods-max-2@JB Hi-Fi",
+  "change": "ended",
+  "from": 799.0,
+  "to": 999.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2027-01-01",
+  "deal": "bose-qc-ultra-2@JB Hi-Fi",
+  "change": "ended",
+  "from": 499.0,
+  "to": 698.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2027-01-01",
+  "deal": "fire-tv-stick-4k-max@JB Hi-Fi",
+  "change": "ended",
+  "from": 59.0,
+  "to": 149.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2027-01-01",
+  "deal": "bose-sport-open@The Good Guys",
+  "change": "ended",
+  "from": 295.0,
+  "to": 349.0,
+  "why": "back to was-price"
  }
 ]

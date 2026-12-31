@@ -23,7 +23,7 @@
   "seen": [
    "(no sitemap match in 0 urls)"
   ],
-  "tried": "2026-12-29"
+  "tried": "2026-12-31"
  },
  "airpods-pro-3@The Good Guys": {
   "checked": "2026-12-21",
@@ -193,7 +193,7 @@
  },
  "dyson-airstrait@Dyson AU": {
   "seen": null,
-  "tried": "2026-12-29"
+  "tried": "2026-12-31"
  },
  "dyson-airstrait@The Good Guys": {
   "checked": "2026-12-23",
@@ -221,7 +221,7 @@
  },
  "dyson-airwrap-origin@Dyson AU": {
   "seen": null,
-  "tried": "2026-12-29"
+  "tried": "2026-12-31"
  },
  "dyson-clean-wash-hygiene@Dyson AU": {
   "seen": null,
@@ -245,7 +245,7 @@
  },
  "dyson-pencilwash@Dyson AU": {
   "seen": null,
-  "tried": "2026-12-29"
+  "tried": "2026-12-31"
  },
  "dyson-pencilwash@The Good Guys": {
   "checked": "2026-12-28",
@@ -253,7 +253,7 @@
  },
  "dyson-r2-nurovi@Dyson AU": {
   "seen": null,
-  "tried": "2026-12-29"
+  "tried": "2026-12-31"
  },
  "dyson-r2-nurovi@The Good Guys": {
   "checked": "2026-12-28",
@@ -261,7 +261,7 @@
  },
  "dyson-spot-scrub@Dyson AU": {
   "seen": null,
-  "tried": "2026-12-29"
+  "tried": "2026-12-31"
  },
  "dyson-spot-scrub@JB Hi-Fi": {
   "checked": "2026-12-20",
@@ -269,7 +269,7 @@
  },
  "dyson-supersonic-nural@Dyson AU": {
   "seen": null,
-  "tried": "2026-12-29"
+  "tried": "2026-12-31"
  },
  "dyson-supersonic-nural@The Good Guys": {
   "checked": "2026-12-23",
@@ -277,7 +277,7 @@
  },
  "dyson-supersonic@Dyson AU": {
   "seen": null,
-  "tried": "2026-12-29"
+  "tried": "2026-12-31"
  },
  "dyson-supersonic@The Good Guys": {
   "checked": "2026-12-28",
@@ -285,7 +285,7 @@
  },
  "dyson-v10-konical@Dyson AU": {
   "seen": null,
-  "tried": "2026-12-29"
+  "tried": "2026-12-31"
  },
  "dyson-v10-konical@The Good Guys": {
   "checked": "2026-12-28",
@@ -293,7 +293,7 @@
  },
  "dyson-v15-detect-abs-dok@Dyson AU": {
   "seen": null,
-  "tried": "2026-12-29"
+  "tried": "2026-12-31"
  },
  "dyson-v15-detect-absolute@The Good Guys": {
   "checked": "2026-12-23",
@@ -324,7 +324,7 @@
  },
  "dyson-v8-cyclone@Dyson AU": {
   "seen": null,
-  "tried": "2026-12-29"
+  "tried": "2026-12-31"
  },
  "dyson-v8-cyclone@The Good Guys": {
   "auto": true,
@@ -397,6 +397,9 @@
  "galaxy-a57-256@The Good Guys": {
   "url": "https://www.thegoodguys.com.au/samsung-galaxy-a57-5g-256gb-awesome-lilac-11901362223"
  },
+ "galaxy-buds3-fe@The Good Guys": {
+  "url": "https://www.thegoodguys.com.au/samsung-galaxy-buds3-fe-black-sm-r420nzkaasa"
+ },
  "galaxy-buds4@JB Hi-Fi": {
   "url": "https://www.jbhifi.com.au/products/samsung-galaxy-buds4-black"
  },
@@ -459,7 +462,7 @@
   "seen": [
    "(no sitemap match in 0 urls)"
   ],
-  "tried": "2026-12-29"
+  "tried": "2026-12-31"
  },
  "galaxy-tab-a11-plus@JB Hi-Fi": {
   "rejected": "https://www.jbhifi.com.au/products/samsung-galaxy-tab-a11-11-5g-128gb-grey",
@@ -1040,7 +1043,7 @@
  },
  "pixel-11-pro-xl@Kogan": {
   "seen": null,
-  "tried": "2026-12-29"
+  "tried": "2026-12-31"
  },
  "pixel-11-pro@JB Hi-Fi": {
   "checked": "2026-12-25",
@@ -1052,7 +1055,7 @@
  },
  "pixel-11@Kogan": {
   "seen": null,
-  "tried": "2026-12-29"
+  "tried": "2026-12-31"
  },
  "pixel-buds-pro-2@JB Hi-Fi": {
   "url": "https://jbhifi.com.au/products/google-pixel-buds-pro-2-hazel"
@@ -1119,14 +1122,23 @@
   ],
   "tried": "2026-11-30"
  },
+ "samsung-43-m70h@The Good Guys": {
+  "url": "https://www.thegoodguys.com.au/samsung-43-inches-m70h-mini-led-4k-smart-tv-2026-ua43m70hawxxy"
+ },
  "samsung-50-m70h@Bing Lee": {
   "seen": [
    "(no sitemap match in 0 urls)"
   ],
   "tried": "2026-11-30"
  },
+ "samsung-50-m70h@The Good Guys": {
+  "url": "https://www.thegoodguys.com.au/samsung-50-inches-m70h-mini-led-4k-smart-tv-2026-ua50m70hawxxy"
+ },
  "samsung-55-frame-ls03h@The Good Guys": {
   "url": "https://www.thegoodguys.com.au/samsung-55-inches-ls03h-the-frame-qled-4k-smart-tv-2026-qa55ls03hewxxy"
+ },
+ "samsung-55-m70h@The Good Guys": {
+  "url": "https://www.thegoodguys.com.au/samsung-55-inches-m70h-mini-led-4k-smart-tv-2026-ua55m70hawxxy"
  },
  "samsung-55-qn80h@JB Hi-Fi": {
   "auto": true,
@@ -1144,6 +1156,9 @@
  },
  "samsung-65-frame-ls03h@The Good Guys": {
   "url": "https://www.thegoodguys.com.au/samsung-65-inches-ls03h-the-frame-qled-4k-smart-tv-2026-qa65ls03hewxxy"
+ },
+ "samsung-65-m70h@The Good Guys": {
+  "url": "https://www.thegoodguys.com.au/samsung-65-inches-m70h-mini-led-4k-smart-tv-2026-ua65m70hawxxy"
  },
  "samsung-65-qn80h@JB Hi-Fi": {
   "auto": true,
@@ -1163,6 +1178,9 @@
  "samsung-75-qn80h@JB Hi-Fi": {
   "checked": "2026-12-22",
   "url": "https://www.jbhifi.com.au/products/samsung-75-qn80h-neo-qled-4k-mini-led-smart-ai-tv-2026"
+ },
+ "samsung-75-r85h@The Good Guys": {
+  "url": "https://www.thegoodguys.com.au/samsung-75-inches-micro-rgb-r85h-4k-smart-ai-tv-2026-mra75r85hawxxy"
  },
  "samsung-77-s85h@The Good Guys": {
   "url": "https://www.thegoodguys.com.au/samsung-77-inches-oled-s85h-4k-smart-ai-tv-2026-qa77s85haexxy"
@@ -1219,6 +1237,9 @@
  "samsung-q930f@Harvey Norman": {
   "seen": null,
   "tried": "2026-11-30"
+ },
+ "samsung-srf5300sd@The Good Guys": {
+  "url": "https://www.thegoodguys.com.au/samsung-495l-french-door-refrigerator-srf5300sd"
  },
  "sennheiser-accentum-plus@JB Hi-Fi": {
   "url": "https://jbhifi.com.au/products/sennheiser-accentum-plus-adaptive-nc-wireless-over-ear-headphones-black"
@@ -1498,26 +1519,5 @@
  "westinghouse-600-oven@Harvey Norman": {
   "seen": null,
   "tried": "2026-11-30"
- },
- "samsung-65-m70h@The Good Guys": {
-  "url": "https://www.thegoodguys.com.au/samsung-65-inches-m70h-mini-led-4k-smart-tv-2026-ua65m70hawxxy"
- },
- "samsung-55-m70h@The Good Guys": {
-  "url": "https://www.thegoodguys.com.au/samsung-55-inches-m70h-mini-led-4k-smart-tv-2026-ua55m70hawxxy"
- },
- "samsung-50-m70h@The Good Guys": {
-  "url": "https://www.thegoodguys.com.au/samsung-50-inches-m70h-mini-led-4k-smart-tv-2026-ua50m70hawxxy"
- },
- "samsung-43-m70h@The Good Guys": {
-  "url": "https://www.thegoodguys.com.au/samsung-43-inches-m70h-mini-led-4k-smart-tv-2026-ua43m70hawxxy"
- },
- "samsung-75-r85h@The Good Guys": {
-  "url": "https://www.thegoodguys.com.au/samsung-75-inches-micro-rgb-r85h-4k-smart-ai-tv-2026-mra75r85hawxxy"
- },
- "galaxy-buds3-fe@The Good Guys": {
-  "url": "https://www.thegoodguys.com.au/samsung-galaxy-buds3-fe-black-sm-r420nzkaasa"
- },
- "samsung-srf5300sd@The Good Guys": {
-  "url": "https://www.thegoodguys.com.au/samsung-495l-french-door-refrigerator-srf5300sd"
  }
 }
