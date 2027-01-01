@@ -244,6 +244,11 @@
       "name": "Dyson AU deals page – Boxing Day (checked 1 Jan)",
       "url": "https://www.dyson.com.au/deals",
       "date": "2027-01-01"
+    },
+    "RTL_0201": {
+      "name": "Dyson AU deals page – Boxing Day (checked 2 Jan)",
+      "url": "https://www.dyson.com.au/deals",
+      "date": "2027-01-02"
     }
   },
   "house_brands": {
@@ -360,10 +365,10 @@
       "Vacuums & Floorcare",
       "The Good Guys",
       1349,
-      845.0,
+      838.0,
       "none",
       "",
-      "Same price as Black Friday",
+      "$7 under its Black Friday price ($845)",
       "RTL_PAGE"
     ],
     [
@@ -465,10 +470,10 @@
       "TVs & Home Theatre",
       "The Good Guys",
       3399,
-      2177,
-      "none",
-      "",
-      "",
+      2195.0,
+      "higher_before",
+      2177.0,
+      "Was $2,177 on Black Friday",
       "RTL_PAGE"
     ],
     [
@@ -1025,34 +1030,6 @@
       "https://www.thegoodguys.com.au/dyson-supersonic-hair-dryer-prussian-blue-113297-01"
     ],
     [
-      "airpods-pro-3",
-      "Apple AirPods Pro 3",
-      "Apple",
-      "Headphones & Audio",
-      "Big W",
-      429,
-      319,
-      "higher_before",
-      299.0,
-      "Was $299 on Black Friday. The Good Guys has it for $319",
-      "RTL_PAGE",
-      "https://www.bigw.com.au/product/apple-airpods-pro-3/p/245254"
-    ],
-    [
-      "galaxy-tab-a11-plus",
-      "Samsung Galaxy Tab A11+ (128GB)",
-      "Samsung",
-      "Tablets & eReaders",
-      "Big W",
-      479,
-      349,
-      "higher_before",
-      299.0,
-      "Grey, Wi-Fi. Was $299 on Black Friday",
-      "RTL_PAGE",
-      "https://www.bigw.com.au/product/samsung-galaxy-tab-a11-wifi-128gb-grey/p/6057725"
-    ],
-    [
       "nutribullet-turbo-ultimate",
       "NutriBullet Turbo Ultimate Pack",
       "NutriBullet",
@@ -1132,7 +1109,7 @@
       738,
       "none",
       "",
-      "UA55M70HAWXXY; deal ends 1 Jan",
+      "UA55M70HAWXXY",
       "RTL_PAGE",
       "https://www.thegoodguys.com.au/samsung-55-inches-m70h-mini-led-4k-smart-tv-2026-ua55m70hawxxy"
     ],
@@ -1146,7 +1123,7 @@
       644,
       "none",
       "",
-      "UA50M70HAWXXY; deal ends 1 Jan. $51 under Bing Lee's Black Friday price ($695)",
+      "UA50M70HAWXXY. $51 under Bing Lee's Black Friday price ($695)",
       "RTL_PAGE",
       "https://www.thegoodguys.com.au/samsung-50-inches-m70h-mini-led-4k-smart-tv-2026-ua50m70hawxxy"
     ],
@@ -1160,7 +1137,7 @@
       544,
       "none",
       "",
-      "UA43M70HAWXXY; deal ends 1 Jan. $51 under Bing Lee's Black Friday price ($595)",
+      "UA43M70HAWXXY. $51 under Bing Lee's Black Friday price ($595)",
       "RTL_PAGE",
       "https://www.thegoodguys.com.au/samsung-43-inches-m70h-mini-led-4k-smart-tv-2026-ua43m70hawxxy"
     ],
@@ -1203,7 +1180,7 @@
       "none",
       "",
       "$3 under its Black Friday price ($1,077)",
-      "RTL_0101",
+      "RTL_0201",
       "https://www.dyson.com.au/spot-scrub-ai-218087-01-black"
     ],
     [
@@ -1217,7 +1194,7 @@
       "higher_before",
       745.0,
       "Was $745 on Black Friday",
-      "RTL_0101",
+      "RTL_0201",
       "https://www.dyson.com.au/dyson-v15-detect-absolute-dok-626412-01"
     ],
     [
@@ -1231,7 +1208,7 @@
       "none",
       "",
       "Ceramic Pink/Rose Gold. $95 under The Good Guys' Black Friday price ($594). The Good Guys also has it for $499",
-      "RTL_0101",
+      "RTL_0201",
       "https://www.dyson.com.au/airstrait-493316-01-ceramic-pink"
     ],
     [
@@ -1244,8 +1221,8 @@
       289,
       "higher_before",
       268.0,
-      "Was $268 on Black Friday",
-      "RTL_0101",
+      "Was $268 on Black Friday. Out of stock on Dyson's site on 2 Jan",
+      "RTL_0201",
       "https://www.dyson.com.au/dyson-v8-cyclone-626406-01"
     ],
     [
@@ -1259,7 +1236,7 @@
       "none",
       "",
       "Light Grey/Vinca Blue. $112 cheaper than on Black Friday ($799)",
-      "RTL_0101",
+      "RTL_0201",
       "https://www.dyson.com.au/r2-nurovi-wash-dry-664872-01-light-grey-vinca-blue"
     ],
     [
@@ -1273,7 +1250,7 @@
       "none",
       "",
       "Prussian Blue/Rich Copper. The Good Guys has the same price",
-      "RTL_0101",
+      "RTL_0201",
       "https://www.dyson.com.au/dyson-supersonic-hair-dryer-113297-01-prussian-blue-rich-copper"
     ],
     [
@@ -1287,7 +1264,7 @@
       "none",
       "",
       "Vinca/Black. The Good Guys has the same price",
-      "RTL_0101",
+      "RTL_0201",
       "https://www.dyson.com.au/v10-konical-vacuum-cleaner-626407-01-vinca-black"
     ]
   ],
