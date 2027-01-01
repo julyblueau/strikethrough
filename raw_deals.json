@@ -141,9 +141,9 @@
       "date": "2026-11-27"
     },
     "RTL_PAGE": {
-      "name": "Retailer product pages (Strikethrough price tracker, 1 Jan)",
+      "name": "Retailer product pages (Strikethrough price tracker, 2 Jan)",
       "url": "https://strikethrough.com.au/method/",
-      "date": "2027-01-01"
+      "date": "2027-01-02"
     },
     "CROCS_CM": {
       "name": "Crocs AU Cyber Sale (product pages, checked 30 Nov)",
@@ -647,48 +647,6 @@
       "https://www.jbhifi.com.au/products/jbl-partybox-on-the-go-2-plus-with-easysing-ai-karaoke-mics-black"
     ],
     [
-      "galaxy-a57-128",
-      "Samsung Galaxy A57 5G (128GB)",
-      "Samsung",
-      "Phones & Wearables",
-      "JB Hi-Fi",
-      849,
-      587.0,
-      "none",
-      "",
-      "Awesome Navy",
-      "RTL_PAGE",
-      "https://jbhifi.com.au/products/samsung-galaxy-a57-5g-128gb-awesome-navy"
-    ],
-    [
-      "galaxy-a57-128",
-      "Samsung Galaxy A57 5G (128GB)",
-      "Samsung",
-      "Phones & Wearables",
-      "The Good Guys",
-      699,
-      584,
-      "none",
-      "",
-      "Awesome Navy; deal ends 1 Jan. The Good Guys' ticket price is now $699",
-      "RTL_PAGE",
-      "https://www.thegoodguys.com.au/samsung-galaxy-a57-5g-128gb-navy-11901362222"
-    ],
-    [
-      "galaxy-a57-256",
-      "Samsung Galaxy A57 5G (256GB)",
-      "Samsung",
-      "Phones & Wearables",
-      "The Good Guys",
-      949,
-      799,
-      "none",
-      "",
-      "Awesome Lilac",
-      "RTL_PAGE",
-      "https://www.thegoodguys.com.au/samsung-galaxy-a57-5g-256gb-awesome-lilac-11901362223"
-    ],
-    [
       "sony-wh-ch530",
       "Sony WH-CH530",
       "Sony",
@@ -883,20 +841,6 @@
       "Solo Liquorice Black. Same price as Black Friday; deal ends 6 Jan",
       "RTL_PAGE",
       "https://www.thegoodguys.com.au/nespresso-vertuo-pop-capsule-coffee-machine-solo-black-env90b"
-    ],
-    [
-      "samsung-hw-q990h",
-      "Samsung HW-Q990H 11.1.4 soundbar",
-      "Samsung",
-      "TVs & Home Theatre",
-      "The Good Guys",
-      1999,
-      1488,
-      "none",
-      "",
-      "Deal ends 1 Jan. JB Hi-Fi had it for $1,494 on Black Friday",
-      "RTL_PAGE",
-      "https://www.thegoodguys.com.au/samsung-q-series-1114-ch-soundbar-with-subwoofer-and-rear-speaker-2026-hw-q990hxy"
     ],
     [
       "sony-65-bravia7ii",
@@ -1179,20 +1123,6 @@
       "https://www.thegoodguys.com.au/ninja-detect-power-blender-duo-black-tb301"
     ],
     [
-      "samsung-65-m70h",
-      "Samsung 65\" M70H Mini LED 4K Smart TV (2026)",
-      "Samsung",
-      "TVs & Home Theatre",
-      "The Good Guys",
-      1212,
-      896,
-      "none",
-      "",
-      "UA65M70HAWXXY; deal ends 1 Jan. JB Hi-Fi is also $896, without a was-price",
-      "RTL_PAGE",
-      "https://www.thegoodguys.com.au/samsung-65-inches-m70h-mini-led-4k-smart-tv-2026-ua65m70hawxxy"
-    ],
-    [
       "samsung-55-m70h",
       "Samsung 55\" M70H Mini LED 4K Smart TV (2026)",
       "Samsung",
@@ -1233,20 +1163,6 @@
       "UA43M70HAWXXY; deal ends 1 Jan. $51 under Bing Lee's Black Friday price ($595)",
       "RTL_PAGE",
       "https://www.thegoodguys.com.au/samsung-43-inches-m70h-mini-led-4k-smart-tv-2026-ua43m70hawxxy"
-    ],
-    [
-      "samsung-75-r85h",
-      "Samsung 75\" Micro RGB R85H 4K Smart AI TV (2026)",
-      "Samsung",
-      "TVs & Home Theatre",
-      "The Good Guys",
-      3595,
-      2461,
-      "none",
-      "",
-      "MRA75R85HAWXXY; deal ends 1 Jan",
-      "RTL_PAGE",
-      "https://www.thegoodguys.com.au/samsung-75-inches-micro-rgb-r85h-4k-smart-ai-tv-2026-mra75r85hawxxy"
     ],
     [
       "galaxy-buds3-fe",

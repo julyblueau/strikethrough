@@ -1658,5 +1658,53 @@
   "from": 295.0,
   "to": 349.0,
   "why": "back to was-price"
+ },
+ {
+  "date": "2027-01-02",
+  "deal": "galaxy-a57-128@JB Hi-Fi",
+  "change": "ended",
+  "from": 587.0,
+  "to": 849.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2027-01-02",
+  "deal": "galaxy-a57-128@The Good Guys",
+  "change": "ended",
+  "from": 584.0,
+  "to": 849.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2027-01-02",
+  "deal": "galaxy-a57-256@The Good Guys",
+  "change": "ended",
+  "from": 799.0,
+  "to": 949.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2027-01-02",
+  "deal": "samsung-hw-q990h@The Good Guys",
+  "change": "ended",
+  "from": 1488.0,
+  "to": 1999.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2027-01-02",
+  "deal": "samsung-65-m70h@The Good Guys",
+  "change": "ended",
+  "from": 896.0,
+  "to": 1212.0,
+  "why": "back to was-price"
+ },
+ {
+  "date": "2027-01-02",
+  "deal": "samsung-75-r85h@The Good Guys",
+  "change": "ended",
+  "from": 2461.0,
+  "to": 3595.0,
+  "why": "back to was-price"
  }
 ]
