@@ -77,6 +77,36 @@ CLICK_JS = ("<script>document.addEventListener('click',function(ev){var a=ev.tar
 e = html.escape
 
 
+# Price-drop alert on every price page (GM, 2 Jan 2027). Posts to the Worker's existing /api/subscribe "watch" form,
+# the same one the homepage deal view uses; the daily alert job emails when the cheapest tracked price for this
+# product_key falls at least 3% under the watched price. No worker change.
+ALERT_CSS = (".alert{border:1px solid var(--line);background:var(--card);border-radius:20px;padding:14px 18px;margin:4px 0 22px}"
+             ".alert p{margin:0 0 10px}.alert form{display:flex;gap:8px;flex-wrap:wrap}"
+             ".alert input[type=email]{flex:1 1 220px;padding:11px 14px;border-radius:999px;border:1px solid var(--line);background:#0f0f11;color:inherit;font:inherit}"
+             ".alert button{padding:11px 20px;border-radius:999px;border:0;background:linear-gradient(180deg,#ff5a4f,#e0362c);color:#fff;font:inherit;font-weight:600;cursor:pointer}"
+             ".alert button:disabled{opacity:.6;cursor:default}.alert .fmsg{margin:8px 0 0;font-size:14px;color:var(--mute)}.alert .fmsg.ok{color:var(--green)}")
+ALERT_JS = ("<script>(function(){var f=document.getElementById('alert-f');if(!f)return;var msg=document.getElementById('alert-msg');"
+            "try{var s=localStorage.getItem('st-email');if(s)f.email.value=s;}catch(x){}"
+            "f.addEventListener('submit',function(ev){ev.preventDefault();var em=f.email.value.trim();"
+            "if(!/^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$/.test(em)){msg.textContent='Enter a valid email address.';return;}"
+            "if(!/strikethrough\\.com\\.au$/.test(location.hostname)){msg.textContent='This only works on the live site, so nothing was sent from this preview.';return;}"
+            "var b=f.querySelector('button');b.disabled=true;"
+            "fetch('/api/subscribe',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()})"
+            ".then(function(r){if(!r.ok)throw 0;msg.textContent=f.dataset.ok;msg.className='fmsg ok';try{localStorage.setItem('st-email',em);}catch(x){}"
+            "if(typeof gtag==='function')gtag('event','price_watch',{product:f.product.value,page_type:'price'});})"
+            ".catch(function(){b.disabled=false;msg.textContent=\"That didn't go through. Try again in a minute.\";});});})();</script>")
+
+
+def alert_box(key, deal_id, price, lead):
+    ok = f"Done. We'll email you if we see it below {money(price)}."
+    return (f'<div class="alert" id="alert"><p><b>Price-drop alert.</b> {lead} One email per drop, and you can stop any time.</p>'
+            f'<form id="alert-f" data-ok="{e(ok)}"><input type="hidden" name="form-name" value="watch">'
+            f'<input type="hidden" name="product" value="{e(key)}"><input type="hidden" name="deal" value="{e(deal_id)}">'
+            f'<input type="hidden" name="price" value="{price}"><p hidden><label>Leave blank<input name="bot-field"></label></p>'
+            f'<input type="email" name="email" placeholder="Your email" aria-label="Email for price-drop alerts" autocomplete="email" required>'
+            f'<button type="submit">Alert me</button></form><p class="fmsg" id="alert-msg" role="status"></p></div>')
+
+
 def clip(text, n=158):
     """Trim a meta description to about n characters on a word boundary."""
     text = re.sub(r"\s+", " ", text).strip()
@@ -360,7 +390,7 @@ for key, rs in by_key.items():
 <title>{e(title)}</title><meta name="description" content="{e(desc)}">{head_common()}
 <link rel="canonical" href="{SITE}/price/{key}/"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:type" content="website"><meta property="og:url" content="{SITE}/price/{key}/"><meta property="og:image" content="{SITE}/og/{cslug}.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{SITE}/og/{cslug}.jpg">
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>{CSS}</style>
+<style>{CSS}{ALERT_CSS}</style>
 <script type="application/ld+json">{ldjson}</script></head><body>
 {GTM_BODY}<div class="w">
 <a class="logo" href="/">Strike<s>through</s></a>
@@ -368,7 +398,8 @@ for key, rs in by_key.items():
 <h1>{e(name)}: is it a good deal?</h1>
 <div class="sum"><div class="big">{money(best['now'])}</div><p class="m" style="margin-top:4px">{verdict_line}</p>{hnote}</div>
 {pic}
-<a class="cta" href="/#d-{e(top['slug'])}">See the price story and set a price-drop alert</a>
+{alert_box(key, top["id"], best["now"], f"We&rsquo;ll email you if any store we track sells it for less than {money(best['now'])}, today&rsquo;s lowest price.")}
+<a class="cta" href="/#d-{e(top['slug'])}">See the full price story</a>
 <h2 class="s">Prices at {'each store' if n > 1 else best['retailer']}</h2>
 <table><thead><tr><th>Store</th><th>Now</th><th>Was</th><th>Real discount</th><th>Verdict</th><th></th></tr></thead><tbody>{''.join(trs)}</tbody></table>
 <p class="m">Prices last checked <time datetime="{seen}">{e(seen_h)}</time>. "Real discount" is measured from the lowest was-price any store uses for this product, not each store's own.</p>
@@ -380,7 +411,7 @@ for key, rs in by_key.items():
 {f'<h2 class="s">More {e(cat)} price checks</h2><div class="rel">{rel_html}</div>' if rel_html else ''}
 {disc}
 <p class="fine">Prices change through the day and may be member-only or colour-specific. Always confirm the price at checkout. Strikethrough is independent. Some links are affiliate links, so we may earn a commission if you buy; commissions never change a verdict or a score. <a href="/method/">Method</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/contact/">Contact &amp; corrections</a></p>
-</div>{CLICK_JS}</body></html>"""
+</div>{CLICK_JS}{ALERT_JS}</body></html>"""
     d = price_dir / key
     d.mkdir(exist_ok=True)
     (d / "index.html").write_text(page)
@@ -449,7 +480,7 @@ for key, rs in arch_by_key.items():
 <title>{e(title)}</title><meta name="description" content="{e(desc)}">{head_common()}
 <link rel="canonical" href="{SITE}/price/{key}/"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:image" content="{SITE}/og/{cslug}.jpg">
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>{CSS}</style>
+<style>{CSS}{ALERT_CSS}</style>
 <script type="application/ld+json">{ldjson}</script></head><body>
 {GTM_BODY}<div class="w">
 <a class="logo" href="/">Strike<s>through</s></a>
@@ -457,6 +488,7 @@ for key, rs in arch_by_key.items():
 <h1>{e(name)} price history</h1>
 <div class="sum"><div class="big">{money(best['now'])}</div><p class="m" style="margin-top:4px">The lowest price we tracked was <b>{money(best['now'])} at {e(best['retailer'])}</b> (last checked {e(seen_h)}). <b>This deal has ended.</b> Use this price as a benchmark for the next sale.</p></div>
 {main_cta} <a class="cta ghost" href="/#deals">See deals still on sale</a>
+{alert_box(key, best.get("id", ""), best["now"], f"We&rsquo;ll email you if we see it on sale for less than {money(best['now'])}, its Black Friday 2026 low.")}
 <h2 class="s">Black Friday 2026 prices</h2>
 <table><thead><tr><th>Store</th><th>Sale price</th><th>Was</th><th>Our verdict then</th><th></th></tr></thead><tbody>{trs}</tbody></table>
 <p class="m">Compare today&rsquo;s price with the Black Friday price above: if it&rsquo;s higher, the next big sale may be worth waiting for.</p>
@@ -465,7 +497,7 @@ for key, rs in arch_by_key.items():
 {f'<h2 class="s">More {e(cat)} price histories</h2><div class="rel">{sib_html}</div>' if sib_html else ''}
 {disc}
 <p class="fine">Prices are as last checked during the sale and are no longer current. Strikethrough is independent. Some links are affiliate links, so we may earn a commission if you buy; commissions never change a verdict or a score. <a href="/method/">Method</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/contact/">Contact &amp; corrections</a></p>
-</div>{CLICK_JS}</body></html>"""
+</div>{CLICK_JS}{ALERT_JS}</body></html>"""
     d = price_dir / key
     d.mkdir(exist_ok=True)
     (d / "index.html").write_text(page)
