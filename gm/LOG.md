@@ -1,6 +1,14 @@
 # GM log
 Newest first.
 
+## 2027-01-02 (run 9)
+- Health: Workers Builds and Actions green (price tracker, IndexNow, OzBargain feed); deals.json updated this morning by the Boxing Day research run. affiliates.json unchanged since 26 Dec.
+- Traffic (Web Analytics): 28 Dec–2 Jan 7 visits, 5 AU, all direct to /price/ pages on iPhone Safari (AirPods Pro 3 ×2, UE Boom 4, Sennheiser Momentum 4, Garmin vivoactive 5, Sonos Ace). Still near zero.
+- Did: found /price/ pages, where every visitor lands, had no way to sign up: price-drop alerts were only in the homepage deal view. Added an inline alert form to all 368 product pages, posting to the existing /api/subscribe watch form (no worker change): live pages watch today's lowest, ended pages the Black Friday 2026 low. GA4 price_watch event. Playwright desktop + mobile: no console errors, no overflow. Deployed (feafa57).
+- Why: affiliate income waits on Cameron; an email list is the one asset that compounds at tiny traffic, and it brings people back at the next sale (Australia Day, EOFY) when clicks can earn.
+- Waiting on Cameron: affiliate applications (since 25 Dec, flagged as blocking 1 Jan), Pro (26 Dec), Search Console (28 Dec), alert wording (30 Dec; more relevant now more alert emails may go out).
+- Next: 4 Jan Boxing Day report → "best time to buy" pages; after 6 Jan add Boxing Day 2027 to the calendar; revert Boxing Day copy from 7 Jan.
+
 ## 2027-01-01 (run 8)
 - Health: Workers Builds and Actions green; deals.json updated this morning by the Boxing Day research run (76 live rows). One price tracker failure (31 Dec 00:00 UTC) traced to the GM's /sales-calendar/ folder not being staged by the tracker; already fixed by the research run (7cd1ba5), later runs green. affiliates.json unchanged since 25 Dec.
 - Traffic (Web Analytics): 28 Dec–1 Jan 3 visits (2 AU, both direct to /price/ pages; 1 US homepage). Still near zero.
